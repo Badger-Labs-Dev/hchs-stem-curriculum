@@ -1,0 +1,52 @@
+code,concept,subconcept,statement,priority_anchor
+H-AP-01,Algorithms & Programming,Program Development,Evaluate licenses that limit or restrict use of computational artifacts when using resources such as libraries.,no
+H-AP-02,Algorithms & Programming,Program Development,"Use a development process in creating a computational artifact that leads to a minimum viable product followed by reflection, analysis, and iteration.",yes
+H-AP-03,Algorithms & Programming,Variables,"Use functions, data structures or objects to simplify solutions, generalizing computational problems instead of repeated use of simple variables.",no
+H-AP-04,Algorithms & Programming,Program Development,"Design and iteratively develop event-driven computational artifacts for practical intent, personal expression, or to address a societal issue.",yes
+H-AP-05,Algorithms & Programming,Modularity,"Decompose problems into smaller components through systematic analysis, using constructs such as procedures, modules, and/or objects.",yes
+H-AP-06,Algorithms & Programming,Control,"Justify the selection of specific control structures when tradeoffs involve implementation, readability, and program performance and explain the benefits and drawbacks of choices made.",no
+H-AP-07,Algorithms & Programming,Algorithms,Create prototypes that use algorithms to solve computational problems by leveraging prior student knowledge and personal interests.,no
+H-AP-08,Algorithms & Programming,Program Development,"Create artifacts by using procedures within a program, combinations of data and procedures, or independent but interrelated programs.",no
+H-AP-09,Algorithms & Programming,Program Development,Evaluate and refine computational artifacts to make them more usable and accessible using systematic testing and debugging.,yes
+H-AP-10,Algorithms & Programming,Program Development,Systematically design and develop programs for broad audiences by incorporating feedback from users.,yes
+H-AP-11,Algorithms & Programming,Program Development,Design and develop computational artifacts working in team roles using collaborative tools.*,yes
+H-AP-12,Algorithms & Programming,Program Development,Describe how artificial intelligence drives many software and physical systems.*,yes
+H-AP-13,Algorithms & Programming,Algorithms,Use and adapt classic algorithms to solve computational problems.*,no
+H-AP-14,Algorithms & Programming,Algorithms,"Evaluate algorithms in terms of their efficiency, correctness, and clarity.*",yes
+H-AP-15,Algorithms & Programming,Control,Compare and contrast fundamental data structures and their uses.*,no
+H-AP-16,Algorithms & Programming,Algorithms,Illustrate the flow of execution of a recursive algorithm.*,no
+H-AP-17,Algorithms & Programming,Program Development,"Construct solutions to problems using student-created components, such as procedures, modules and/or objects.*",yes
+H-AP-18,Algorithms & Programming,Modularity,Analyze a large-scale computational problem and identify generalizable patterns that can be applied to a solution.*,no
+H-AP-19,Algorithms & Programming,Program Development,Select and employ an appropriate component or library to facilitate programming solutions.*,yes
+H-AP-20,Algorithms & Programming,Program Development,Develop programs for multiple computing platforms.*,no
+H-AP-21,Algorithms & Programming,Control,"Use version control systems, integrated development environments (IDEs), and collaborative tools and practices (code documentation) in a group software project.*",no
+H-AP-22,Algorithms & Programming,Program Development,"Modify an existing program to add additional functionality and discuss intended and unintended implications (e.g., introducing errors).*",no
+H-AP-23,Algorithms & Programming,Program Development,"Evaluate key qualities (including correctness, usability, readability, and efficiency) of a program.*",yes
+H-AP-24,Algorithms & Programming,Program Development,Compare multiple programming languages and discuss how their features make them suitable for solving different types of problems.*,no
+H-CS-01,Computing Systems,Devices,Explain how abstractions hide the underlying implementation details of computing systems embedded in everyday objects.,no
+H-CS-02,Computing Systems,Hardware & Software,"Compare levels of abstraction and interactions between application software, system software and hardware layers.",no
+H-CS-03,Computing Systems,Troubleshooting,Develop guidelines that convey systematic troubleshooting strategies that others can use to identify and fix errors.,yes
+H-CS-04,Computing Systems,Hardware & Software,Categorize the roles of operating system software.,no
+H-CS-05,Computing Systems,Hardware & Software,"Illustrate ways computing systems implement logic, input, and output through hardware components.*",no
+H-DA-01,Data & Analysis,Storage,Evaluate the tradeoffs in how data elements are organized and where data is stored.*,no
+H-DA-02,Data & Analysis,"Collection, Visualization & Transformation",Collect data using appropriate data collection tools and techniques to support a claim or to communicate information.,yes
+H-DA-03,Data & Analysis,"Collection, Visualization & Transformation",Understand and design database structures to optimize search and retrieval.*,no
+H-DA-04,Data & Analysis,"Collection, Visualization & Transformation",Explain the privacy concerns related to the collection and generation of data.,yes
+H-DA-05,Data & Analysis,"Collection, Visualization & Transformation",Use data analysis tools (e.g. formulas and other software data / statistical tools) to process and transform the data to make it more useful and reliable.,yes
+H-DA-06,Data & Analysis,Inference & Models,Use data analysis tools and techniques to identify patterns and analyze data represented in complex systems.,yes
+H-DA-07,Data & Analysis,Inference & Models,Create computational models that represent the relationships among different elements of data.,no
+H-DA-08,Data & Analysis,"Collection, Visualization & Transformation",Create interactive data visualizations using software tools to help others better understand real-world phenomena.,yes
+H-DA-09,Data & Analysis,Inference & Models,Evaluate the ability of models and simulations to test and support the refinement of hypotheses.*,no
+H-IC-01,Impacts of Computing,Culture,Reduce bias and equity deficits through the design of accessible computational artifacts.,yes
+H-IC-02,Impacts of Computing,Social Interactions,"Evaluate and assess how computing impacts personal, ethical, social, economic, and cultural practices.",yes
+H-IC-03,Impacts of Computing,Culture,Research how computational innovations that have revolutionized aspects of our culture might have evolved from a need to solve a problem.,no
+H-IC-04,Impacts of Computing,"Safety, Law & Ethics","Explain the beneficial and harmful effects that laws governing data (intellectual property, privacy etc.) can have on innovation.",no
+H-IC-05,Impacts of Computing,"Safety, Law & Ethics",Evaluate and design computational artifacts to maximize their benefit to society.*,yes
+H-IC-06,Impacts of Computing,Culture,"Evaluate the impact of the digital divide (i.e. inequity of computing access, education and influence) on the development of local communities and society.",yes
+H-IC-07,Impacts of Computing,Culture,"Demonstrate ways computational design (i.e. algorithms, abstractions and analysis) can apply to problems across disciplines.*",no
+H-IC-08,Impacts of Computing,"Safety, Law & Ethics",Debate laws and regulations that impact the development and use of software and the protection of privacy.,no
+H-NI-01,Networks & Internet,Network Communication & Organization,"Evaluate the scalability and reliability of networks, by describing the relationship between routers, switches, end devices, topology, and addressing.",no
+H-NI-02,Networks & Internet,Cybersecurity,"Give examples to illustrate how sensitive data can be affected by viruses, malware and other attacks.",yes
+H-NI-03,Networks & Internet,Cybersecurity,"Recommend security measures to address various scenarios based on factors such as usability, efficiency, feasibility, and ethical impacts.",yes
+H-NI-04,Networks & Internet,Network Communication & Organization,"Describe the issues that impact network functionality (e.g., bandwidth, load, delay, topology). *",no
+H-NI-05,Networks & Internet,Cybersecurity,Compare ways software developers protect devices and information from unauthorized access. *,yes

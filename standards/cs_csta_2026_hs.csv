@@ -1,0 +1,47 @@
+code,concept,statement,priority_anchor
+HS-ALG-IM-09,Algorithms & Design,Design a computing technology using human-centered design principles.,yes
+HS-ALG-IM-10,Algorithms & Design,"Evaluate the ethical implications, societal impacts, and potential biases of rule-based and data-driven algorithms.",yes
+HS-ALG-IM-11,Algorithms & Design,Articulate the values embedded in the design of an algorithmic system.,no
+HS-ALG-ML-06,Algorithms & Design,Justify the selection of a type of AI algorithm to accomplish a task.,yes
+HS-ALG-ML-07,Algorithms & Design,"Evaluate training data by examining its source, quality, representativeness, potential biases, and privacy implications.",yes
+HS-ALG-ML-08,Algorithms & Design,Develop a machine learning model for a chosen task using appropriate data and tools.,no
+HS-ALG-PS-01,Algorithms & Design,Design an algorithm using appropriate data structures to solve a problem or express an idea.,yes
+HS-ALG-PS-02,Algorithms & Design,Optimize the design of an algorithm using procedural abstraction and control structures.,yes
+HS-ALG-PS-03,Algorithms & Design,"Evaluate algorithms for efficiency, correctness, and clarity, using metrics or test cases.",yes
+HS-ALG-PS-04,Algorithms & Design,Describe the differences between deterministic and probabilistic algorithms.,no
+HS-ALG-PS-05,Algorithms & Design,"Evaluate AI-generated output to assess bias, accuracy, and potential harms.",yes
+HS-DAT-DC-21,Data & Analysis,Use a computational tool to generate simulated data that fits certain parameters for use in a simulation.,no
+HS-DAT-DC-22,Data & Analysis,"Create a data dictionary that describes the name, type, and allowable values for each attribute and the logical relationships between variables in a dataset.",yes
+HS-DAT-DC-23,Data & Analysis,Use a computational tool to clean and organize text-based data.,yes
+HS-DAT-DC-24,Data & Analysis,"Evaluate different approaches to verifying consistency and compliance with expected data types, values, and ranges.",no
+HS-DAT-DI-25,Data & Analysis,Create a data visualization of a multivariate dataset to answer a question or make a classification or prediction.,yes
+HS-DAT-DI-26,Data & Analysis,"Evaluate a data simulation or visualization to answer a data question, inform decision-making, and identify potential limitations.",yes
+HS-DAT-IM-27,Data & Analysis,"Evaluate the societal, environmental, and ethical implications of large-scale data collection and processing, including within AI applications.",no
+HS-DAT-IM-28,Data & Analysis,Debate the efficacy of a policy or regulation to ensure responsible data use.,no
+HS-PRO-PD-12,Programming,"Create a modular program that uses procedures, external libraries, or objects to improve reusability and readability.",yes
+HS-PRO-PD-13,Programming,"Use documentation, libraries, application programming interfaces (APIs), and other tools in program development.",yes
+HS-PRO-PD-14,Programming,Apply appropriate attribution of intellectual property when developing a computing technology.,no
+HS-PRO-PD-15,Programming,Collaborate on a programming project using a defined workflow that includes design documentation and clear task roles.,yes
+HS-PRO-RD-17,Programming,"Analyze how a segment of code works, including the role of parameters, return values, and data structures.",yes
+HS-PRO-RD-18,Programming,"Evaluate AI-generated code for accuracy, reliability, and alignment with program requirements.",yes
+HS-PRO-TR-19,Programming,"Evaluate a computing technology’s alignment with design specifications and responsible design values, including its correctness, effectiveness, and user experience.",yes
+HS-PRO-TR-20,Programming,"Refine a computing technology based on user feedback, testing results, and responsible design values to improve its effectiveness and impact.",yes
+HS-PRO-VD-16,Programming,"Create a program that uses appropriate data structures to store, access, and manipulate data.",yes
+HS-SOC-CE-45,Computing & Society,Analyze how diverse teams of people use computational thinking and computing technologies to solve problems and express ideas.,yes
+HS-SOC-CE-46,Computing & Society,Connect computing knowledge and skills acquired to students’ personal goals and career aspirations.,yes
+HS-SOC-ET-40,Computing & Society,Evaluate the fundamental technological differences between an emerging technology and established technologies and how those differences influence computing.,no
+HS-SOC-ET-41,Computing & Society,"Evaluate the societal and environmental impacts of an emerging technology, including those that lead to inequities in access and outcomes.",yes
+HS-SOC-ET-42,Computing & Society,"Design a conceptual solution to a real-world problem using an emerging technology, analyzing its potential benefits and harms.",yes
+HS-SOC-HI-38,Computing & Society,Analyze the historical trajectory of a specific computing technology and how its development is linked to societal and environmental factors.,no
+HS-SOC-HI-39,Computing & Society,Propose modifications to an existing policy or piece of legislation that encourages ethical innovation and minimizes societal risks associated with technology.,no
+HS-SOC-HU-43,Computing & Society,"Evaluate how human choices in using, designing, deploying, and regulating computing technologies have risks, benefits, and long-term impacts.",yes
+HS-SOC-HU-44,Computing & Society,"Debate perspectives on differences between human and artificial intelligence and their implications for consciousness, ethics, and human responsibility.",no
+HS-SYS-HW-29,Systems & Security,"Differentiate an operating system as a special type of software that manages both the hardware and other software components of a computing system, including handling memory and peripherals.",no
+HS-SYS-HW-30,Systems & Security,Demonstrate the capabilities and limitations of a physical or simulated computing device to address a task or problem.,no
+HS-SYS-IM-36,Systems & Security,Evaluate the rationale behind a law or policy governing the design and use of computing systems.,no
+HS-SYS-IM-37,Systems & Security,"Investigate how computing systems and infrastructure impact society and the environment, identifying who is affected and why.",no
+HS-SYS-NT-34,Systems & Security,"Diagram a network of computing systems, including hardware and software.",yes
+HS-SYS-NT-35,Systems & Security,Analyze how the internet functions as a network of networks and how it differs from other types of networks.,yes
+HS-SYS-SE-31,Systems & Security,"Identify different types of cybersecurity and physical security measures and the trade-offs for users, data, and devices.",yes
+HS-SYS-SE-32,Systems & Security,"Classify the causes and impacts of security breaches and social engineering attacks for individuals, industries, communities, and governments.",yes
+HS-SYS-SE-33,Systems & Security,Formulate a solution to a security flaw in a given system.,yes

@@ -1,0 +1,8 @@
+# Generated static HTML site (rebuild with tools/build_course_site.py)
+site/
+.site-build-*/
+
+# Python/interpreter artifacts and transient build requests
+__pycache__/
+*.pyc
+.render-pdfs.request
