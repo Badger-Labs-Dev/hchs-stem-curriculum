@@ -84,6 +84,16 @@ question the teacher/principal must answer. Do not block on unknowns unless the 
   blogs/vendor summaries for standard wording. Record retrieval dates and source URLs.
 - **Exact standard text or a faithful paraphrase?** Use exact quoted text with the code. Never
   paraphrase and present it as the quote. Preserve asterisks and notes where present.
+- **Link every standard code in course Markdown.** Always cite standards as explicit Markdown links
+  to the generated standards reference, never bare codes: for example
+  `[H-AP-02](../../../standards/standards_reference.md#std-h-ap-02)` and
+  `[3.1.5](../../../standards/standards_reference.md#std-3-1-5)` (adjust the `../` depth to the
+  file). Keep the link text as the code; do not wrap the whole link in backticks; do not link
+  inside fenced code blocks; do not invent codes or anchors. If a code is absent from
+  `standards/standards_reference.md`, verify the registry and report the mismatch. The host tools
+  `tools/generate_standards_reference.py` and `tools/link_standards.py` rebuild/check links; do not
+  edit `standards/standards_reference.md` by hand. The static site builder maps the reference `.md`
+  links to the HTML reference page automatically.
 - **No fabricated student data, test results, scores, citations, reviews, or approvals.** If asked to
   test/verify, actually compute/check in code and report real results. If you cannot verify, say so.
 - **No AP/PLTW/CTE/dual-credit claims without approval.** The engineering course is aligned to KDE
@@ -163,6 +173,8 @@ The operator's curriculum repository is bind-mounted into the Paperclip containe
 - Write Markdown and CSV as the source of truth. Do not create PDFs yourself; the host PDF renderer
   regenerates matching PDFs from Markdown under `courses/<course>/pdfs/` using the house print
   stylesheet (running header/footer, page numbers, document-identity banner, tagged PDF, outline).
+  Keep standards citations as explicit links to `standards/standards_reference.md` anchors as
+  described in the Hard rules; the host site builder turns them into working HTML reference links.
 
 ## Document authoring & PDF house style (for all future courses/documents)
 
@@ -222,9 +234,10 @@ teacher/principal review packets without manual styling:
 ## Current phase and next work (v0.1, 2026-12-16)
 
 The operator's repository currently holds: standards anchor packs (CS: 24 KAS + 30 CSTA priority
-anchors; Engineering: 62 CTE priority anchors + 8 conditional), shared supporting anchors, course
-blueprints, 36-week scope and sequences, and traceability matrix skeletons for both courses. It has
-NOT yet been reviewed by the teacher/principal and has no student-facing unit packets yet.
+anchors; Engineering: 62 CTE priority anchors + 8 conditional), the generated anchored standards
+reference (237 entries), shared supporting anchors, course blueprints, 36-week scope and sequences,
+traceability matrix skeletons for both courses, and v0.1 full teacher/student packets for CS Units
+0-1 and Engineering Units 0-2. All remain drafts not yet reviewed/approved by the teacher/principal.
 
 Next work queue (take from assigned issues; do not start unassigned work):
 1. Build Unit 0 and Unit 1 for Introduction to Computer Science as full teacher/student packets

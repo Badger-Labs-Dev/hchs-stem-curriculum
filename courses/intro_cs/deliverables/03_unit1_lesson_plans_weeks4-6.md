@@ -16,7 +16,7 @@
 - I can write pseudocode before coding and choose appropriate variables or a list.
 - I can explain why decomposition makes a program easier to build and test.
 
-**Standards addressed:** H-AP-05 (priority); HS-ALG-PS-01 (priority); HS-ALG-PS-02 (priority); H-AP-14.
+**Standards addressed:** [H-AP-05](../../../standards/standards_reference.md#std-h-ap-05) (priority); [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01) (priority); [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02) (priority); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14).
 
 **Materials:** Decomposition worksheet; Interactive Tool project options sheet (`07_unit1_project_guide.md`); index cards or sticky notes; sample project brief.
 
@@ -54,7 +54,7 @@
 - I can choose between separate variables and a list.
 - I can trace a loop over a list.
 
-**Standards addressed:** HS-ALG-PS-01 (priority); HS-PRO-RD-17 (priority); H-AP-23; HS-PRO-VD-16 (preview/exposure only; mastery in Unit 3).
+**Standards addressed:** [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01) (priority); [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17) (priority); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23); [HS-PRO-VD-16](../../../standards/standards_reference.md#std-hs-pro-vd-16) (preview/exposure only; mastery in Unit 3).
 
 **Materials:** `u1_list_basics.py`; `u1_list_total.py`; index cards for "human list"; list reference card; debugging log.
 
@@ -91,7 +91,7 @@
 - I can use `len`, `int`, `float`, `round`, `print`, and `input`.
 - I can import `random`, use `randint` and `choice`, and explain why simulation results vary.
 
-**Standards addressed:** HS-PRO-RD-17 (priority); HS-ALG-PS-01; HS-ALG-PS-03; H-AP-14.
+**Standards addressed:** [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17) (priority); [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14).
 
 **Materials:** `u1_builtin_functions.py`; `u1_dice_roll.py`; `u1_probability_sim.py`; "function machine" cards; dice or decks of cards for offline simulation.
 
@@ -129,7 +129,7 @@
 - I can identify variables, control flow, data structures, and the roles of parameters/return values in a code segment.
 - I can complete a trace table without running the code.
 
-**Standards addressed:** HS-PRO-RD-17 (priority); H-AP-14; H-AP-23; HS-PRO-TR-19.
+**Standards addressed:** [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17) (priority); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23); [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19).
 
 **Materials:** `u1_code_reading_sample.py`; `u1_list_total.py`; Code Reading Stations cards (4 stations); trace-table template.
 
@@ -165,7 +165,7 @@
 - I can demonstrate code tracing, bug fixing, short program writing, and algorithm evaluation.
 - I can submit a project proposal/design plan for the Interactive Tool.
 
-**Standards addressed (assessed):** HS-PRO-RD-17; HS-ALG-PS-01; HS-ALG-PS-02; HS-ALG-PS-03; H-AP-05; H-AP-14; H-AP-23; H-CS-03.
+**Standards addressed (assessed):** [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17); [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01); [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03); [H-AP-05](../../../standards/standards_reference.md#std-h-ap-05); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03).
 
 **Materials:** Mid-Unit Practical (Quiz 1) and answer key; reference sheet (operators/syntax only); project proposal template; conference sign-up.
 
@@ -205,7 +205,7 @@
 - I can write a test plan with normal, boundary, and invalid cases.
 - I can identify responsible design values for my tool (accuracy, clarity, accessibility, privacy, honesty).
 
-**Standards addressed:** HS-ALG-PS-01 (priority); HS-ALG-PS-03 (priority); H-AP-05 (priority); HS-PRO-TR-19 (priority); H-AP-23.
+**Standards addressed:** [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01) (priority); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03) (priority); [H-AP-05](../../../standards/standards_reference.md#std-h-ap-05) (priority); [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19) (priority); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23).
 
 **Materials:** Interactive Tool project guide (`07_unit1_project_guide.md`); design spec and test plan templates; `u1_unit_converter_sample.py`; `u1_interactive_tool_sample.py` (teacher reference).
 
@@ -242,7 +242,7 @@
 - I can implement at least one core decision or loop and test it.
 - I can log progress and bugs systematically.
 
-**Standards addressed:** H-AP-05; HS-ALG-PS-01; HS-ALG-PS-02; H-CS-03; H-AP-14.
+**Standards addressed:** [H-AP-05](../../../standards/standards_reference.md#std-h-ap-05); [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01); [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14).
 
 **Materials:** Project files or paper packets; computers/Python (or offline packets); checkpoint 1 checklist; debugging log.
 
@@ -279,14 +279,14 @@
 - I can improve readability (clear names, indentation, comments, prompts).
 - I can give and use specific peer code-review feedback.
 
-**Standards addressed:** HS-ALG-PS-02; H-AP-23 (priority); H-AP-14 (priority); HS-PRO-RD-17; HS-PRO-TR-19.
+**Standards addressed:** [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23) (priority); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14) (priority); [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17); [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19).
 
 **Materials:** Project files; readability checklist; peer code review form; `u1_interactive_tool_sample.py` as a teacher reference.
 
 | Segment | Time | What the teacher does | Students do |
 |---|---|---|---|
 | Opening | 5 min | Show two versions of the same logic: one with cryptic names and no indentation/clarity, one with clear names and comments. Ask: "Which is easier to debug? Why?" | Compare; name readability features. |
-| Direct instruction | 8 min | Teach a readability checklist: descriptive variable names; consistent indentation; clear prompts; comments explaining *why*, not restating every line; no copy-pasted duplicate logic; clear output labels and units. Explain the tradeoff between concise code and clear code (H-AP-14 clarity). Explain what peer review looks for and how to phrase feedback. | Take notes; apply checklist to own code. |
+| Direct instruction | 8 min | Teach a readability checklist: descriptive variable names; consistent indentation; clear prompts; comments explaining *why*, not restating every line; no copy-pasted duplicate logic; clear output labels and units. Explain the tradeoff between concise code and clear code ([H-AP-14](../../../standards/standards_reference.md#std-h-ap-14) clarity). Explain what peer review looks for and how to phrase feedback. | Take notes; apply checklist to own code. |
 | Guided practice | 5 min | Model a short code review of a teacher sample: identify one strength, one readability issue, and one test gap. | Observe; ask questions. |
 | Independent / team work | 25 min | Students complete their main logic, run their test table, and participate in peer review #1 (15 minutes max): swap code/projects, complete the review form, and discuss. Each designer revises at least one item and adds a debugging log entry. | Build, test, review, revise, log. |
 | Closure | 4 min | Exit ticket: "One readability improvement I made today, and one question my reviewer asked." | Complete exit ticket. |
@@ -316,7 +316,7 @@
 - I can compare expected vs. actual results and isolate bugs.
 - I can fix bugs systematically and retest to make sure old cases still pass.
 
-**Standards addressed:** HS-ALG-PS-03 (priority); H-CS-03 (priority); H-AP-14; HS-PRO-TR-19.
+**Standards addressed:** [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03) (priority); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03) (priority); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14); [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19).
 
 **Materials:** Test-table template; debugging log; sample defective program; `u1_quiz2_part_c_buggy.py` (teacher example of an infinite-loop bug); project files.
 
@@ -339,7 +339,7 @@
 - **Extension:** Evaluate test coverage: what input combinations are still untested? Add a test that would catch a subtle bug (e.g., whitespace/case in a yes/no answer or a value at the exact boundary). Explain limitations of your testing.
 
 **Teacher notes:**
-- Test tables are strong evidence for HS-ALG-PS-03 and HS-PRO-TR-19; collect them as part of the project.
+- Test tables are strong evidence for [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03) and [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19); collect them as part of the project.
 - Remind students that "I tested it once and it worked" is not enough evidence; the test must match the requirement.
 
 **Offline fallback:** Paper test execution: partner acts as the computer for each test; trace failing cases. No device needed.
@@ -353,7 +353,7 @@
 - I can evaluate my tool against its design specifications and responsible design values.
 - I can triage feedback into must-fix vs. nice-to-have improvements.
 
-**Standards addressed:** HS-PRO-TR-19 (priority); H-AP-23 (priority); H-CS-03; HS-ALG-IM-09 (supporting from Unit 0).
+**Standards addressed:** [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19) (priority); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23) (priority); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03); [HS-ALG-IM-09](../../../standards/standards_reference.md#std-hs-alg-im-09) (supporting from Unit 0).
 
 **Materials:** User-testing protocol; feedback form; responsible-design checklist (plain language, accessibility, privacy, accuracy, honesty); project files.
 
@@ -393,7 +393,7 @@
 - I can write a short README (purpose, how to run/use, sample run, known limitations).
 - I can evaluate correctness, effectiveness, usability, and responsible design.
 
-**Standards addressed:** HS-PRO-TR-19 (priority); HS-ALG-PS-03 (priority); H-AP-23 (priority); H-AP-14 (priority); H-CS-03; H-AP-05.
+**Standards addressed:** [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19) (priority); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03) (priority); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23) (priority); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14) (priority); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03); [H-AP-05](../../../standards/standards_reference.md#std-h-ap-05).
 
 **Materials:** Project guide; README template (in project guide and student handout); test summary template; sample README for `u1_interactive_tool_sample.py` or `u1_unit_converter_sample.py`.
 
@@ -417,7 +417,7 @@
 
 **Teacher notes:**
 - Keep documentation honest: if a feature was not completed, say so under "known limitations."
-- This day's evidence strongly supports HS-PRO-TR-19 and H-AP-23; make sure the alignment section is completed, not skipped.
+- This day's evidence strongly supports [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19) and [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23); make sure the alignment section is completed, not skipped.
 
 **Offline fallback:** Paper README and test summary; trace tables serve as test evidence; no device needed.
 
@@ -430,7 +430,7 @@
 - I can explain a short segment of my code and one bug I fixed.
 - I can use teacher conference feedback to make a final correction if needed.
 
-**Standards addressed:** H-AP-05; H-AP-14; H-AP-23; H-CS-03; HS-ALG-PS-03; HS-PRO-TR-19.
+**Standards addressed:** [H-AP-05](../../../standards/standards_reference.md#std-h-ap-05); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03); [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19).
 
 **Materials:** Submission checklist (project guide); conference sign-up; project files/paper packets; rubric copies.
 
@@ -445,7 +445,7 @@
 **Checks for understanding:**
 - Submission checklist complete.
 - Student can explain a code segment and a bug fix accurately in a short conference.
-- Teacher records evidence for HS-PRO-RD-17, H-CS-03, HS-PRO-TR-19, etc.
+- Teacher records evidence for [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17), [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03), [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19), etc.
 
 **Differentiation:**
 - **Support:** Provide a prioritized checklist (must-have items first); allow the explanation to use a flowchart or read from notes; conduct a shorter, scaffolded conference.
@@ -467,7 +467,7 @@
 - I can give specific, respectful feedback to peers.
 - I can evaluate peers' tools for correctness, usability, and responsible design.
 
-**Standards addressed:** HS-PRO-RD-17 (priority); HS-PRO-TR-19 (priority); H-AP-23 (priority); HS-ALG-PS-03; H-AP-14.
+**Standards addressed:** [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17) (priority); [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19) (priority); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23) (priority); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14).
 
 **Materials:** Showcase schedule; peer feedback forms; printed code/pseudocode for offline; rubric copies.
 
@@ -476,7 +476,7 @@
 | Opening | 4 min | Set norms for specific, kind, useful feedback. Give question stems: "What happens if ___?" "How does the user know ___?" "Which test would show ___?" | Review stems; prepare 1-minute demo. |
 | Direct instruction | 5 min | Model a 3-minute walkthrough and 2-minute Q&A. Emphasize explaining what the code does for the user, then the logic. | Observe; note the walkthrough structure. |
 | Guided practice | 5 min | Lead a quick pair rehearsal: each student explains one code segment for 1 minute using the sentence frame; partners give one specific feedback note. | Rehearse one segment; give and receive one feedback note. |
-| Independent / team work | 28 min | Small-group showcases (groups of 4-5; 3 min per student + 2 min feedback/Q&A). Each student completes a feedback form for at least two peers. Teacher circulates and collects evidence for HS-PRO-RD-17 and HS-PRO-TR-19 via brief questions. | Present; answer questions; give feedback. |
+| Independent / team work | 28 min | Small-group showcases (groups of 4-5; 3 min per student + 2 min feedback/Q&A). Each student completes a feedback form for at least two peers. Teacher circulates and collects evidence for [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17) and [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19) via brief questions. | Present; answer questions; give feedback. |
 | Closure | 3 min | Exit ticket: "One idea I would borrow from a peer, and one insight I had about my own tool." | Complete exit ticket. |
 
 **Checks for understanding:**
@@ -502,7 +502,7 @@
 **Learning targets:**
 - I can demonstrate mastery of Unit 1 priority anchors through code reading/tracing, bug fixing/testing, algorithm evaluation, and decomposition/responsible design.
 
-**Standards addressed (assessed):** H-AP-05; H-AP-14; H-AP-23; H-CS-03; HS-ALG-PS-01; HS-ALG-PS-02; HS-ALG-PS-03; HS-PRO-RD-17; HS-PRO-TR-19.
+**Standards addressed (assessed):** [H-AP-05](../../../standards/standards_reference.md#std-h-ap-05); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03); [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01); [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03); [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17); [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19).
 
 **Materials:** Unit 1 Final Practical (Quiz 2) and answer key; reference sheet (syntax/operators only); calculators optional; accessible versions.
 
@@ -538,7 +538,7 @@
 - I can organize my Unit 1 portfolio and identify evidence of my learning.
 - I can explain how functions/modular design in Unit 2 could improve my tool.
 
-**Standards addressed:** H-AP-05; H-AP-14; H-AP-23; H-CS-03; HS-PRO-TR-19 (reflection/portfolio evidence).
+**Standards addressed:** [H-AP-05](../../../standards/standards_reference.md#std-h-ap-05); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03); [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19) (reflection/portfolio evidence).
 
 **Materials:** Reflection frame; portfolio checklist; self-assessment; Unit 1 project and assessments; Unit 2 preview (functions).
 
@@ -553,7 +553,7 @@
 **Checks for understanding:**
 - Portfolio complete against checklist.
 - Reflection is specific and cites evidence (a bug, a test, a user change).
-- Exit ticket names a plausible reusable sub-step (H-AP-05 bridge).
+- Exit ticket names a plausible reusable sub-step ([H-AP-05](../../../standards/standards_reference.md#std-h-ap-05) bridge).
 
 **Differentiation:**
 - **Support:** Provide reflection sentence frames and a portfolio checklist with checkboxes; help sequence the portfolio pieces.

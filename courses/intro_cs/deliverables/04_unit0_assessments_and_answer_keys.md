@@ -10,10 +10,10 @@
 | Assessment | Type | Points | Priority anchors assessed |
 |---|---|---|---|
 | Ungraded baseline survey | Diagnostic (not graded) | — | Planning only |
-| Daily exit tickets / checks (Days 1-9) | Formative | Completion/feedback | H-AP-02, H-IC-02, HS-ALG-IM-09, HS-SOC-CE-46 plus exposure anchors |
-| Classroom Robot v1 → v2 | Formative | Feedback only | H-AP-02, H-AP-07, H-CS-01 |
-| Everyday Algorithm Mini-Design | Summative performance task (revisable) | 20 | H-AP-02, HS-ALG-IM-09, H-AP-07; Responsible Design Check supports H-IC-02 |
-| Unit 0 Quiz | Summative (with retake option) | 30 | H-AP-02, H-IC-02, HS-ALG-IM-09, HS-SOC-CE-46; exposure H-CS-01, H-AP-07, HS-SOC-HI-38 |
+| Daily exit tickets / checks (Days 1-9) | Formative | Completion/feedback | [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02), [H-IC-02](../../../standards/standards_reference.md#std-h-ic-02), [HS-ALG-IM-09](../../../standards/standards_reference.md#std-hs-alg-im-09), [HS-SOC-CE-46](../../../standards/standards_reference.md#std-hs-soc-ce-46) plus exposure anchors |
+| Classroom Robot v1 → v2 | Formative | Feedback only | [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02), [H-AP-07](../../../standards/standards_reference.md#std-h-ap-07), [H-CS-01](../../../standards/standards_reference.md#std-h-cs-01) |
+| Everyday Algorithm Mini-Design | Summative performance task (revisable) | 20 | [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02), [HS-ALG-IM-09](../../../standards/standards_reference.md#std-hs-alg-im-09), [H-AP-07](../../../standards/standards_reference.md#std-h-ap-07); Responsible Design Check supports [H-IC-02](../../../standards/standards_reference.md#std-h-ic-02) |
+| Unit 0 Quiz | Summative (with retake option) | 30 | [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02), [H-IC-02](../../../standards/standards_reference.md#std-h-ic-02), [HS-ALG-IM-09](../../../standards/standards_reference.md#std-hs-alg-im-09), [HS-SOC-CE-46](../../../standards/standards_reference.md#std-hs-soc-ce-46); exposure [H-CS-01](../../../standards/standards_reference.md#std-h-cs-01), [H-AP-07](../../../standards/standards_reference.md#std-h-ap-07), [HS-SOC-HI-38](../../../standards/standards_reference.md#std-hs-soc-hi-38) |
 
 **Suggested unit weighting:** Quiz 40%, Mini-Design 40%, daily checks/portfolio 20%. Confirm against school grading policy.
 
@@ -156,10 +156,10 @@ Required evidence:
 
 | Criterion | Weight | 4 = Exemplary | 3 = Proficient | 2 = Developing | 1 = Beginning | 0 = Missing |
 |---|---|---|---|---|---|---|
-| **1. Human-centered design: user, problem, constraints** (HS-ALG-IM-09) | 4 | Specific user, clear need, 2+ meaningful constraints; constraints visibly shape the design | Clear user, problem, and 2 constraints | User or problem is general; constraints are thin | Vague user/problem; 0-1 weak constraint | No user/problem/constraints |
-| **2. Algorithm precision and structure** (H-AP-02, H-AP-07) | 6 (scale: 6/4-5/2-3/0-1) | 8+ precise steps; clear decision, repetition with stopping point, and named abstraction; flowchart/pseudocode is unambiguous and readable | Meets all required elements; minor ambiguities | Missing one required element or several ambiguous steps | Missing 2+ elements; hard to follow | No usable algorithm |
-| **3. Testing, feedback, and revision (MVP cycle)** (H-AP-02, HS-ALG-IM-09) | 6 (scale: 6/4-5/2-3/0-1) | Peer trace is specific and thorough; v2 clearly fixes issues; reflection explains what changed and why with evidence | Peer trace has specific observations; v2 improves; reflection explains changes | Trace is general; v2 shows limited change; reflection is brief | Trace is missing or only praise; v2 barely changes | No trace or revision |
-| **4. Responsible design and reflection quality** (HS-ALG-IM-09; supports H-IC-02) | 4 | Identifies a specific user barrier and a concrete, thoughtful accessibility/fairness improvement; connects to a CST theme accurately | Identifies a plausible barrier and a concrete improvement | Barrier or improvement is general | Minimal or inaccurate | Missing |
+| **1. Human-centered design: user, problem, constraints** ([HS-ALG-IM-09](../../../standards/standards_reference.md#std-hs-alg-im-09)) | 4 | Specific user, clear need, 2+ meaningful constraints; constraints visibly shape the design | Clear user, problem, and 2 constraints | User or problem is general; constraints are thin | Vague user/problem; 0-1 weak constraint | No user/problem/constraints |
+| **2. Algorithm precision and structure** ([H-AP-02](../../../standards/standards_reference.md#std-h-ap-02), [H-AP-07](../../../standards/standards_reference.md#std-h-ap-07)) | 6 (scale: 6/4-5/2-3/0-1) | 8+ precise steps; clear decision, repetition with stopping point, and named abstraction; flowchart/pseudocode is unambiguous and readable | Meets all required elements; minor ambiguities | Missing one required element or several ambiguous steps | Missing 2+ elements; hard to follow | No usable algorithm |
+| **3. Testing, feedback, and revision (MVP cycle)** ([H-AP-02](../../../standards/standards_reference.md#std-h-ap-02), [HS-ALG-IM-09](../../../standards/standards_reference.md#std-hs-alg-im-09)) | 6 (scale: 6/4-5/2-3/0-1) | Peer trace is specific and thorough; v2 clearly fixes issues; reflection explains what changed and why with evidence | Peer trace has specific observations; v2 improves; reflection explains changes | Trace is general; v2 shows limited change; reflection is brief | Trace is missing or only praise; v2 barely changes | No trace or revision |
+| **4. Responsible design and reflection quality** ([HS-ALG-IM-09](../../../standards/standards_reference.md#std-hs-alg-im-09); supports [H-IC-02](../../../standards/standards_reference.md#std-h-ic-02)) | 4 | Identifies a specific user barrier and a concrete, thoughtful accessibility/fairness improvement; connects to a CST theme accurately | Identifies a plausible barrier and a concrete improvement | Barrier or improvement is general | Minimal or inaccurate | Missing |
 
 **Total: 20 points.**
 Suggested bands (teacher confirms): 18-20 Exemplary; 15-17 Proficient; 11-14 Developing; 0-10 Beginning/needs reteach.
@@ -316,8 +316,8 @@ __________________________________________________________________
 ### Part B — Multiple choice (8 points, 2 each)
 1. **C** — precise, ordered steps
 2. **D** — abstraction
-3. **C** — equity/digital divide analysis (H-IC-02)
-4. **D** — human-centered design with user input, accessible prototype, feedback, iteration (HS-ALG-IM-09)
+3. **C** — equity/digital divide analysis ([H-IC-02](../../../standards/standards_reference.md#std-h-ic-02))
+4. **D** — human-centered design with user input, accessible prototype, feedback, iteration ([HS-ALG-IM-09](../../../standards/standards_reference.md#std-hs-alg-im-09))
 
 ### Part C — Precision and revision (6 points)
 
@@ -346,7 +346,7 @@ Accept any safe, precise routine with a clear condition and stopping point.
 Sample responses:
 - A peer acting like a computer finds missing or ambiguous steps before time is spent coding.
 - Testing reveals loops without stopping points or decisions without both paths.
-- Feedback on the MVP leads to a clearer v2 (reflection and iteration, H-AP-02).
+- Feedback on the MVP leads to a clearer v2 (reflection and iteration, [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02)).
 Vague (1 pt): "So you know it works." Ask for a specific example or explanation.
 
 ### Part D — Computing impacts and digital citizenship scenario (6 points)
@@ -378,17 +378,17 @@ Accept: human dignity; call to family, community, and participation; rights and 
 - **2:** General or vague connection (e.g., "computers are useful for jobs").
 - **1:** Minimal response, or skill/concept not connected to a goal.
 - **0:** No response or off-topic.
-This item is not a "right answer" item; coaches/growth mindset language is appropriate. It provides evidence for HS-SOC-CE-46.
+This item is not a "right answer" item; coaches/growth mindset language is appropriate. It provides evidence for [HS-SOC-CE-46](../../../standards/standards_reference.md#std-hs-soc-ce-46).
 
 ### Quiz standards map
 
 | Item(s) | Priority / exposure anchors |
 |---|---|
-| Part A (1-6) | H-AP-02, H-CS-01, H-AP-07 (foundational vocabulary) |
-| Part B (1-4) | H-AP-02, H-CS-01, H-IC-02, HS-ALG-IM-09 |
-| Part C (a-c) | H-AP-02, H-AP-07 |
-| Part D (a-c) | H-IC-02, HS-SOC-HI-38 (context), HS-ALG-IM-09 (accessibility) |
-| Part E | HS-SOC-CE-46 |
+| Part A (1-6) | [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02), [H-CS-01](../../../standards/standards_reference.md#std-h-cs-01), [H-AP-07](../../../standards/standards_reference.md#std-h-ap-07) (foundational vocabulary) |
+| Part B (1-4) | [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02), [H-CS-01](../../../standards/standards_reference.md#std-h-cs-01), [H-IC-02](../../../standards/standards_reference.md#std-h-ic-02), [HS-ALG-IM-09](../../../standards/standards_reference.md#std-hs-alg-im-09) |
+| Part C (a-c) | [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02), [H-AP-07](../../../standards/standards_reference.md#std-h-ap-07) |
+| Part D (a-c) | [H-IC-02](../../../standards/standards_reference.md#std-h-ic-02), [HS-SOC-HI-38](../../../standards/standards_reference.md#std-hs-soc-hi-38) (context), [HS-ALG-IM-09](../../../standards/standards_reference.md#std-hs-alg-im-09) (accessibility) |
+| Part E | [HS-SOC-CE-46](../../../standards/standards_reference.md#std-hs-soc-ce-46) |
 
 ### Suggested score bands (teacher confirms with school grading scale)
 - 27-30: Mastery

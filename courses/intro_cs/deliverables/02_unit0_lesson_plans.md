@@ -15,7 +15,7 @@
 - I can name the five big areas of computer science.
 - I can connect computer science to my own interests and goals.
 
-**Standards addressed:** HS-SOC-CE-46 (priority); H-IC-02 (introduced); supporting KAS Technology concepts DC (Digital Citizen) and CT (Computational Thinker).
+**Standards addressed:** [HS-SOC-CE-46](../../../standards/standards_reference.md#std-hs-soc-ce-46) (priority); [H-IC-02](../../../standards/standards_reference.md#std-h-ic-02) (introduced); supporting KAS Technology concepts DC (Digital Citizen) and CT (Computational Thinker).
 
 **Materials:** Student handout Reading 1 and "My CS Connection" card; blank paper or index cards; chart paper for class norms; optional anonymous baseline survey (Section 4 of the assessment file).
 
@@ -52,7 +52,7 @@
 - I can define and use decomposition, pattern recognition, abstraction, and algorithm design.
 - I can write a clear, ordered set of steps for a partner to follow.
 
-**Standards addressed:** H-AP-02 (introduced); H-CS-01 (exposure); H-AP-07 (exposure); supporting KAS Mathematics MP.1, MP.7; KAS Technology CT (Computational Thinker).
+**Standards addressed:** [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02) (introduced); [H-CS-01](../../../standards/standards_reference.md#std-h-cs-01) (exposure); [H-AP-07](../../../standards/standards_reference.md#std-h-ap-07) (exposure); supporting KAS Mathematics MP.1, MP.7; KAS Technology CT (Computational Thinker).
 
 **Materials:** Reading 2; Classroom Robot challenge sheet and command cards (Asset 3); tape; paper sheets or objects to move; timer.
 
@@ -89,7 +89,7 @@
 - I can identify sequence, decisions, and repetition in an algorithm.
 - I can read and draw a basic flowchart.
 
-**Standards addressed:** H-AP-02 (priority, practice); H-AP-07 (exposure); supporting KAS Mathematics MP.6 (attend to precision).
+**Standards addressed:** [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02) (priority, practice); [H-AP-07](../../../standards/standards_reference.md#std-h-ap-07) (exposure); supporting KAS Mathematics MP.6 (attend to precision).
 
 **Materials:** Reading 3; flowchart symbol reference (Asset 1); "Draw a Square" or "Make a Sandwich" prompt cards; paper and markers.
 
@@ -126,7 +126,7 @@
 - I can define a user, a problem, and constraints before designing.
 - I can start an algorithm design that includes sequence, a decision, repetition, and an abstraction.
 
-**Standards addressed:** HS-ALG-IM-09 (priority); H-AP-02 (priority); H-AP-07 (exposure); supporting KAS Mathematics MP.1; KAS Technology ID (Innovative Designer).
+**Standards addressed:** [HS-ALG-IM-09](../../../standards/standards_reference.md#std-hs-alg-im-09) (priority); [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02) (priority); [H-AP-07](../../../standards/standards_reference.md#std-h-ap-07) (exposure); supporting KAS Mathematics MP.1; KAS Technology ID (Innovative Designer).
 
 **Materials:** Reading 3-4; Everyday Algorithm Mini-Design brief and planning sheet (Handout 1); sample teacher algorithm ("Make Toast"); markers.
 
@@ -162,7 +162,7 @@
 - I can give specific, useful feedback and identify ambiguity or missing steps.
 - I can revise my algorithm from v1 to v2 and explain what changed and why.
 
-**Standards addressed:** H-AP-02 (priority); HS-ALG-IM-09 (priority); H-AP-07 (exposure).
+**Standards addressed:** [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02) (priority); [HS-ALG-IM-09](../../../standards/standards_reference.md#std-hs-alg-im-09) (priority); [H-AP-07](../../../standards/standards_reference.md#std-h-ap-07) (exposure).
 
 **Materials:** Student drafts from Day 4; "Peer Trace and Feedback Record" (Handout 1B); pencils; feedback sentence frames.
 
@@ -177,7 +177,7 @@
 **Checks for understanding:**
 - Peer Trace Record: at least 2 specific issues or confirmations, written by the tester.
 - v2: visible improvement in precision (steps added, ambiguity removed, decision/loop clarified).
-- Reflection: explains a change and connects it to testing/feedback (H-AP-02).
+- Reflection: explains a change and connects it to testing/feedback ([H-AP-02](../../../standards/standards_reference.md#std-h-ap-02)).
 
 **Differentiation:**
 - **Support:** Provide a trace checklist ("Does each step say WHAT to do and WHERE/WHEN? Is every decision a yes/no question? Does every loop have a stopping point?") and reflection sentence frames: "In v1, ___. My tester noticed ___. In v2, I changed ___ because ___."
@@ -199,7 +199,7 @@
 - I can explain how abstraction hides implementation details in everyday computing systems.
 - I can identify the hidden layers in an everyday object or device.
 
-**Standards addressed:** H-CS-01 (exposure); H-AP-02 (supporting); supporting KAS Technology CT.
+**Standards addressed:** [H-CS-01](../../../standards/standards_reference.md#std-h-cs-01) (exposure); [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02) (supporting); supporting KAS Technology CT.
 
 **Materials:** Reading 4; "Everyday Abstractions" worksheet; optional: one classroom device for teacher demonstration (no accounts, no network); paper device diagrams (Asset 6).
 
@@ -235,7 +235,7 @@
 - I can identify societal and environmental factors that shaped a technology's development.
 - I can explain what the digital divide is and who it affects.
 
-**Standards addressed:** H-IC-02 (priority); H-IC-03 (exposure); HS-SOC-HI-38 (exposure); supporting KAS Technology GC (Global Collaborator); CST themes (common good, option for the poor and vulnerable).
+**Standards addressed:** [H-IC-02](../../../standards/standards_reference.md#std-h-ic-02) (priority); [H-IC-03](../../../standards/standards_reference.md#std-h-ic-03) (exposure); [HS-SOC-HI-38](../../../standards/standards_reference.md#std-hs-soc-hi-38) (exposure); supporting KAS Technology GC (Global Collaborator); CST themes (common good, option for the poor and vulnerable).
 
 **Materials:** Reading 5; timeline card sets (Asset 7); chart paper or timeline strip; markers. No internet required.
 
@@ -249,7 +249,7 @@
 
 **Checks for understanding:**
 - Card sort: reasonable problem/benefit/concern match with justification.
-- Trajectory response: names a problem, a change over time, and a societal/environmental factor (HS-SOC-HI-38) and evaluates impact (H-IC-02).
+- Trajectory response: names a problem, a change over time, and a societal/environmental factor ([HS-SOC-HI-38](../../../standards/standards_reference.md#std-hs-soc-hi-38)) and evaluates impact ([H-IC-02](../../../standards/standards_reference.md#std-h-ic-02)).
 - Exit ticket: benefit and concern are specific.
 
 **Differentiation:**
@@ -272,7 +272,7 @@
 - I can identify common phishing and social-engineering red flags and choose a safe response.
 - I can describe respectful online communication and school acceptable-use responsibilities.
 
-**Standards addressed:** H-IC-02 (priority); supporting KAS Technology DC (Digital Citizen); CST Rights and Responsibilities, Human Dignity, Common Good.
+**Standards addressed:** [H-IC-02](../../../standards/standards_reference.md#std-h-ic-02) (priority); supporting KAS Technology DC (Digital Citizen); CST Rights and Responsibilities, Human Dignity, Common Good.
 
 **Materials:** Reading 6; digital citizenship scenario cards (Asset 8); "Digital Citizenship Plan" worksheet; school AUP summary (teacher-supplied, current).
 
@@ -310,7 +310,7 @@
 - I can describe how AI systems use data to find patterns and why outputs must be checked.
 - I can apply a Catholic Social Teaching theme to a computing decision.
 
-**Standards addressed:** H-IC-02 (priority); HS-ALG-IM-09 (priority); H-CS-01 (supporting); supporting AI4K12 Societal Impact; CST themes (human dignity, common good, option for the poor and vulnerable, care for creation).
+**Standards addressed:** [H-IC-02](../../../standards/standards_reference.md#std-h-ic-02) (priority); [HS-ALG-IM-09](../../../standards/standards_reference.md#std-hs-alg-im-09) (priority); [H-CS-01](../../../standards/standards_reference.md#std-h-cs-01) (supporting); supporting AI4K12 Societal Impact; CST themes (human dignity, common good, option for the poor and vulnerable, care for creation).
 
 **Materials:** Reading 7; fictional case study and "AI-style" teacher-created sample output; impact-analysis graphic organizer (Asset 9); students' Everyday Algorithm v2 drafts; markers.
 
@@ -348,7 +348,7 @@
 - I can explain how Unit 0 connects to programming in Unit 1.
 - I can set up my portfolio and articulate one CS goal for the year.
 
-**Standards addressed:** H-AP-02, H-IC-02, HS-ALG-IM-09, HS-SOC-CE-46 (assessed in quiz and goal card).
+**Standards addressed:** [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02), [H-IC-02](../../../standards/standards_reference.md#std-h-ic-02), [HS-ALG-IM-09](../../../standards/standards_reference.md#std-hs-alg-im-09), [HS-SOC-CE-46](../../../standards/standards_reference.md#std-hs-soc-ce-46) (assessed in quiz and goal card).
 
 **Materials:** Unit 0 Quiz and answer key (teacher copy only); student folders/notebooks; portfolio cover and goal card; optional device with Python 3 for preview (`verified_code/unit0/u0_hello.py`, `u0_input_preview.py`); paper trace card (Asset 10).
 
@@ -363,7 +363,7 @@
 
 **Checks for understanding:**
 - Unit 0 Quiz: scored with the key and standards-referenced feedback.
-- Portfolio goal card: names a specific skill and a specific personal/career connection (HS-SOC-CE-46).
+- Portfolio goal card: names a specific skill and a specific personal/career connection ([HS-SOC-CE-46](../../../standards/standards_reference.md#std-hs-soc-ce-46)).
 - Exit-ticket question: teacher uses it to plan Unit 1 reteaching.
 
 **Differentiation:**

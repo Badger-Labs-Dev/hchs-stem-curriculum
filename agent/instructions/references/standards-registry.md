@@ -4,6 +4,11 @@ Verified 2026-12-16. Full exact standard text and tables are in the anchor packs
 `references/standards/`. If a project artifact cites a standard, the code and wording must match
 those packs or a newer official source verified with a URL/retrieval date.
 
+The host repository also has a generated anchored reference for all 237 standards at
+`/paperclip/curriculum-repo/standards/standards_reference.md` (anchors such as `#std-h-ap-02` and
+`#std-3-1-5`). Course Markdown must link every standard code to that reference (see AGENTS.md Hard
+rules); do not edit the generated reference by hand.
+
 ## Primary and supporting anchor sets
 
 | Anchor set | Version / date | Publisher | Source URL | Role |

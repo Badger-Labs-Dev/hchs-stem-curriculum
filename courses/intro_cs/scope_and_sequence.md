@@ -37,9 +37,9 @@ is referenced at least once across the units. Per-unit detailed evidence is in
 
 **Project:** Everyday Algorithm mini-design + peer trace (formative).
 
-**KAS CS 2018 codes:** H-AP-02, H-AP-07, H-CS-01, H-IC-02, H-IC-03
+**KAS CS 2018 codes:** [H-AP-02](../../standards/standards_reference.md#std-h-ap-02), [H-AP-07](../../standards/standards_reference.md#std-h-ap-07), [H-CS-01](../../standards/standards_reference.md#std-h-cs-01), [H-IC-02](../../standards/standards_reference.md#std-h-ic-02), [H-IC-03](../../standards/standards_reference.md#std-h-ic-03)
 
-**CSTA 2026 codes:** HS-ALG-IM-09, HS-SOC-CE-46, HS-SOC-HI-38
+**CSTA 2026 codes:** [HS-ALG-IM-09](../../standards/standards_reference.md#std-hs-alg-im-09), [HS-SOC-CE-46](../../standards/standards_reference.md#std-hs-soc-ce-46), [HS-SOC-HI-38](../../standards/standards_reference.md#std-hs-soc-hi-38)
 
 **Note:** do not assume devices in week 1; all launch activities have an unplugged version.
 
@@ -55,9 +55,9 @@ is referenced at least once across the units. Per-unit detailed evidence is in
 
 **Project:** Interactive Tool (quiz, converter, probability game, or similar) with a one-page design plan, code, and test evidence.
 
-**KAS CS 2018 codes:** H-AP-05, H-AP-06, H-AP-13, H-AP-14, H-AP-23, H-CS-03
+**KAS CS 2018 codes:** [H-AP-05](../../standards/standards_reference.md#std-h-ap-05), [H-AP-06](../../standards/standards_reference.md#std-h-ap-06), [H-AP-13](../../standards/standards_reference.md#std-h-ap-13), [H-AP-14](../../standards/standards_reference.md#std-h-ap-14), [H-AP-23](../../standards/standards_reference.md#std-h-ap-23), [H-CS-03](../../standards/standards_reference.md#std-h-cs-03)
 
-**CSTA 2026 codes:** HS-ALG-PS-01, HS-ALG-PS-02, HS-ALG-PS-03, HS-PRO-RD-17, HS-PRO-TR-19
+**CSTA 2026 codes:** [HS-ALG-PS-01](../../standards/standards_reference.md#std-hs-alg-ps-01), [HS-ALG-PS-02](../../standards/standards_reference.md#std-hs-alg-ps-02), [HS-ALG-PS-03](../../standards/standards_reference.md#std-hs-alg-ps-03), [HS-PRO-RD-17](../../standards/standards_reference.md#std-hs-pro-rd-17), [HS-PRO-TR-19](../../standards/standards_reference.md#std-hs-pro-tr-19)
 
 ### U2 - Functions, Modular Design & Teamwork (4 weeks)
 
@@ -71,9 +71,9 @@ is referenced at least once across the units. Per-unit detailed evidence is in
 
 **Project:** Modular App Sprint: a small team-built tool (may feed the capstone or later projects).
 
-**KAS CS 2018 codes:** H-AP-03, H-AP-08, H-AP-09, H-AP-10, H-AP-11, H-AP-16, H-AP-17, H-AP-18, H-AP-19, H-AP-21, H-AP-22, H-AP-24
+**KAS CS 2018 codes:** [H-AP-03](../../standards/standards_reference.md#std-h-ap-03), [H-AP-08](../../standards/standards_reference.md#std-h-ap-08), [H-AP-09](../../standards/standards_reference.md#std-h-ap-09), [H-AP-10](../../standards/standards_reference.md#std-h-ap-10), [H-AP-11](../../standards/standards_reference.md#std-h-ap-11), [H-AP-16](../../standards/standards_reference.md#std-h-ap-16), [H-AP-17](../../standards/standards_reference.md#std-h-ap-17), [H-AP-18](../../standards/standards_reference.md#std-h-ap-18), [H-AP-19](../../standards/standards_reference.md#std-h-ap-19), [H-AP-21](../../standards/standards_reference.md#std-h-ap-21), [H-AP-22](../../standards/standards_reference.md#std-h-ap-22), [H-AP-24](../../standards/standards_reference.md#std-h-ap-24)
 
-**CSTA 2026 codes:** HS-PRO-PD-12, HS-PRO-PD-13, HS-PRO-PD-14, HS-PRO-PD-15, HS-PRO-RD-18, HS-PRO-TR-20, HS-SOC-CE-45, HS-ALG-IM-10, HS-ALG-IM-11
+**CSTA 2026 codes:** [HS-PRO-PD-12](../../standards/standards_reference.md#std-hs-pro-pd-12), [HS-PRO-PD-13](../../standards/standards_reference.md#std-hs-pro-pd-13), [HS-PRO-PD-14](../../standards/standards_reference.md#std-hs-pro-pd-14), [HS-PRO-PD-15](../../standards/standards_reference.md#std-hs-pro-pd-15), [HS-PRO-RD-18](../../standards/standards_reference.md#std-hs-pro-rd-18), [HS-PRO-TR-20](../../standards/standards_reference.md#std-hs-pro-tr-20), [HS-SOC-CE-45](../../standards/standards_reference.md#std-hs-soc-ce-45), [HS-ALG-IM-10](../../standards/standards_reference.md#std-hs-alg-im-10), [HS-ALG-IM-11](../../standards/standards_reference.md#std-hs-alg-im-11)
 
 ### U3 - Data Structures, Files & Data Collection (5 weeks)
 
@@ -87,9 +87,9 @@ is referenced at least once across the units. Per-unit detailed evidence is in
 
 **Project:** Data Collection & Cleaning: a team dataset (synthetic or locally collected; no personal data).
 
-**KAS CS 2018 codes:** H-AP-15, H-AP-20, H-DA-01, H-DA-02, H-DA-03, H-DA-04, H-DA-05, H-DA-06, H-DA-07, H-IC-04, H-IC-07
+**KAS CS 2018 codes:** [H-AP-15](../../standards/standards_reference.md#std-h-ap-15), [H-AP-20](../../standards/standards_reference.md#std-h-ap-20), [H-DA-01](../../standards/standards_reference.md#std-h-da-01), [H-DA-02](../../standards/standards_reference.md#std-h-da-02), [H-DA-03](../../standards/standards_reference.md#std-h-da-03), [H-DA-04](../../standards/standards_reference.md#std-h-da-04), [H-DA-05](../../standards/standards_reference.md#std-h-da-05), [H-DA-06](../../standards/standards_reference.md#std-h-da-06), [H-DA-07](../../standards/standards_reference.md#std-h-da-07), [H-IC-04](../../standards/standards_reference.md#std-h-ic-04), [H-IC-07](../../standards/standards_reference.md#std-h-ic-07)
 
-**CSTA 2026 codes:** HS-PRO-VD-16, HS-DAT-DC-21, HS-DAT-DC-22, HS-DAT-DC-23, HS-DAT-DC-24
+**CSTA 2026 codes:** [HS-PRO-VD-16](../../standards/standards_reference.md#std-hs-pro-vd-16), [HS-DAT-DC-21](../../standards/standards_reference.md#std-hs-dat-dc-21), [HS-DAT-DC-22](../../standards/standards_reference.md#std-hs-dat-dc-22), [HS-DAT-DC-23](../../standards/standards_reference.md#std-hs-dat-dc-23), [HS-DAT-DC-24](../../standards/standards_reference.md#std-hs-dat-dc-24)
 
 ### U4 - Data Analysis, Modeling & Visualization (4 weeks)
 
@@ -103,9 +103,9 @@ is referenced at least once across the units. Per-unit detailed evidence is in
 
 **Project:** Data Investigation & Interactive Visualization: a community-relevant or school-approved dataset, with citations and a one-page data story.
 
-**KAS CS 2018 codes:** H-DA-04, H-DA-05, H-DA-06, H-DA-07, H-DA-08, H-DA-09, H-IC-07
+**KAS CS 2018 codes:** [H-DA-04](../../standards/standards_reference.md#std-h-da-04), [H-DA-05](../../standards/standards_reference.md#std-h-da-05), [H-DA-06](../../standards/standards_reference.md#std-h-da-06), [H-DA-07](../../standards/standards_reference.md#std-h-da-07), [H-DA-08](../../standards/standards_reference.md#std-h-da-08), [H-DA-09](../../standards/standards_reference.md#std-h-da-09), [H-IC-07](../../standards/standards_reference.md#std-h-ic-07)
 
-**CSTA 2026 codes:** HS-DAT-DC-21, HS-DAT-DI-25, HS-DAT-DI-26, HS-DAT-IM-27, HS-DAT-IM-28
+**CSTA 2026 codes:** [HS-DAT-DC-21](../../standards/standards_reference.md#std-hs-dat-dc-21), [HS-DAT-DI-25](../../standards/standards_reference.md#std-hs-dat-di-25), [HS-DAT-DI-26](../../standards/standards_reference.md#std-hs-dat-di-26), [HS-DAT-IM-27](../../standards/standards_reference.md#std-hs-dat-im-27), [HS-DAT-IM-28](../../standards/standards_reference.md#std-hs-dat-im-28)
 
 ### U5 - Computing Systems, Networks & Cybersecurity (5 weeks)
 
@@ -119,9 +119,9 @@ is referenced at least once across the units. Per-unit detailed evidence is in
 
 **Project:** Security & Network Community Brief: recommendations for a fictional school or parish organization, weighing usability, cost, feasibility, privacy and ethics.
 
-**KAS CS 2018 codes:** H-CS-02, H-CS-04, H-CS-05, H-NI-01, H-NI-02, H-NI-03, H-NI-04, H-NI-05
+**KAS CS 2018 codes:** [H-CS-02](../../standards/standards_reference.md#std-h-cs-02), [H-CS-04](../../standards/standards_reference.md#std-h-cs-04), [H-CS-05](../../standards/standards_reference.md#std-h-cs-05), [H-NI-01](../../standards/standards_reference.md#std-h-ni-01), [H-NI-02](../../standards/standards_reference.md#std-h-ni-02), [H-NI-03](../../standards/standards_reference.md#std-h-ni-03), [H-NI-04](../../standards/standards_reference.md#std-h-ni-04), [H-NI-05](../../standards/standards_reference.md#std-h-ni-05)
 
-**CSTA 2026 codes:** HS-SYS-HW-29, HS-SYS-HW-30, HS-SYS-SE-31, HS-SYS-SE-32, HS-SYS-SE-33, HS-SYS-NT-34, HS-SYS-NT-35, HS-SYS-IM-36, HS-SYS-IM-37
+**CSTA 2026 codes:** [HS-SYS-HW-29](../../standards/standards_reference.md#std-hs-sys-hw-29), [HS-SYS-HW-30](../../standards/standards_reference.md#std-hs-sys-hw-30), [HS-SYS-SE-31](../../standards/standards_reference.md#std-hs-sys-se-31), [HS-SYS-SE-32](../../standards/standards_reference.md#std-hs-sys-se-32), [HS-SYS-SE-33](../../standards/standards_reference.md#std-hs-sys-se-33), [HS-SYS-NT-34](../../standards/standards_reference.md#std-hs-sys-nt-34), [HS-SYS-NT-35](../../standards/standards_reference.md#std-hs-sys-nt-35), [HS-SYS-IM-36](../../standards/standards_reference.md#std-hs-sys-im-36), [HS-SYS-IM-37](../../standards/standards_reference.md#std-hs-sys-im-37)
 
 **Note:** defensive security only; no exploitation instructions or live attack tools.
 
@@ -137,9 +137,9 @@ is referenced at least once across the units. Per-unit detailed evidence is in
 
 **Project:** Responsible Design Brief: propose a human-centered computing solution (with AI/data components) for a local need, with benefits/harms analysis and accessibility plan.
 
-**KAS CS 2018 codes:** H-AP-01, H-AP-12, H-IC-01, H-IC-05, H-IC-06, H-IC-08, H-DA-09
+**KAS CS 2018 codes:** [H-AP-01](../../standards/standards_reference.md#std-h-ap-01), [H-AP-12](../../standards/standards_reference.md#std-h-ap-12), [H-IC-01](../../standards/standards_reference.md#std-h-ic-01), [H-IC-05](../../standards/standards_reference.md#std-h-ic-05), [H-IC-06](../../standards/standards_reference.md#std-h-ic-06), [H-IC-08](../../standards/standards_reference.md#std-h-ic-08), [H-DA-09](../../standards/standards_reference.md#std-h-da-09)
 
-**CSTA 2026 codes:** HS-ALG-PS-04, HS-ALG-PS-05, HS-ALG-ML-06, HS-ALG-ML-07, HS-ALG-ML-08, HS-ALG-IM-09, HS-DAT-IM-27, HS-DAT-IM-28, HS-SOC-HI-39, HS-SOC-ET-40, HS-SOC-ET-41, HS-SOC-ET-42, HS-SOC-HU-43, HS-SOC-HU-44, HS-SYS-IM-37
+**CSTA 2026 codes:** [HS-ALG-PS-04](../../standards/standards_reference.md#std-hs-alg-ps-04), [HS-ALG-PS-05](../../standards/standards_reference.md#std-hs-alg-ps-05), [HS-ALG-ML-06](../../standards/standards_reference.md#std-hs-alg-ml-06), [HS-ALG-ML-07](../../standards/standards_reference.md#std-hs-alg-ml-07), [HS-ALG-ML-08](../../standards/standards_reference.md#std-hs-alg-ml-08), [HS-ALG-IM-09](../../standards/standards_reference.md#std-hs-alg-im-09), [HS-DAT-IM-27](../../standards/standards_reference.md#std-hs-dat-im-27), [HS-DAT-IM-28](../../standards/standards_reference.md#std-hs-dat-im-28), [HS-SOC-HI-39](../../standards/standards_reference.md#std-hs-soc-hi-39), [HS-SOC-ET-40](../../standards/standards_reference.md#std-hs-soc-et-40), [HS-SOC-ET-41](../../standards/standards_reference.md#std-hs-soc-et-41), [HS-SOC-ET-42](../../standards/standards_reference.md#std-hs-soc-et-42), [HS-SOC-HU-43](../../standards/standards_reference.md#std-hs-soc-hu-43), [HS-SOC-HU-44](../../standards/standards_reference.md#std-hs-soc-hu-44), [HS-SYS-IM-37](../../standards/standards_reference.md#std-hs-sys-im-37)
 
 **Note:** AI literacy is conceptual and evaluative, not model-building from scratch; no paid AI subscriptions required.
 
@@ -155,9 +155,9 @@ is referenced at least once across the units. Per-unit detailed evidence is in
 
 **Project:** Capstone: individual or team artifact (tool, data story, AI-literacy resource, or school/parish automation) that is low-cost and privacy-safe; optional service-hours linkage.
 
-**KAS CS 2018 codes:** H-AP-04, H-CS-01, H-IC-05
+**KAS CS 2018 codes:** [H-AP-04](../../standards/standards_reference.md#std-h-ap-04), [H-CS-01](../../standards/standards_reference.md#std-h-cs-01), [H-IC-05](../../standards/standards_reference.md#std-h-ic-05)
 
-**CSTA 2026 codes:** HS-ALG-IM-11, HS-ALG-IM-09, HS-SOC-ET-42, HS-PRO-TR-20
+**CSTA 2026 codes:** [HS-ALG-IM-11](../../standards/standards_reference.md#std-hs-alg-im-11), [HS-ALG-IM-09](../../standards/standards_reference.md#std-hs-alg-im-09), [HS-SOC-ET-42](../../standards/standards_reference.md#std-hs-soc-et-42), [HS-PRO-TR-20](../../standards/standards_reference.md#std-hs-pro-tr-20)
 
 ### U8 - Buffer, Review & Showcase (1 week)
 

@@ -45,22 +45,22 @@ Standards are external benchmarks for this private Catholic school; the Diocese 
 
 | Code | Set | Exact standard statement | Evidence in this unit |
 |---|---|---|---|
-| H-AP-05 | KAS CS 2018 | Decompose problems into smaller components through systematic analysis, using constructs such as procedures, modules, and/or objects. | Day 16 decomposition worksheet; Interactive Tool design specification (inputs, processes, outputs, sub-steps); Quiz 1 Part D; Quiz 2 Part E; project rubric criterion 1 |
-| H-AP-14 | KAS CS 2018 | Evaluate algorithms in terms of their efficiency, correctness, and clarity.* | Labs 2-3 and project code review/test tables; Quiz 1 Part E; Quiz 2 Part D (loop vs. formula comparison); project rubric criterion 4 |
-| H-AP-23 | KAS CS 2018 | Evaluate key qualities (including correctness, usability, readability, and efficiency) of a program.* | Day 10, 23-27 readability/code review checklists; project README and self-evaluation; Quiz 2 Part D; project rubric criterion 4 |
-| H-CS-03 | KAS CS 2018 | Develop guidelines that convey systematic troubleshooting strategies that others can use to identify and fix errors. | Debugging log (minimum 5 entries); Day 9 troubleshooting guide; Quiz 1 Parts B/E; Quiz 2 Part C; debugging-log rubric |
-| HS-ALG-PS-01 | CSTA 2026 | Design an algorithm using appropriate data structures to solve a problem or express an idea. | Day 16-17 design work; Interactive Tool design spec choosing variables and lists; Quiz 1 Part D; Quiz 2 Part E; project rubric criterion 1 |
-| HS-ALG-PS-02 | CSTA 2026 | Optimize the design of an algorithm using procedural abstraction and control structures. | Control-structure choices in Labs 2-3 and project (Days 8, 14, 16, 21, 23); pseudocode sub-steps; Quiz 1 Part D; Quiz 2 Part E; project rubric criterion 1 |
-| HS-ALG-PS-03 | CSTA 2026 | Evaluate algorithms for efficiency, correctness, and clarity, using metrics or test cases. | Test tables with normal, boundary, and invalid cases (Labs 2-3, project, Days 10, 24); Quiz 1 Part E; Quiz 2 Parts C-D; project rubric criterion 3 |
-| HS-PRO-RD-17 | CSTA 2026 | Analyze how a segment of code works, including the role of parameters, return values, and data structures. | Code-reading stations (Day 19); built-in function parameters/returns (Day 18); Quiz 1 Part A; Quiz 2 Parts A-B; demo/code walkthrough (Day 28) |
-| HS-PRO-TR-19 | CSTA 2026 | Evaluate a computing technology’s alignment with design specifications and responsible design values, including its correctness, effectiveness, and user experience. | Design spec ↔ test results ↔ user feedback alignment (Days 21-28); project reflection; Quiz 2 Part E; project rubric criterion 3 |
+| [H-AP-05](../../../standards/standards_reference.md#std-h-ap-05) | KAS CS 2018 | Decompose problems into smaller components through systematic analysis, using constructs such as procedures, modules, and/or objects. | Day 16 decomposition worksheet; Interactive Tool design specification (inputs, processes, outputs, sub-steps); Quiz 1 Part D; Quiz 2 Part E; project rubric criterion 1 |
+| [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14) | KAS CS 2018 | Evaluate algorithms in terms of their efficiency, correctness, and clarity.* | Labs 2-3 and project code review/test tables; Quiz 1 Part E; Quiz 2 Part D (loop vs. formula comparison); project rubric criterion 4 |
+| [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23) | KAS CS 2018 | Evaluate key qualities (including correctness, usability, readability, and efficiency) of a program.* | Day 10, 23-27 readability/code review checklists; project README and self-evaluation; Quiz 2 Part D; project rubric criterion 4 |
+| [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03) | KAS CS 2018 | Develop guidelines that convey systematic troubleshooting strategies that others can use to identify and fix errors. | Debugging log (minimum 5 entries); Day 9 troubleshooting guide; Quiz 1 Parts B/E; Quiz 2 Part C; debugging-log rubric |
+| [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01) | CSTA 2026 | Design an algorithm using appropriate data structures to solve a problem or express an idea. | Day 16-17 design work; Interactive Tool design spec choosing variables and lists; Quiz 1 Part D; Quiz 2 Part E; project rubric criterion 1 |
+| [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02) | CSTA 2026 | Optimize the design of an algorithm using procedural abstraction and control structures. | Control-structure choices in Labs 2-3 and project (Days 8, 14, 16, 21, 23); pseudocode sub-steps; Quiz 1 Part D; Quiz 2 Part E; project rubric criterion 1 |
+| [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03) | CSTA 2026 | Evaluate algorithms for efficiency, correctness, and clarity, using metrics or test cases. | Test tables with normal, boundary, and invalid cases (Labs 2-3, project, Days 10, 24); Quiz 1 Part E; Quiz 2 Parts C-D; project rubric criterion 3 |
+| [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17) | CSTA 2026 | Analyze how a segment of code works, including the role of parameters, return values, and data structures. | Code-reading stations (Day 19); built-in function parameters/returns (Day 18); Quiz 1 Part A; Quiz 2 Parts A-B; demo/code walkthrough (Day 28) |
+| [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19) | CSTA 2026 | Evaluate a computing technology’s alignment with design specifications and responsible design values, including its correctness, effectiveness, and user experience. | Design spec ↔ test results ↔ user feedback alignment (Days 21-28); project reflection; Quiz 2 Part E; project rubric criterion 3 |
 
 ### 2.2 Exposure / supporting anchors addressed in Unit 1
 
 | Code | Set | Exact standard statement | How it is addressed |
 |---|---|---|---|
-| H-AP-06 | KAS CS 2018 | Justify the selection of specific control structures when tradeoffs involve implementation, readability, and program performance and explain the benefits and drawbacks of choices made. | Day 14 "for vs. while" justification cards; Quiz 2 Part D algorithm comparison; project design rationale |
-| H-AP-13 | KAS CS 2018 | Use and adapt classic algorithms to solve computational problems.* | Classic loop patterns: accumulator, counting, running maximum/longest, digit sum, input validation, and a nested-loop multiplication table (Days 11-17; extension adds max/min without built-ins) |
+| [H-AP-06](../../../standards/standards_reference.md#std-h-ap-06) | KAS CS 2018 | Justify the selection of specific control structures when tradeoffs involve implementation, readability, and program performance and explain the benefits and drawbacks of choices made. | Day 14 "for vs. while" justification cards; Quiz 2 Part D algorithm comparison; project design rationale |
+| [H-AP-13](../../../standards/standards_reference.md#std-h-ap-13) | KAS CS 2018 | Use and adapt classic algorithms to solve computational problems.* | Classic loop patterns: accumulator, counting, running maximum/longest, digit sum, input validation, and a nested-loop multiplication table (Days 11-17; extension adds max/min without built-ins) |
 
 ### 2.3 Supporting anchors (not primary mastery claims)
 
@@ -71,13 +71,13 @@ Standards are external benchmarks for this private Catholic school; the Diocese 
 
 ### 2.4 Scope alignment note — flag for teacher review
 
-The v0.1 scope and sequence maps HS-ALG-PS-01, HS-ALG-PS-02, and HS-PRO-RD-17 to Unit 1, while also placing user-defined functions/procedures in Unit 2 and lists/tuples/dictionaries in Unit 3. To keep the sequence coherent and avoid teaching the same content twice, Unit 1 handles these anchors at an **initial, foundational level**:
+The v0.1 scope and sequence maps [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01), [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02), and [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17) to Unit 1, while also placing user-defined functions/procedures in Unit 2 and lists/tuples/dictionaries in Unit 3. To keep the sequence coherent and avoid teaching the same content twice, Unit 1 handles these anchors at an **initial, foundational level**:
 
-- **HS-ALG-PS-01 (appropriate data structures):** Unit 1 teaches scalar variables (`int`, `float`, `str`, `bool`) and a **light-touch introduction to lists** (list literal, indexing, `len`, `append`, iteration) because students need a simple collection for the Interactive Tool (for example, quiz questions or scores). Lists, tuples, dictionaries, file data, and data dictionaries are deepened in Unit 3.
-- **HS-ALG-PS-02 (procedural abstraction and control structures):** Unit 1 emphasizes choosing and combining control structures (conditionals, `for`, `while`) and names reusable sub-steps in pseudocode/design. User-defined functions with parameters and return values are taught and mastered in Unit 2. Unit 1 does **not** require students to write `def` functions.
-- **HS-PRO-RD-17 (parameters, return values, data structures):** Unit 1 analyzes code that calls built-in functions (`input`, `print`, `int`, `float`, `len`, `round`, `range`, `random.randint`) and explains their arguments/parameters and return values, along with variables, strings, and lists. User-defined function parameters/returns are deepened in Unit 2.
+- **[HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01) (appropriate data structures):** Unit 1 teaches scalar variables (`int`, `float`, `str`, `bool`) and a **light-touch introduction to lists** (list literal, indexing, `len`, `append`, iteration) because students need a simple collection for the Interactive Tool (for example, quiz questions or scores). Lists, tuples, dictionaries, file data, and data dictionaries are deepened in Unit 3.
+- **[HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02) (procedural abstraction and control structures):** Unit 1 emphasizes choosing and combining control structures (conditionals, `for`, `while`) and names reusable sub-steps in pseudocode/design. User-defined functions with parameters and return values are taught and mastered in Unit 2. Unit 1 does **not** require students to write `def` functions.
+- **[HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17) (parameters, return values, data structures):** Unit 1 analyzes code that calls built-in functions (`input`, `print`, `int`, `float`, `len`, `round`, `range`, `random.randint`) and explains their arguments/parameters and return values, along with variables, strings, and lists. User-defined function parameters/returns are deepened in Unit 2.
 
-**Decision needed:** Confirm whether this initial-mastery interpretation is acceptable, or whether the scope should be revised to move HS-ALG-PS-01/02 and HS-PRO-RD-17 fully to Units 2-3. The current packet flags this transparently rather than implying mastery that has not yet been taught.
+**Decision needed:** Confirm whether this initial-mastery interpretation is acceptable, or whether the scope should be revised to move [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01)/02 and [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17) fully to Units 2-3. The current packet flags this transparently rather than implying mastery that has not yet been taught.
 
 **No conflict with reviewed artifacts is silently changed.** The v0.1 scope and traceability files remain untouched; proposed evidence rows are in `traceability/standards_traceability_v0.2_proposed.csv`.
 
@@ -108,61 +108,61 @@ By the end of Unit 1, students can:
 
 | Day | Focus | Priority / exposure codes | Main evidence |
 |---|---|---|---|
-| 1 | From algorithms to programs; Python environment; first program; intro to errors | HS-PRO-RD-17 (intro); H-CS-03 (intro); H-AP-02 (support) | `u1_hello.py`; prediction vs. output; debugging log entry #1 |
-| 2 | Variables and data types (`int`, `float`, `str`, `bool`); `type()`; f-strings | HS-ALG-PS-01; HS-PRO-RD-17; H-AP-23 (clarity) | `u1_profile_card.py`; variable trace; check #1 |
-| 3 | `input()` and type conversion (`int`, `float`, `str`); `ValueError`/`TypeError` preview | HS-PRO-RD-17; H-CS-03; HS-ALG-PS-01 | `u1_greeting_input.py`; `u1_age_in_ten.py`; debugging log |
-| 4 | Expressions, arithmetic, precedence, `/`, `//`, `%`, `**`; unit conversion; floating point | HS-ALG-PS-02; HS-PRO-RD-17; H-AP-14; KAS Math MP.2/MP.6, KY.HS.N.4/N.6 | `u1_expressions.py`; `u1_temperature_converter.py`; test 3 cases |
-| 5 | Strings: indexing, slicing, methods, concatenation; **Lab 1**; Week 1 check | HS-PRO-RD-17; HS-ALG-PS-01; H-AP-23 | `u1_string_basics.py`; Lab 1; Week 1 check |
+| 1 | From algorithms to programs; Python environment; first program; intro to errors | [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17) (intro); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03) (intro); [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02) (support) | `u1_hello.py`; prediction vs. output; debugging log entry #1 |
+| 2 | Variables and data types (`int`, `float`, `str`, `bool`); `type()`; f-strings | [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01); [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23) (clarity) | `u1_profile_card.py`; variable trace; check #1 |
+| 3 | `input()` and type conversion (`int`, `float`, `str`); `ValueError`/`TypeError` preview | [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03); [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01) | `u1_greeting_input.py`; `u1_age_in_ten.py`; debugging log |
+| 4 | Expressions, arithmetic, precedence, `/`, `//`, `%`, `**`; unit conversion; floating point | [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02); [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14); KAS Math MP.2/MP.6, KY.HS.N.4/N.6 | `u1_expressions.py`; `u1_temperature_converter.py`; test 3 cases |
+| 5 | Strings: indexing, slicing, methods, concatenation; **Lab 1**; Week 1 check | [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17); [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23) | `u1_string_basics.py`; Lab 1; Week 1 check |
 
 ### Week 2 — Boolean logic, conditionals, debugging; Lab 2
 
 | Day | Focus | Priority / exposure codes | Main evidence |
 |---|---|---|---|
-| 6 | Boolean logic and comparison operators; truth tables | HS-ALG-PS-02; HS-ALG-PS-03; HS-PRO-RD-17 | `u1_boolean_demo.py`; truth-table worksheet; check #2 |
-| 7 | `if`/`else`, syntax, indentation, flowchart ↔ code | HS-ALG-PS-02; HS-PRO-RD-17; H-CS-03 | `u1_if_else_demo.py`; trace; check #3 |
-| 8 | `elif` chains, ordering, nested conditions, boundary cases | HS-ALG-PS-02; HS-ALG-PS-03; H-AP-23 | `u1_grade_classifier.py`; `u1_ticket_price.py`; boundary trace |
-| 9 | Debugging: syntax, runtime, logic errors; tracebacks; troubleshooting process | H-CS-03 (priority); H-AP-14; H-AP-23 | `u1_bug_hunt_buggy.py` → fixed; debugging log; Lab 2 launch |
-| 10 | **Lab 2: Decision Tool** completion; peer code review; Week 2 check | H-AP-14; H-AP-23; H-CS-03; HS-ALG-PS-03; HS-PRO-TR-19 | Lab 2 + test table; code review; Week 2 check |
+| 6 | Boolean logic and comparison operators; truth tables | [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03); [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17) | `u1_boolean_demo.py`; truth-table worksheet; check #2 |
+| 7 | `if`/`else`, syntax, indentation, flowchart ↔ code | [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02); [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03) | `u1_if_else_demo.py`; trace; check #3 |
+| 8 | `elif` chains, ordering, nested conditions, boundary cases | [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23) | `u1_grade_classifier.py`; `u1_ticket_price.py`; boundary trace |
+| 9 | Debugging: syntax, runtime, logic errors; tracebacks; troubleshooting process | [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03) (priority); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23) | `u1_bug_hunt_buggy.py` → fixed; debugging log; Lab 2 launch |
+| 10 | **Lab 2: Decision Tool** completion; peer code review; Week 2 check | [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03); [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19) | Lab 2 + test table; code review; Week 2 check |
 
 ### Week 3 — Loops, accumulators, tracing; Lab 3
 
 | Day | Focus | Priority / exposure codes | Main evidence |
 |---|---|---|---|
-| 11 | `for` loops and `range()`; loop trace tables | HS-ALG-PS-02; HS-ALG-PS-03; HS-PRO-RD-17 | `u1_for_range_demo.py`; trace; check #4 |
-| 12 | Accumulator pattern; looping over strings; light-touch lists | HS-ALG-PS-01; HS-ALG-PS-02; HS-ALG-PS-03 | `u1_count_vowels.py`; `u1_digit_sum.py`; trace tables |
-| 13 | `while` loops, sentinels, input validation, infinite loops | HS-ALG-PS-02; HS-ALG-PS-03; H-CS-03 | `u1_while_sum.py`; `u1_input_validation.py`; debugging log |
-| 14 | Choosing `for` vs. `while`; loop tracing; nested loops extension; **Lab 3** launch | H-AP-06 (exposure); H-AP-13 (exposure); HS-ALG-PS-02/03; H-AP-14 | Loop-choice cards; `u1_code_reading_sample.py`; Lab 3 draft |
-| 15 | **Lab 3: Study Log Summary** completion; Week 3 check | HS-ALG-PS-01/02/03; H-AP-14; H-AP-23; H-CS-03; HS-PRO-RD-17 | Lab 3 + tests; Week 3 check; debugging log |
+| 11 | `for` loops and `range()`; loop trace tables | [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03); [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17) | `u1_for_range_demo.py`; trace; check #4 |
+| 12 | Accumulator pattern; looping over strings; light-touch lists | [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01); [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03) | `u1_count_vowels.py`; `u1_digit_sum.py`; trace tables |
+| 13 | `while` loops, sentinels, input validation, infinite loops | [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03) | `u1_while_sum.py`; `u1_input_validation.py`; debugging log |
+| 14 | Choosing `for` vs. `while`; loop tracing; nested loops extension; **Lab 3** launch | [H-AP-06](../../../standards/standards_reference.md#std-h-ap-06) (exposure); [H-AP-13](../../../standards/standards_reference.md#std-h-ap-13) (exposure); [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02)/03; [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14) | Loop-choice cards; `u1_code_reading_sample.py`; Lab 3 draft |
+| 15 | **Lab 3: Study Log Summary** completion; Week 3 check | [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01)/02/03; [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03); [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17) | Lab 3 + tests; Week 3 check; debugging log |
 
 ### Week 4 — Decomposition, lists, built-ins, code reading; Mid-Unit Practical
 
 | Day | Focus | Priority / exposure codes | Main evidence |
 |---|---|---|---|
-| 16 | Decomposition, stepwise refinement, pseudocode, data-structure choice | H-AP-05 (priority); HS-ALG-PS-01/02; H-AP-14 | Decomposition worksheet; project idea decomposition |
-| 17 | Lists (light introduction): literals, indexing, `len`, `append`, iteration | HS-ALG-PS-01; HS-PRO-RD-17; H-AP-23 | `u1_list_basics.py`; `u1_list_total.py`; check #5 |
-| 18 | Built-in functions (parameters/returns) and `random`; probability simulation | HS-PRO-RD-17 (priority); HS-ALG-PS-03; H-AP-14 | `u1_builtin_functions.py`; `u1_dice_roll.py`; `u1_probability_sim.py` |
-| 19 | Code reading stations: trace, explain, identify parameters/returns/data structures | HS-PRO-RD-17; H-AP-14; H-AP-23 | Code-reading stations; plain-English explanations; check #6 |
-| 20 | **Mid-Unit Practical (Quiz 1, 40 pts)**; project proposal/design draft | HS-PRO-RD-17; HS-ALG-PS-01/02/03; H-AP-05/14/23; H-CS-03 | Quiz 1; project proposal |
+| 16 | Decomposition, stepwise refinement, pseudocode, data-structure choice | [H-AP-05](../../../standards/standards_reference.md#std-h-ap-05) (priority); [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01)/02; [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14) | Decomposition worksheet; project idea decomposition |
+| 17 | Lists (light introduction): literals, indexing, `len`, `append`, iteration | [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01); [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23) | `u1_list_basics.py`; `u1_list_total.py`; check #5 |
+| 18 | Built-in functions (parameters/returns) and `random`; probability simulation | [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17) (priority); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14) | `u1_builtin_functions.py`; `u1_dice_roll.py`; `u1_probability_sim.py` |
+| 19 | Code reading stations: trace, explain, identify parameters/returns/data structures | [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23) | Code-reading stations; plain-English explanations; check #6 |
+| 20 | **Mid-Unit Practical (Quiz 1, 40 pts)**; project proposal/design draft | [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17); [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01)/02/03; [H-AP-05](../../../standards/standards_reference.md#std-h-ap-05)/14/23; [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03) | Quiz 1; project proposal |
 
 ### Week 5 — Interactive Tool project build and iteration
 
 | Day | Focus | Priority / exposure codes | Main evidence |
 |---|---|---|---|
-| 21 | Project design specification and test plan (normal/boundary/invalid) | HS-ALG-PS-01/03; H-AP-05; HS-PRO-TR-19; H-AP-23 | Design spec; test plan; teacher checkpoint |
-| 22 | Build Sprint 1: skeleton, inputs, validation, first core feature | H-AP-05; HS-ALG-PS-01/02; H-CS-03; H-AP-14 | Working v1; test table entries; debugging log |
-| 23 | Build Sprint 2: main logic, readability, peer code review #1 | HS-ALG-PS-02; H-AP-23; H-AP-14; HS-PRO-RD-17; HS-PRO-TR-19 | v2; peer review notes; readability checklist |
-| 24 | Testing, boundary/invalid cases, debugging clinic | HS-ALG-PS-03; H-CS-03; H-AP-14; HS-PRO-TR-19 | Test table (8+ cases); bug fixes; debugging log |
-| 25 | User feedback and responsible design review; plan refinements | HS-PRO-TR-19; H-AP-23; H-CS-03 | User test notes; feedback triage; refinement plan |
+| 21 | Project design specification and test plan (normal/boundary/invalid) | [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01)/03; [H-AP-05](../../../standards/standards_reference.md#std-h-ap-05); [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23) | Design spec; test plan; teacher checkpoint |
+| 22 | Build Sprint 1: skeleton, inputs, validation, first core feature | [H-AP-05](../../../standards/standards_reference.md#std-h-ap-05); [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01)/02; [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14) | Working v1; test table entries; debugging log |
+| 23 | Build Sprint 2: main logic, readability, peer code review #1 | [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14); [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17); [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19) | v2; peer review notes; readability checklist |
+| 24 | Testing, boundary/invalid cases, debugging clinic | [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14); [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19) | Test table (8+ cases); bug fixes; debugging log |
+| 25 | User feedback and responsible design review; plan refinements | [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03) | User test notes; feedback triage; refinement plan |
 
 ### Week 6 — Refine, document, showcase, final practical, reflection
 
 | Day | Focus | Priority / exposure codes | Main evidence |
 |---|---|---|---|
-| 26 | Refine to v2; write README and test summary; evaluate alignment with spec | HS-PRO-TR-19; HS-ALG-PS-03; H-AP-23; H-AP-14 | Final v2; README; test summary; debugging log |
-| 27 | Final checks, submission checklist, teacher conferences/checkpoints | H-AP-05; H-AP-14; H-AP-23; H-CS-03; HS-ALG-PS-03; HS-PRO-TR-19 | Complete project packet; conference notes |
-| 28 | Showcase and code walkthroughs (explain a code segment) | HS-PRO-RD-17; HS-PRO-TR-19; H-AP-23 | Walkthrough; peer feedback forms |
+| 26 | Refine to v2; write README and test summary; evaluate alignment with spec | [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14) | Final v2; README; test summary; debugging log |
+| 27 | Final checks, submission checklist, teacher conferences/checkpoints | [H-AP-05](../../../standards/standards_reference.md#std-h-ap-05); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03); [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19) | Complete project packet; conference notes |
+| 28 | Showcase and code walkthroughs (explain a code segment) | [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17); [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23) | Walkthrough; peer feedback forms |
 | 29 | **Unit 1 Final Practical (Quiz 2, 40 pts)** | All Unit 1 priority anchors | Quiz 2 |
-| 30 | Reflection, portfolio, bridge to Unit 2 (functions/modular design); buffer/retakes | H-AP-05; H-AP-14; H-AP-23; H-CS-03; HS-PRO-TR-19 | Reflection; portfolio checklist; self-assessment |
+| 30 | Reflection, portfolio, bridge to Unit 2 (functions/modular design); buffer/retakes | [H-AP-05](../../../standards/standards_reference.md#std-h-ap-05); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03); [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19) | Reflection; portfolio checklist; self-assessment |
 
 ### Block-schedule adaptation
 
@@ -171,7 +171,7 @@ If the school uses 90-minute blocks, pair consecutive days (1-2, 3-4, etc.) with
 ### Pacing guardrails
 
 - **Protect first:** Labs 1-3, Mid-Unit Practical, project build/test/feedback days (21-26), showcase (28), Final Practical (29), and the debugging log.
-- **Can compress or move to enrichment:** Day 14 nested loops; Day 18 probability simulation (students can still meet HS-PRO-RD-17 via built-ins); Day 27 extension work; Day 30 buffer.
+- **Can compress or move to enrichment:** Day 14 nested loops; Day 18 probability simulation (students can still meet [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17) via built-ins); Day 27 extension work; Day 30 buffer.
 - **If devices are unavailable for an extended period:** teach Unit 1 as a "paper Python" course using printed code, trace tables, and human-computer simulation (see `08_unit1_offline_fallback_kit.md`), and have students submit a flowchart/pseudocode Interactive Tool with a paper test plan. The rubric criteria remain the same.
 - **If devices are limited (station rotation):** rotate timed stations; pair programming (driver/navigator) doubles device access without lowering the reasoning demand; offline trace stations run in parallel.
 - **Re-entry after interruptions:** use 5-minute retrieval starters from the check bank; maintain the debugging log and portfolio so students do not depend on memory alone.
@@ -274,7 +274,7 @@ These weights align with the course blueprint's assessment principles (practice/
 
 ### Academic integrity and AI use (draft — school approval required)
 - Default for graded code: write your own code; cite any external code, library, or AI assistance in comments and in the README; be able to explain every part of your submission in a code walkthrough.
-- Students may analyze AI-generated code as a taught skill in Unit 2 (HS-PRO-RD-18) and Unit 6; Unit 1 focuses on building and verifying their own code.
+- Students may analyze AI-generated code as a taught skill in Unit 2 ([HS-PRO-RD-18](../../../standards/standards_reference.md#std-hs-pro-rd-18)) and Unit 6; Unit 1 focuses on building and verifying their own code.
 - Do not use AI-detection tools as proof of misconduct. Use process evidence (plans, drafts, test logs, conferences) and brief oral explanations.
 - Confirm the school's acceptable-use and technology policy and adapt this section.
 
@@ -344,7 +344,7 @@ Unit 1 is device-rich by design, but every device activity has a paper fallback.
 ### Still needs teacher/principal review or confirmation
 
 1. **Device and Python policy:** confirm Python 3 installation/version, approved editor (IDLE or local IDE), and whether any browser Python environment is permitted. Do not assume accounts.
-2. **Scope alignment decision (Section 2.4):** confirm the initial-mastery treatment of HS-ALG-PS-01, HS-ALG-PS-02, and HS-PRO-RD-17 in Unit 1, with deepening in Units 2-3. This is the main instructional-design choice requiring sign-off.
+2. **Scope alignment decision (Section 2.4):** confirm the initial-mastery treatment of [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01), [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02), and [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17) in Unit 1, with deepening in Units 2-3. This is the main instructional-design choice requiring sign-off.
 3. **Schedule and pacing:** confirm 45-50 minute periods/5 days per week or adapt to block schedule; verify calendar interruptions.
 4. **Grading weights, retake policy, and reporting format:** confirm against school policy.
 5. **Project options and user-feedback protocol:** confirm acceptable project choices and whether students may test with peers outside class (use fictional users/data; no PII).

@@ -46,7 +46,7 @@ The packets are written for a full-year Introduction to Engineering elective for
 - Teacher-approved, inspected hand tools (for example, screwdriver, pliers, or C-clamp) for supervised practical stations.
 - De-energized training extinguisher or labeled prop; students never discharge a live extinguisher.
 - Digital scale or multimeter—not needed for Unit 0 core.
-- Power tools, 3D printer, and kits—**not promised**; indicators 1.3.2–1.3.4 remain conditional.
+- Power tools, 3D printer, and kits—**not promised**; indicators [1.3.2](../../../standards/standards_reference.md#std-1-3-2)–[1.3.4](../../../standards/standards_reference.md#std-1-3-4) remain conditional.
 
 **Budget:** No specialized equipment purchase is required for the core. Use ordinary classroom consumables and reusable scissors/rulers. If safe scissors/rulers or required PPE are unavailable, pause the tool portion and use paper-only safety demonstrations until resolved. Do not require families to buy equipment.
 
@@ -155,7 +155,7 @@ The packets explicitly state or imply by clear non-claim wording that:
 - Alignment to KDE CTE Engineering Technology Engineering I indicators is a **benchmark alignment only**. It does **not** make the course an approved CTE program or pathway and does **not** confer dual credit.
 - There is **no PLTW affiliation or PLTW course title**.
 - No Power tools, 3D printer, robotics kits, shop access, or paid CAD/software are promised.
-- Equipment-dependent indicators **1.3.2, 1.3.3, and 1.3.4** remain conditional and are not promised in Unit 0; all eight conditional CTE indicators remain flagged in the traceability matrix.
+- Equipment-dependent indicators **[1.3.2](../../../standards/standards_reference.md#std-1-3-2), [1.3.3](../../../standards/standards_reference.md#std-1-3-3), and [1.3.4](../../../standards/standards_reference.md#std-1-3-4)** remain conditional and are not promised in Unit 0; all eight conditional CTE indicators remain flagged in the traceability matrix.
 - No NASA, OSHA, NSPE, ABET, BLS, or university endorsement is claimed. Students completing the safety quiz are not “OSHA certified.”
 
 ---

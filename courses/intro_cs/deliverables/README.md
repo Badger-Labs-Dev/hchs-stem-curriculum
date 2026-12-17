@@ -59,8 +59,8 @@ Every unit includes period-level lesson plans, student readings and handouts, la
 | `units/unit0/04_unit0_assessments_and_answer_keys.md` | Daily checks and answer notes, Everyday Algorithm Mini-Design rubric and exemplars, 30-point Unit 0 Quiz, answer key and scoring guide, Support/Extension quiz versions, and retake guidance |
 | `units/unit0/05_unit0_offline_fallback_kit.md` | Paper/offline asset kit and fallback map for every Unit 0 activity, including flowchart symbols, command cards, scenario cards, timeline cards, and paper IPO trace cards |
 
-**Unit 0 priority anchors assessed:** `H-AP-02`, `H-IC-02`, `HS-ALG-IM-09`, `HS-SOC-CE-46`.
-**Unit 0 exposure anchors:** `H-AP-07`, `H-CS-01`, `H-IC-03`, `HS-SOC-HI-38`.
+**Unit 0 priority anchors assessed:** [`H-AP-02`](../../../standards/standards_reference.md#std-h-ap-02), [`H-IC-02`](../../../standards/standards_reference.md#std-h-ic-02), [`HS-ALG-IM-09`](../../../standards/standards_reference.md#std-hs-alg-im-09), [`HS-SOC-CE-46`](../../../standards/standards_reference.md#std-hs-soc-ce-46).
+**Unit 0 exposure anchors:** [`H-AP-07`](../../../standards/standards_reference.md#std-h-ap-07), [`H-CS-01`](../../../standards/standards_reference.md#std-h-cs-01), [`H-IC-03`](../../../standards/standards_reference.md#std-h-ic-03), [`HS-SOC-HI-38`](../../../standards/standards_reference.md#std-hs-soc-hi-38).
 
 ### Unit 1 — Algorithms & Programming Foundations in Python (6 weeks)
 
@@ -75,15 +75,15 @@ Every unit includes period-level lesson plans, student readings and handouts, la
 | `units/unit1/07_unit1_project_guide.md` | Interactive Tool project brief, constraints, milestones, deliverables, 100-point rubric tied to priority anchors, exemplars, tiers, test-table template, and teacher notes |
 | `units/unit1/08_unit1_offline_fallback_kit.md` | Paper/offline assets and fallback map for every device activity, including printed code cards, human-computer simulation, trace tables, bug cards, paper tests, and paper project prototype |
 
-**Unit 1 priority anchors assessed:** `H-AP-05`, `H-AP-14`, `H-AP-23`, `H-CS-03`, `HS-ALG-PS-01`, `HS-ALG-PS-02`, `HS-ALG-PS-03`, `HS-PRO-RD-17`, `HS-PRO-TR-19`.
-**Unit 1 exposure anchors:** `H-AP-06`, `H-AP-13`.
-**Preview only in Unit 1:** `HS-PRO-VD-16` (mastery remains in Unit 3).
+**Unit 1 priority anchors assessed:** [`H-AP-05`](../../../standards/standards_reference.md#std-h-ap-05), [`H-AP-14`](../../../standards/standards_reference.md#std-h-ap-14), [`H-AP-23`](../../../standards/standards_reference.md#std-h-ap-23), [`H-CS-03`](../../../standards/standards_reference.md#std-h-cs-03), [`HS-ALG-PS-01`](../../../standards/standards_reference.md#std-hs-alg-ps-01), [`HS-ALG-PS-02`](../../../standards/standards_reference.md#std-hs-alg-ps-02), [`HS-ALG-PS-03`](../../../standards/standards_reference.md#std-hs-alg-ps-03), [`HS-PRO-RD-17`](../../../standards/standards_reference.md#std-hs-pro-rd-17), [`HS-PRO-TR-19`](../../../standards/standards_reference.md#std-hs-pro-tr-19).
+**Unit 1 exposure anchors:** [`H-AP-06`](../../../standards/standards_reference.md#std-h-ap-06), [`H-AP-13`](../../../standards/standards_reference.md#std-h-ap-13).
+**Preview only in Unit 1:** [`HS-PRO-VD-16`](../../../standards/standards_reference.md#std-hs-pro-vd-16) (mastery remains in Unit 3).
 
 ### Traceability, verification, and Python code
 
 | Path | Contents |
 |---|---|
-| `traceability/standards_traceability_v0.2_proposed.csv` | Proposed update to the 97-row v0.1 traceability matrix. All original codes, statements, roles, and unit mappings are preserved; evidence/status/notes are added for 19 U0/U1 mapped standards plus a Unit 1 preview note for `HS-PRO-VD-16` |
+| `traceability/standards_traceability_v0.2_proposed.csv` | Proposed update to the 97-row v0.1 traceability matrix. All original codes, statements, roles, and unit mappings are preserved; evidence/status/notes are added for 19 U0/U1 mapped standards plus a Unit 1 preview note for [`HS-PRO-VD-16`](../../../standards/standards_reference.md#std-hs-pro-vd-16) |
 | `verification/verify_code.py` | Reproducible verification harness: runs every mapped Python case, checks standards against the reference anchor files, audits Markdown tables and internal file references, and writes the JSON results and Markdown report |
 | `verification/verification_report.md` | Human-readable verification report with environment details, source fingerprints, file-by-file results, standards checks, document QA, manual QA, and open items |
 | `verification/verification_results.json` | Full machine-readable results and captured outputs for all 78 Python cases |
@@ -99,13 +99,13 @@ The v0.1 course artifacts and anchor pack are the source of truth and were not o
 - **Priority statements (13):** checked word-for-word against `standards/cs_anchor_pack.md` (KAS CS 2018 and CSTA 2026 priority anchor tables).
 - **Exposure statements (6):** checked word-for-word against the v0.1 `standards_traceability.csv`, because the anchor pack contains priority anchor tables only. The report records this distinction.
 - **All standard codes cited in `units/`:** verified to exist in the v0.1 traceability CSV; no invented codes.
-- **Proposed statuses:** `drafted_for_review` for priority anchors with drafted mastery evidence; `addressed_draft` for exposure anchors; `preview_only` for `HS-PRO-VD-16` in Unit 1.
+- **Proposed statuses:** `drafted_for_review` for priority anchors with drafted mastery evidence; `addressed_draft` for exposure anchors; `preview_only` for [`HS-PRO-VD-16`](../../../standards/standards_reference.md#std-hs-pro-vd-16) in Unit 1.
 
-**Scope decision requiring teacher sign-off (Unit 1, Section 2.4):** The v0.1 scope maps `HS-ALG-PS-01`, `HS-ALG-PS-02`, and `HS-PRO-RD-17` to Unit 1, while also placing user-defined functions/procedures in Unit 2 and richer data structures in Unit 3. The v0.1 Unit 1 packet handles these anchors at an **initial foundational level**:
+**Scope decision requiring teacher sign-off (Unit 1, Section 2.4):** The v0.1 scope maps [`HS-ALG-PS-01`](../../../standards/standards_reference.md#std-hs-alg-ps-01), [`HS-ALG-PS-02`](../../../standards/standards_reference.md#std-hs-alg-ps-02), and [`HS-PRO-RD-17`](../../../standards/standards_reference.md#std-hs-pro-rd-17) to Unit 1, while also placing user-defined functions/procedures in Unit 2 and richer data structures in Unit 3. The v0.1 Unit 1 packet handles these anchors at an **initial foundational level**:
 
-- `HS-ALG-PS-01`: scalar variables plus a light-touch introduction to lists (literal, indexing, `len`, `append`, iteration); deeper data structures in Unit 3.
-- `HS-ALG-PS-02`: control-structure choices (conditionals, `for`, `while`) and named sub-steps in pseudocode; user-defined functions with parameters/returns in Unit 2; no `def` functions required in Unit 1.
-- `HS-PRO-RD-17`: analyzing built-in function calls, variables, strings, and light-touch lists; user-defined function parameters/returns deepen in Unit 2.
+- [`HS-ALG-PS-01`](../../../standards/standards_reference.md#std-hs-alg-ps-01): scalar variables plus a light-touch introduction to lists (literal, indexing, `len`, `append`, iteration); deeper data structures in Unit 3.
+- [`HS-ALG-PS-02`](../../../standards/standards_reference.md#std-hs-alg-ps-02): control-structure choices (conditionals, `for`, `while`) and named sub-steps in pseudocode; user-defined functions with parameters/returns in Unit 2; no `def` functions required in Unit 1.
+- [`HS-PRO-RD-17`](../../../standards/standards_reference.md#std-hs-pro-rd-17): analyzing built-in function calls, variables, strings, and light-touch lists; user-defined function parameters/returns deepen in Unit 2.
 
 The proposed traceability notes flag this decision explicitly rather than claiming full mastery before it is taught.
 
@@ -149,7 +149,7 @@ The verification report also records source SHA-256 fingerprints for the anchor 
 1. Credit value, elective category, official course titles, and department ownership.
 2. Schedule slot, period length, school calendar, and any block-schedule adaptation.
 3. Device OS, device availability, Python 3 installation/version, approved editor, and whether optional Python previews are offered.
-4. Unit 1 scope interpretation for `HS-ALG-PS-01`, `HS-ALG-PS-02`, and `HS-PRO-RD-17` (initial mastery in U1; deeper mastery in U2-3).
+4. Unit 1 scope interpretation for [`HS-ALG-PS-01`](../../../standards/standards_reference.md#std-hs-alg-ps-01), [`HS-ALG-PS-02`](../../../standards/standards_reference.md#std-hs-alg-ps-02), and [`HS-PRO-RD-17`](../../../standards/standards_reference.md#std-hs-pro-rd-17) (initial mastery in U1; deeper mastery in U2-3).
 5. Grading weights, retake/revision policy, mastery reporting, and late-work rules.
 6. School AUP, AI-use policy, student disclosure/citation rules, and whether AI-generated code is previewed in Unit 1 or deferred to Unit 2.
 7. School-specific assistive technology, large-print/translation workflow, and confidentiality process for IEP/504 accommodations.

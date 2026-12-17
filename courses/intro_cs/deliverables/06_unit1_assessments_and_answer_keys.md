@@ -9,12 +9,12 @@
 
 | Assessment | Type | Points | Priority anchors assessed |
 |---|---|---|---|
-| Lab 1: Profile Card / Mad Lib | Formative lab | 10 | HS-PRO-RD-17, HS-ALG-PS-01, H-AP-23 |
-| Lab 2: Decision Tool | Formative lab | 15 | H-AP-14, H-AP-23, H-CS-03, HS-ALG-PS-03, HS-PRO-TR-19 |
-| Lab 3: Study Log Summary | Formative lab | 15 | HS-ALG-PS-01, HS-ALG-PS-02, HS-ALG-PS-03, H-AP-14, H-AP-23, H-CS-03 |
+| Lab 1: Profile Card / Mad Lib | Formative lab | 10 | [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17), [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01), [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23) |
+| Lab 2: Decision Tool | Formative lab | 15 | [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14), [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23), [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03), [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03), [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19) |
+| Lab 3: Study Log Summary | Formative lab | 15 | [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01), [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02), [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03), [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14), [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23), [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03) |
 | Weekly checks 1-3 | Formative checks | 10 each | Weekly targets (see Section 2) |
-| Debugging log (min. 5 entries) | Process evidence | 10 | H-CS-03, H-AP-14, H-AP-23 |
-| Mid-Unit Practical (Quiz 1) | Summative practical | 40 | HS-PRO-RD-17, HS-ALG-PS-01/02/03, H-AP-05, H-AP-14, H-AP-23, H-CS-03 |
+| Debugging log (min. 5 entries) | Process evidence | 10 | [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03), [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14), [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23) |
+| Mid-Unit Practical (Quiz 1) | Summative practical | 40 | [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17), [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01)/02/03, [H-AP-05](../../../standards/standards_reference.md#std-h-ap-05), [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14), [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23), [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03) |
 | Unit 1 Final Practical (Quiz 2) | Summative practical | 40 | All Unit 1 priority anchors |
 | Interactive Tool project | Summative performance task | 100 | All Unit 1 priority anchors (see `07_unit1_project_guide.md`) |
 
@@ -438,11 +438,11 @@ else:
 
 | Part | Priority anchors |
 |---|---|
-| A1-A3 | HS-PRO-RD-17, HS-ALG-PS-02, HS-ALG-PS-03 |
-| B | H-CS-03, H-AP-14, H-AP-23 |
-| C | HS-ALG-PS-02, HS-ALG-PS-03, H-CS-03 |
-| D | H-AP-05, HS-ALG-PS-01, HS-ALG-PS-02 |
-| E | H-AP-14, H-AP-23, H-CS-03, HS-ALG-PS-03 |
+| A1-A3 | [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17), [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02), [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03) |
+| B | [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03), [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14), [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23) |
+| C | [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02), [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03), [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03) |
+| D | [H-AP-05](../../../standards/standards_reference.md#std-h-ap-05), [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01), [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02) |
+| E | [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14), [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23), [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03), [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03) |
 
 ### Quiz 1 — Support modifications and Extension challenge
 
@@ -649,10 +649,10 @@ Award 2 pts for both cases clear with expected results.
 
 | Part | Priority anchors |
 |---|---|
-| A1-A2, B | HS-PRO-RD-17, HS-ALG-PS-03, H-AP-14 |
-| C | H-CS-03, HS-ALG-PS-03, H-AP-14 |
-| D | H-AP-14, H-AP-23, HS-ALG-PS-03, H-AP-06 (exposure) |
-| E | H-AP-05, HS-ALG-PS-01, HS-ALG-PS-02, HS-PRO-TR-19, H-AP-23 |
+| A1-A2, B | [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17), [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03), [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14) |
+| C | [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03), [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03), [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14) |
+| D | [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14), [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23), [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03), [H-AP-06](../../../standards/standards_reference.md#std-h-ap-06) (exposure) |
+| E | [H-AP-05](../../../standards/standards_reference.md#std-h-ap-05), [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01), [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02), [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19), [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23) |
 
 ### Quiz 2 — Support modifications and Extension challenge
 
@@ -686,7 +686,7 @@ Students keep a debugging log throughout Unit 1 with **at least 5 entries** (Day
 | Retest result | |
 | What I learned / what to check next time | |
 
-### Debugging log rubric (10 points; supports H-CS-03, H-AP-14, H-AP-23)
+### Debugging log rubric (10 points; supports [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03), [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14), [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23))
 
 | Criterion | Points | Descriptor |
 |---|---|---|
@@ -695,7 +695,7 @@ Students keep a debugging log throughout Unit 1 with **at least 5 entries** (Day
 | Retest evidence | 2 | 2 = retest results recorded and compared to expected; 1 = partial; 0 = no retest |
 | Reflection/tip for others | 2 | 2 = clear "what I learned / what to check next time" that a classmate could use; 1 = general; 0 = none |
 
-### Troubleshooting Guide (one-page assignment; direct evidence for H-CS-03)
+### Troubleshooting Guide (one-page assignment; direct evidence for [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03))
 Students write a one-page guide that another student could follow to fix an error. Include:
 1. The 7-step process in student-friendly language.
 2. One common error example and its message (for example, `TypeError` from adding a string and an int, or `ValueError` from `int("sixteen")`).

@@ -34,6 +34,7 @@ for teacher/principal review, not finalized syllabi. See `courses/` and the gene
 | `standards/engineering_cte_eng1.csv` | All 140 KDE CTE Engineering Technology "Engineering I" indicators, exact text, priority/conditional flags |
 | `standards/supporting_anchors.md` | Shared support: KAS Math MP/N, KAS Science ETS1/SEPs/CCCs, STEL, AI4K12, Diocese/CST |
 | `standards/sources/` | PDF/XLSX snapshots + `SHA256SUMS.txt` |
+| `standards/standards_reference.md` | Generated anchored reference for all 237 standards (exact statements + local/official source links) used by course Markdown links |
 | `courses/intro_cs/course_blueprint.md` | Course blueprint: facts, outcomes, assessment, UDL, AI policy, risks, build plan |
 | `courses/intro_cs/scope_and_sequence.md` / `.csv` | 36-week unit plan (8 units + buffer) with standards mapping |
 | `courses/intro_cs/standards_traceability.csv` | 97 standards with role, units, blank evidence/status for unit build |
@@ -44,7 +45,7 @@ for teacher/principal review, not finalized syllabi. See `courses/` and the gene
 | `courses/intro_engineering/deliverables/` | Unit 0-2 teacher/student/assessment packets, package index, QA appendix |
 | `courses/*/pdfs/` | Generated print-edition PDFs (print-worthy documents only; rebuilt by tools) |
 | `agent/` | Paperclip agent instructions bundle source (AGENTS.md + references) |
-| `tools/` | On-demand PDF renderer (`render_course_pdfs.py`) and static site builder (`build_course_site.py`) with CSS and Chromium helper |
+| `tools/` | Standards reference generator/linker, on-demand PDF renderer (`render_course_pdfs.py`), and static site builder (`build_course_site.py`) with CSS and Chromium helper |
 | `site/` | Generated local static HTML course library (gitignored; rebuild with tools) |
 
 ## Key decisions in v0.1
@@ -67,15 +68,23 @@ for teacher/principal review, not finalized syllabi. See `courses/` and the gene
 From the repository root:
 
 ```bash
-python3 tools/render_course_pdfs.py   # selective print-edition PDFs
-python3 tools/build_course_site.py    # local static HTML library in site/
+python3 tools/generate_standards_reference.py  # rebuild anchored standards reference from CSVs
+python3 tools/link_standards.py                # link bare standards codes in course Markdown (idempotent)
+python3 tools/render_course_pdfs.py            # selective print-edition PDFs
+python3 tools/build_course_site.py             # local static HTML library in site/
 ```
 
-Then open `site/index.html` in a browser. PDF generation is selective: it covers
+Then open `site/index.html` in a browser. Every standards code in course
+Markdown is an explicit link to its anchored entry in
+`standards/standards_reference.md`; the site renders that page at
+`site/standards/standards_reference.html` and copies the source snapshots into
+`site/standards/sources/`, so code links work locally without external network
+access. `generate_standards_reference.py` and `link_standards.py` both support
+`--check` for validation. PDF generation is selective: it covers
 teacher/student packets, assessments/answer keys, lesson plans, project guides,
 offline kits, blueprints, scope and sequences, and similar print/principal-review
 documents. Internal `README`, `verification_report`, and traceability Markdown do
-not get PDFs. Both scripts scan every directory under `courses/`, are safe to
+not get PDFs. All scripts scan every directory under `courses/`, are safe to
 rerun, and do not install background services. `site/` is generated and gitignored.
 
 Markdown is the source of truth; PDFs and HTML are deterministic derived outputs.

@@ -17,8 +17,8 @@
 |---|---|
 | Essential question | How do engineering decisions shape people and communities, and what does ethics require of engineers? |
 | Unit project | **Engineering & Ethics Mini-Brief:** a career profile plus an ethics analysis of one documented engineering case |
-| Priority CTE indicators assessed | 2.1.1, 2.2.2, 2.2.3, 2.3.4 |
-| Supporting indicators addressed | 2.1.2, 2.1.3, 2.1.4, 2.2.1, 2.2.4, 2.2.5, 2.2.6, 2.2.7, 2.2.8, 8.1.1, 10.1.1 |
+| Priority CTE indicators assessed | [2.1.1](../../../standards/standards_reference.md#std-2-1-1), [2.2.2](../../../standards/standards_reference.md#std-2-2-2), [2.2.3](../../../standards/standards_reference.md#std-2-2-3), [2.3.4](../../../standards/standards_reference.md#std-2-3-4) |
+| Supporting indicators addressed | [2.1.2](../../../standards/standards_reference.md#std-2-1-2), [2.1.3](../../../standards/standards_reference.md#std-2-1-3), [2.1.4](../../../standards/standards_reference.md#std-2-1-4), [2.2.1](../../../standards/standards_reference.md#std-2-2-1), [2.2.4](../../../standards/standards_reference.md#std-2-2-4), [2.2.5](../../../standards/standards_reference.md#std-2-2-5), [2.2.6](../../../standards/standards_reference.md#std-2-2-6), [2.2.7](../../../standards/standards_reference.md#std-2-2-7), [2.2.8](../../../standards/standards_reference.md#std-2-2-8), [8.1.1](../../../standards/standards_reference.md#std-8-1-1), [10.1.1](../../../standards/standards_reference.md#std-10-1-1) |
 | Supporting science/math lenses | KAS Science HS-ETS1-1; KAS Mathematics MP.1–MP.8 (data reasoning, modeling); KAS Technology digital citizenship; ITEEA STEL Standards 4–6 and Practices “Communication,” “Collaboration,” “Attention to Ethics” (names only) |
 | Required equipment/software | None. All core materials are printable; no student accounts, devices, or home internet required. |
 | Key assessments | Unit 1 Quiz; Engineering & Ethics Mini-Brief; team charter and peer feedback; source/citation check |
@@ -48,12 +48,12 @@ The unit also launches team culture. Students build a team charter that will be 
 
 By the end of Unit 1, students can:
 
-1. Define science, technology, engineering, and mathematics and explain how they relate in a real problem. *(2.1.1)*
-2. Distinguish engineering from engineering technology and describe the job functions and education pathways of both, without ranking one pathway above another. *(2.2.2)*
-3. Research several STEM careers, compare education/training requirements, and explain how to evaluate a career source. *(2.2.3; supporting 2.2.1, 2.2.4–2.2.8)*
-4. Explain how ethics influences engineering decisions using the NSPE Code of Ethics, a structured reasoning process, and documented cases. *(2.3.4)*
+1. Define science, technology, engineering, and mathematics and explain how they relate in a real problem. *([2.1.1](../../../standards/standards_reference.md#std-2-1-1))*
+2. Distinguish engineering from engineering technology and describe the job functions and education pathways of both, without ranking one pathway above another. *([2.2.2](../../../standards/standards_reference.md#std-2-2-2))*
+3. Research several STEM careers, compare education/training requirements, and explain how to evaluate a career source. *([2.2.3](../../../standards/standards_reference.md#std-2-2-3); supporting [2.2.1](../../../standards/standards_reference.md#std-2-2-1), [2.2.4](../../../standards/standards_reference.md#std-2-2-4)–[2.2.8](../../../standards/standards_reference.md#std-2-2-8))*
+4. Explain how ethics influences engineering decisions using the NSPE Code of Ethics, a structured reasoning process, and documented cases. *([2.3.4](../../../standards/standards_reference.md#std-2-3-4))*
 5. Apply Catholic Social Teaching themes as an ethics lens for asking who benefits, who bears risk, and who is excluded. *(identity/context, not an added academic standard)*
-6. Build a team charter with roles, norms, a Safety Stop, and a conflict/decision protocol. *(supports 3.1.13 in Unit 2)*
+6. Build a team charter with roles, norms, a Safety Stop, and a conflict/decision protocol. *(supports [3.1.13](../../../standards/standards_reference.md#std-3-1-13) in Unit 2)*
 7. Communicate a career and ethics analysis accurately, with cited evidence and a clear recommendation.
 
 ## 5. Standards alignment and evidence
@@ -62,16 +62,16 @@ By the end of Unit 1, students can:
 
 | Code | Exact indicator statement (Engineering anchor pack) | Evidence in this packet |
 |---|---|---|
-| 2.1.1 | Define Science, Technology, Engineering and Mathematics (STEM) and their relationship to each other | Lesson 1; STEM reading; Quiz Q1; Mini-Brief STEM context |
-| 2.2.2 | Describe the difference between Engineering and Engineering Technology disciplines and job functions | Lessons 2–3; comparison table; Quiz Q2–Q3, Q5; Mini-Brief career profile |
-| 2.2.3 | Explore career opportunities and list the educational requirements for several STEM fields of interest | Lessons 3–4; BLS career table; Quiz Q4–Q8; Mini-Brief career profile |
-| 2.3.4 | Describe how ethics influences the engineering process | Lessons 6–8; NSPE/case analysis; Quiz Q9–Q15, Q19–Q20; Mini-Brief ethics analysis |
+| [2.1.1](../../../standards/standards_reference.md#std-2-1-1) | Define Science, Technology, Engineering and Mathematics (STEM) and their relationship to each other | Lesson 1; STEM reading; Quiz Q1; Mini-Brief STEM context |
+| [2.2.2](../../../standards/standards_reference.md#std-2-2-2) | Describe the difference between Engineering and Engineering Technology disciplines and job functions | Lessons 2–3; comparison table; Quiz Q2–Q3, Q5; Mini-Brief career profile |
+| [2.2.3](../../../standards/standards_reference.md#std-2-2-3) | Explore career opportunities and list the educational requirements for several STEM fields of interest | Lessons 3–4; BLS career table; Quiz Q4–Q8; Mini-Brief career profile |
+| [2.3.4](../../../standards/standards_reference.md#std-2-3-4) | Describe how ethics influences the engineering process | Lessons 6–8; NSPE/case analysis; Quiz Q9–Q15, Q19–Q20; Mini-Brief ethics analysis |
 
 ### Supporting indicators addressed (not primary mastery claims)
 
-- 2.1.2 engineering/technology achievements; 2.1.3 inventors; 2.1.4 historical/regional influence—addressed through a source-based “STEM in Society” research card, not through unverified lecture claims.
-- 2.2.1 careers/training/professional organizations; 2.2.4 non-traditional paths/workload/outlook/salary; 2.2.5 STEM education/workforce; 2.2.6 Kentucky occupations; 2.2.7 KCEWS/KYSTATS Future Skills Report; 2.2.8 pros/cons and Kentucky workforce impact—addressed through career research and source evaluation.
-- 8.1.1 define civil engineering; 10.1.1 define manufacturing engineering—addressed in the discipline jigsaw.
+- [2.1.2](../../../standards/standards_reference.md#std-2-1-2) engineering/technology achievements; [2.1.3](../../../standards/standards_reference.md#std-2-1-3) inventors; [2.1.4](../../../standards/standards_reference.md#std-2-1-4) historical/regional influence—addressed through a source-based “STEM in Society” research card, not through unverified lecture claims.
+- [2.2.1](../../../standards/standards_reference.md#std-2-2-1) careers/training/professional organizations; [2.2.4](../../../standards/standards_reference.md#std-2-2-4) non-traditional paths/workload/outlook/salary; [2.2.5](../../../standards/standards_reference.md#std-2-2-5) STEM education/workforce; [2.2.6](../../../standards/standards_reference.md#std-2-2-6) Kentucky occupations; [2.2.7](../../../standards/standards_reference.md#std-2-2-7) KCEWS/KYSTATS Future Skills Report; [2.2.8](../../../standards/standards_reference.md#std-2-2-8) pros/cons and Kentucky workforce impact—addressed through career research and source evaluation.
+- [8.1.1](../../../standards/standards_reference.md#std-8-1-1) define civil engineering; [10.1.1](../../../standards/standards_reference.md#std-10-1-1) define manufacturing engineering—addressed in the discipline jigsaw.
 - **KAS Science HS-ETS1-1** (analyze a challenge to specify criteria/constraints for societal needs and wants): practiced in “design for whom?” and carried into Unit 2.
 - **KAS Math MP.1–MP.8**, especially MP.3 (critique reasoning) and MP.4 (model): interpreting BLS tables and case evidence.
 - **ITEEA STEL (2020):** Standards 4 (Impacts of Technology), 5 (Influence of Society on Technological Development), 6 (History of Technology); Practices “Critical Thinking,” “Collaboration,” “Communication,” “Attention to Ethics”; Contexts “The Built Environment,” “Information and Communication,” “Medical and Health-Related Technologies.” Cite names only; do not reproduce copyrighted benchmark text.
@@ -97,8 +97,8 @@ Students produce a 2–3 page (or approved equivalent) brief with:
 
 | Criterion | 4 — Exemplary | 3 — Proficient | 2 — Developing | 1 — Beginning | Points |
 |---|---|---|---|---|---|
-| **A. STEM & career accuracy** *(2.1.1, 2.2.2, 2.2.3)* | Accurately explains STEM relationships, role distinctions, and education requirements; uses current cited data and notes limitations | Accurate explanation and data; minor gaps or missing nuance | Some inaccuracies or unsupported claims; sources thin | Major inaccuracies, role confusion, or no cited data | 30 |
-| **B. Ethical analysis** *(2.3.4)* | Facts, stakeholders, competing duties, NSPE canons, options, consequences, and recommendation are clear and well reasoned | Solid analysis with canons and a defensible recommendation; some alternatives underdeveloped | Identifies an issue and a canon but reasoning is thin or one-sided | Opinion only; ignores facts, canons, or stakeholders | 30 |
+| **A. STEM & career accuracy** *([2.1.1](../../../standards/standards_reference.md#std-2-1-1), [2.2.2](../../../standards/standards_reference.md#std-2-2-2), [2.2.3](../../../standards/standards_reference.md#std-2-2-3))* | Accurately explains STEM relationships, role distinctions, and education requirements; uses current cited data and notes limitations | Accurate explanation and data; minor gaps or missing nuance | Some inaccuracies or unsupported claims; sources thin | Major inaccuracies, role confusion, or no cited data | 30 |
+| **B. Ethical analysis** *([2.3.4](../../../standards/standards_reference.md#std-2-3-4))* | Facts, stakeholders, competing duties, NSPE canons, options, consequences, and recommendation are clear and well reasoned | Solid analysis with canons and a defensible recommendation; some alternatives underdeveloped | Identifies an issue and a canon but reasoning is thin or one-sided | Opinion only; ignores facts, canons, or stakeholders | 30 |
 | **C. Evidence & source use** | At least two credible sources; claims match sources; quotes/paraphrases attributed; source evaluation included | Sources cited and mostly accurate; minor citation gaps | Limited or vague sources; some unsupported claims | No credible sourcing or fabricated/misrepresented evidence | 20 |
 | **D. Communication, CST lens & reflection** | Clear organization, precise language, thoughtful CST connection, specific reflection and question | Organized and readable; CST/reflection present | Organization or reflection weak; CST connection superficial | Confusing, incomplete, or missing reflection/CST lens | 20 |
 
@@ -147,7 +147,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. If time is 
 
 ### Lesson 1.1 — STEM in society: four fields, one problem
 
-**Objective:** Students define science, technology, engineering, and mathematics and explain how they work together on a real problem. *(2.1.1)*  
+**Objective:** Students define science, technology, engineering, and mathematics and explain how they work together on a real problem. *([2.1.1](../../../standards/standards_reference.md#std-2-1-1))*  
 **Materials:** Student packet Sections 1–2; chart paper or notebook; exit ticket.
 
 1. **Opening (5 min):** Display a concrete scenario: “A community wants safer water at a school garden.” Ask: “What question would a scientist ask? A technologist? An engineer? A mathematician?”
@@ -161,7 +161,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. If time is 
 
 ### Lesson 1.2 — Engineering, engineering technology, science, and trades
 
-**Objective:** Students describe the difference between engineering and engineering technology disciplines/job functions and compare related pathways. *(2.2.2; supporting 8.1.1, 10.1.1 preview)*  
+**Objective:** Students describe the difference between engineering and engineering technology disciplines/job functions and compare related pathways. *([2.2.2](../../../standards/standards_reference.md#std-2-2-2); supporting [8.1.1](../../../standards/standards_reference.md#std-8-1-1), [10.1.1](../../../standards/standards_reference.md#std-10-1-1) preview)*  
 **Materials:** Student packet Section 3; role-sort cards; ABET/BLS summary.
 
 1. **Opening (5 min):** “Who should do this task?” Read five short tasks (test a prototype, approve a final design, draft a part drawing, install a pump, investigate a material’s properties). Students hold up role cards or write their choice.
@@ -175,20 +175,20 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. If time is 
 
 ### Lesson 1.3 — Engineering disciplines jigsaw
 
-**Objective:** Students describe the focus of major engineering disciplines, their overlapping work, and the distinction between civil and manufacturing engineering. *(2.2.2, 2.2.3; supporting 8.1.1, 10.1.1)*  
+**Objective:** Students describe the focus of major engineering disciplines, their overlapping work, and the distinction between civil and manufacturing engineering. *([2.2.2](../../../standards/standards_reference.md#std-2-2-2), [2.2.3](../../../standards/standards_reference.md#std-2-2-3); supporting [8.1.1](../../../standards/standards_reference.md#std-8-1-1), [10.1.1](../../../standards/standards_reference.md#std-10-1-1))*  
 **Materials:** Student packet Section 4; discipline jigsaw cards; chart paper/notebook; timer.
 
 1. **Opening (5 min):** Quick poll: “Which discipline would work on a safer school water fountain? A lighter prosthetic hand? A more efficient factory line?” Accept multiple answers.
 2. **Jigsaw setup (5 min):** Form expert groups for 6–8 disciplines (Civil, Mechanical, Electrical/Electronics, Chemical, Biomedical, Industrial, Aerospace, Environmental; include Manufacturing and Computer Hardware if time). Each expert group gets one discipline card.
 3. **Expert work (12 min):** Using the card and BLS summary, prepare a 60-second explanation: what the discipline focuses on, example project, typical work setting, one education pathway, and one question. Each student records notes.
 4. **Home teams (15 min):** Students regroup so each team has different disciplines; each expert teaches for 60–90 seconds. The team completes a comparison chart and identifies one problem that needs at least three disciplines.
-5. **Closure (5 min):** Exit ticket: Define civil engineering and manufacturing engineering in one sentence each, or name one overlap between two disciplines. *(8.1.1, 10.1.1)*
+5. **Closure (5 min):** Exit ticket: Define civil engineering and manufacturing engineering in one sentence each, or name one overlap between two disciplines. *([8.1.1](../../../standards/standards_reference.md#std-8-1-1), [10.1.1](../../../standards/standards_reference.md#std-10-1-1))*
 
 **Differentiation/UDL:** Provide discipline cards at two reading levels (core text + key terms), allow a partner expert, and let students present with notes/diagram. Avoid ranking disciplines by prestige or salary.
 
 ### Lesson 1.4 — Careers, education pathways, and source evaluation
 
-**Objective:** Students interpret current BLS career data, compare education pathways, and evaluate the credibility and limits of career sources. *(2.2.3; supporting 2.2.1, 2.2.4–2.2.8)*  
+**Objective:** Students interpret current BLS career data, compare education pathways, and evaluate the credibility and limits of career sources. *([2.2.3](../../../standards/standards_reference.md#std-2-2-3); supporting [2.2.1](../../../standards/standards_reference.md#std-2-2-1), [2.2.4](../../../standards/standards_reference.md#std-2-2-4)–[2.2.8](../../../standards/standards_reference.md#std-2-2-8))*  
 **Materials:** Student packet Sections 5–6 (career table and source checklist); calculator optional; printed KYSTATS information.
 
 1. **Opening (5 min):** Ask: “What do you need to know before choosing a career?” Collect categories: duties, education, pay, outlook, work conditions, values.
@@ -201,7 +201,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. If time is 
 
 ### Lesson 1.5 — How engineering shapes society—and how society shapes engineering
 
-**Objective:** Students analyze a documented engineering/technology achievement or inventor, explain its social impact, and identify how historical or regional context influenced design. *(Supporting 2.1.2, 2.1.3, 2.1.4; HS-ETS1-1)*  
+**Objective:** Students analyze a documented engineering/technology achievement or inventor, explain its social impact, and identify how historical or regional context influenced design. *(Supporting [2.1.2](../../../standards/standards_reference.md#std-2-1-2), [2.1.3](../../../standards/standards_reference.md#std-2-1-3), [2.1.4](../../../standards/standards_reference.md#std-2-1-4); HS-ETS1-1)*  
 **Materials:** Student packet Section 6 (source evaluation and research card); teacher-curated source list or printed source cards; no required devices.
 
 1. **Opening (8 min):** Present a short documented example from the teacher-curated source pack (for example, a NASA engineering case or a civil infrastructure case) and ask: “Who benefited? What changed? What trade-offs or unintended consequences appeared?”
@@ -214,7 +214,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. If time is 
 
 ### Lesson 1.6 — Engineering ethics: the NSPE canons and a reasoning process
 
-**Objective:** Students explain how ethics influences engineering and apply a structured reasoning process to short scenarios. *(2.3.4)*  
+**Objective:** Students explain how ethics influences engineering and apply a structured reasoning process to short scenarios. *([2.3.4](../../../standards/standards_reference.md#std-2-3-4))*  
 **Materials:** Student packet Section 7 (NSPE canons and ethics framework); scenario cards.
 
 1. **Opening (5 min):** Present a short dilemma: an engineer notices a test result that might delay a product launch. Ask what the engineer should do and why; collect initial responses.
@@ -227,7 +227,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. If time is 
 
 ### Lesson 1.7 — Documented ethics case analysis
 
-**Objective:** Students analyze a documented engineering failure using facts, stakeholders, NSPE canons, and systems thinking. *(2.3.4; HS-ETS1-1)*  
+**Objective:** Students analyze a documented engineering failure using facts, stakeholders, NSPE canons, and systems thinking. *([2.3.4](../../../standards/standards_reference.md#std-2-3-4); HS-ETS1-1)*  
 **Materials:** Student packet Section 8 (case briefs); source links; case-analysis organizer.
 
 1. **Opening (5 min):** Explain the difference between **fact**, **inference**, and **judgment**. Distinguish learning from a failure from blaming individuals; engineers study systems, communication, and decisions.
@@ -240,7 +240,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. If time is 
 
 ### Lesson 1.8 — Catholic Social Teaching and “design for whom?”
 
-**Objective:** Students apply Catholic Social Teaching themes as an ethics lens to engineering decisions and accessibility. *(2.3.4; identity/context)*  
+**Objective:** Students apply Catholic Social Teaching themes as an ethics lens to engineering decisions and accessibility. *([2.3.4](../../../standards/standards_reference.md#std-2-3-4); identity/context)*  
 **Materials:** Student packet Section 9 (CST themes and reflection); case or scenario cards.
 
 1. **Opening (5 min):** Ask: “When an engineer designs something, who is at the table—and who is missing?” Record examples (users with disabilities, low-income families, workers, future generations, non-human creation).
@@ -253,7 +253,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. If time is 
 
 ### Lesson 1.9 — Teams, communication, conflict, and the team charter
 
-**Objective:** Students build a team charter with roles, norms, decision rules, and a conflict protocol; practice giving evidence-based feedback. *(supports 3.1.13)*  
+**Objective:** Students build a team charter with roles, norms, decision rules, and a conflict protocol; practice giving evidence-based feedback. *(supports [3.1.13](../../../standards/standards_reference.md#std-3-1-13))*  
 **Materials:** Student packet Section 10 (team charter and peer feedback); chart paper/notebook.
 
 1. **Opening (5 min):** Read a short team scenario: a team has one member doing all the work and another who disagrees but stays silent. Ask what norms would have prevented this.
@@ -266,7 +266,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. If time is 
 
 ### Lesson 1.10 — Unit 1 quiz, Mini-Brief workshop, and submission
 
-**Objective:** Students demonstrate mastery of priority Unit 1 indicators and revise/complete the Engineering & Ethics Mini-Brief. *(2.1.1, 2.2.2, 2.2.3, 2.3.4)*  
+**Objective:** Students demonstrate mastery of priority Unit 1 indicators and revise/complete the Engineering & Ethics Mini-Brief. *([2.1.1](../../../standards/standards_reference.md#std-2-1-1), [2.2.2](../../../standards/standards_reference.md#std-2-2-2), [2.2.3](../../../standards/standards_reference.md#std-2-2-3), [2.3.4](../../../standards/standards_reference.md#std-2-3-4))*  
 **Materials:** Student packet Sections 11, 12, and 14 (Mini-Brief, quiz, completion checklist); Mini-Brief drafts; peer review checklist; source list.
 
 1. **Opening (5 min):** Clarify quiz expectations and the Mini-Brief due date; remind students that the brief may be finished in class—no required home internet.
@@ -283,7 +283,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. If time is 
 
 | Discipline | Focus / example work | Typical pathway noted by BLS | Prompt for experts |
 |---|---|---|---|
-| **Civil** | Plans, designs, and supervises construction/maintenance of buildings and infrastructure (roads, bridges, water systems). *(8.1.1)* | Bachelor’s degree; civil engineering technologists/technicians often associate’s | What infrastructure does a school community need? |
+| **Civil** | Plans, designs, and supervises construction/maintenance of buildings and infrastructure (roads, bridges, water systems). *([8.1.1](../../../standards/standards_reference.md#std-8-1-1))* | Bachelor’s degree; civil engineering technologists/technicians often associate’s | What infrastructure does a school community need? |
 | **Mechanical** | Designs, develops, builds, and tests mechanical and thermal sensors and devices, machines, and systems. | Bachelor’s; technologists/technicians often associate’s | What moving part or machine could be improved? |
 | **Electrical & Electronics** | Designs, develops, and tests electrical/electronic equipment, components, and systems. | Bachelor’s; technologists/technicians often associate’s | What device needs power, sensing, or control? |
 | **Chemical** | Applies chemistry, physics, and engineering to design equipment and processes that make products (e.g., medicines, fuels, materials). | Bachelor’s | What process must be controlled safely and efficiently? |
@@ -291,7 +291,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. If time is 
 | **Industrial** | Designs, develops, and tests integrated systems for managing production processes, people, materials, and information. | Bachelor’s | How can a process be safer and less wasteful? |
 | **Aerospace** | Designs, develops, and tests aircraft, spacecraft, satellites, and related systems. | Bachelor’s (often advanced study) | What constraints dominate flight? |
 | **Environmental** | Uses engineering principles to address environmental and planetary-health problems (water, air, waste, remediation). | Bachelor’s | How can a design reduce harm to ecosystems? |
-| **Manufacturing** | Plans and improves manufacturing processes, equipment, and production systems. *(10.1.1)* | Bachelor’s or related technical pathway | How do you make a product reliably and safely? |
+| **Manufacturing** | Plans and improves manufacturing processes, equipment, and production systems. *([10.1.1](../../../standards/standards_reference.md#std-10-1-1))* | Bachelor’s or related technical pathway | How do you make a product reliably and safely? |
 | **Computer Hardware** | Researches, designs, develops, and tests computers and related equipment. | Bachelor’s | What hardware enables the system? |
 
 **Note:** Summaries are paraphrases of BLS OOH descriptions and ABET terminology, not verbatim quotations. Confirm current details at bls.gov/ooh and abet.org.
@@ -464,8 +464,8 @@ Source: USCCB, *Seven Themes of Catholic Social Teaching* (https://www.usccb.org
 
 ### Protect if time is lost
 
-1. Lesson 2 (engineering vs engineering technology—priority 2.2.2).
-2. Lesson 6 and Lesson 7 (ethics framework and documented case—priority 2.3.4).
+1. Lesson 2 (engineering vs engineering technology—priority [2.2.2](../../../standards/standards_reference.md#std-2-2-2)).
+2. Lesson 6 and Lesson 7 (ethics framework and documented case—priority [2.3.4](../../../standards/standards_reference.md#std-2-3-4)).
 3. Lesson 10 (quiz and Mini-Brief completion).
 
 ### Compress or move
@@ -504,10 +504,10 @@ Every core task has a paper version. The teacher prints the BLS table, case brie
 
 | Code | Exact indicator statement |
 |---|---|
-| 2.1.1 | Define Science, Technology, Engineering and Mathematics (STEM) and their relationship to each other |
-| 2.2.2 | Describe the difference between Engineering and Engineering Technology disciplines and job functions |
-| 2.2.3 | Explore career opportunities and list the educational requirements for several STEM fields of interest |
-| 2.3.4 | Describe how ethics influences the engineering process |
+| [2.1.1](../../../standards/standards_reference.md#std-2-1-1) | Define Science, Technology, Engineering and Mathematics (STEM) and their relationship to each other |
+| [2.2.2](../../../standards/standards_reference.md#std-2-2-2) | Describe the difference between Engineering and Engineering Technology disciplines and job functions |
+| [2.2.3](../../../standards/standards_reference.md#std-2-2-3) | Explore career opportunities and list the educational requirements for several STEM fields of interest |
+| [2.3.4](../../../standards/standards_reference.md#std-2-3-4) | Describe how ethics influences the engineering process |
 
 ## Appendix B — Source list (verified 2026-12-16 unless noted)
 

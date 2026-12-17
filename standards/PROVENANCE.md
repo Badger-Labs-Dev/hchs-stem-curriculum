@@ -46,3 +46,12 @@ Extraction and fidelity rules
 - Kentucky is a local-control state, and the Diocese of Covington states it does not adopt Common Core
   State Standards; KAS documents are used in this project as a college-readiness benchmark, not as a
   legal mandate on a private Catholic school.
+
+## Generated standards reference
+
+`standards/standards_reference.md` is generated from the three standards CSV registries by
+`tools/generate_standards_reference.py`; do not edit it by hand. Every course Markdown mention of a
+standard code links to an anchor such as `#std-h-ap-02` or `#std-3-1-5` in that file. Rebuild it and
+rerun `tools/link_standards.py` after any registry change, then rebuild the site and PDFs. The site
+builder publishes the reference as `site/standards/standards_reference.html` and copies the local
+source snapshots to `site/standards/sources/` for offline verification.

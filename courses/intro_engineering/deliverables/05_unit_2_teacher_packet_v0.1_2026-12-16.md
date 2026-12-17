@@ -18,8 +18,8 @@
 | Essential question | How do engineers turn an ill-defined need into a tested solution, and how do they manage the work? |
 | Unit project | **Design Challenge 1 — Courtyard Footbridge Model:** a low-cost, team design sprint with problem framing, concept sketches, decision matrix, prototype/test plan, two test rounds, data analysis, iteration, design review, portfolio, and reflection |
 | Team size | 3–4 students; teams of 3 may combine roles; roles rotate after Test Round 1 |
-| Priority CTE indicators assessed | 3.1.1, 3.1.2, 3.1.4, 3.1.5, 3.1.7, 3.1.9, 3.1.12, 3.1.13, 3.2.3, 3.2.7, 3.2.8, 3.2.9, 3.2.11, 3.2.13, 3.2.14 |
-| Supporting indicators addressed | 3.1.3, 3.1.8, 3.2.1, 3.2.2, 3.2.4, 3.2.5, 3.2.6, 3.2.10, 3.2.12 |
+| Priority CTE indicators assessed | [3.1.1](../../../standards/standards_reference.md#std-3-1-1), [3.1.2](../../../standards/standards_reference.md#std-3-1-2), [3.1.4](../../../standards/standards_reference.md#std-3-1-4), [3.1.5](../../../standards/standards_reference.md#std-3-1-5), [3.1.7](../../../standards/standards_reference.md#std-3-1-7), [3.1.9](../../../standards/standards_reference.md#std-3-1-9), [3.1.12](../../../standards/standards_reference.md#std-3-1-12), [3.1.13](../../../standards/standards_reference.md#std-3-1-13), [3.2.3](../../../standards/standards_reference.md#std-3-2-3), [3.2.7](../../../standards/standards_reference.md#std-3-2-7), [3.2.8](../../../standards/standards_reference.md#std-3-2-8), [3.2.9](../../../standards/standards_reference.md#std-3-2-9), [3.2.11](../../../standards/standards_reference.md#std-3-2-11), [3.2.13](../../../standards/standards_reference.md#std-3-2-13), [3.2.14](../../../standards/standards_reference.md#std-3-2-14) |
+| Supporting indicators addressed | [3.1.3](../../../standards/standards_reference.md#std-3-1-3), [3.1.8](../../../standards/standards_reference.md#std-3-1-8), [3.2.1](../../../standards/standards_reference.md#std-3-2-1), [3.2.2](../../../standards/standards_reference.md#std-3-2-2), [3.2.4](../../../standards/standards_reference.md#std-3-2-4), [3.2.5](../../../standards/standards_reference.md#std-3-2-5), [3.2.6](../../../standards/standards_reference.md#std-3-2-6), [3.2.10](../../../standards/standards_reference.md#std-3-2-10), [3.2.12](../../../standards/standards_reference.md#std-3-2-12) |
 | Supporting science/math lenses | KAS Science HS-ETS1-1, HS-ETS1-2, HS-ETS1-3 + SEPs/CCCs; KAS Math MP.1–MP.8, KY.HS.N.4–N.6; KAS Technology; ITEEA STEL Standard 7 and named practices/contexts |
 | Materials budget | Materials-store token budget **≤$4.00/team**; typical project cost about **$1.25–$2.00/team**; under **$25** for a class of 8 teams at typical use, excluding reusable classroom tools |
 | Equipment | Hand tools only (scissors/rulers/pencils; other hand tools only if approved). No power tools, 3D printer, kits, or paid software assumed. Loads capped at **300 g**. |
@@ -50,13 +50,13 @@ The unit is designed so a teacher with no shop, no 3D printer, no CAD, and no de
 
 By the end of Unit 2, students can:
 
-1. Compare design processes and explain why engineering design is systematic and iterative. *(3.1.1, 3.1.2, 3.1.3)*
-2. Define a problem with users/stakeholders, criteria, and constraints, and justify the problem to an audience. *(3.1.4, 3.2.1)*
-3. Generate, sketch, compare, and select concepts using a weighted decision matrix. *(3.1.7, 3.2.4, 3.2.3)*
-4. Build a testable prototype and write/execute a test plan with controlled variables, repeated measurements, and safety rules. *(3.1.5, 3.1.7, 3.2.7, 3.2.8)*
-5. Collect, analyze, and interpret data; identify failure modes; and iterate based on evidence. *(3.2.9, 3.1.12, 3.2.11)*
-6. Manage a project using a work breakdown structure, Gantt chart, milestones, roles, and a risk register. *(3.1.13, 3.2.6)*
-7. Write like an engineer: maintain a notebook, produce a technical memo, present a project portfolio, and defend design decisions. *(3.1.9, 3.2.13, 3.2.14, 3.2.3)*
+1. Compare design processes and explain why engineering design is systematic and iterative. *([3.1.1](../../../standards/standards_reference.md#std-3-1-1), [3.1.2](../../../standards/standards_reference.md#std-3-1-2), [3.1.3](../../../standards/standards_reference.md#std-3-1-3))*
+2. Define a problem with users/stakeholders, criteria, and constraints, and justify the problem to an audience. *([3.1.4](../../../standards/standards_reference.md#std-3-1-4), [3.2.1](../../../standards/standards_reference.md#std-3-2-1))*
+3. Generate, sketch, compare, and select concepts using a weighted decision matrix. *([3.1.7](../../../standards/standards_reference.md#std-3-1-7), [3.2.4](../../../standards/standards_reference.md#std-3-2-4), [3.2.3](../../../standards/standards_reference.md#std-3-2-3))*
+4. Build a testable prototype and write/execute a test plan with controlled variables, repeated measurements, and safety rules. *([3.1.5](../../../standards/standards_reference.md#std-3-1-5), [3.1.7](../../../standards/standards_reference.md#std-3-1-7), [3.2.7](../../../standards/standards_reference.md#std-3-2-7), [3.2.8](../../../standards/standards_reference.md#std-3-2-8))*
+5. Collect, analyze, and interpret data; identify failure modes; and iterate based on evidence. *([3.2.9](../../../standards/standards_reference.md#std-3-2-9), [3.1.12](../../../standards/standards_reference.md#std-3-1-12), [3.2.11](../../../standards/standards_reference.md#std-3-2-11))*
+6. Manage a project using a work breakdown structure, Gantt chart, milestones, roles, and a risk register. *([3.1.13](../../../standards/standards_reference.md#std-3-1-13), [3.2.6](../../../standards/standards_reference.md#std-3-2-6))*
+7. Write like an engineer: maintain a notebook, produce a technical memo, present a project portfolio, and defend design decisions. *([3.1.9](../../../standards/standards_reference.md#std-3-1-9), [3.2.13](../../../standards/standards_reference.md#std-3-2-13), [3.2.14](../../../standards/standards_reference.md#std-3-2-14), [3.2.3](../../../standards/standards_reference.md#std-3-2-3))*
 
 ## 5. Standards alignment and evidence
 
@@ -64,25 +64,25 @@ By the end of Unit 2, students can:
 
 | Code | Exact indicator statement (Engineering anchor pack) | Evidence |
 |---|---|---|
-| 3.1.1 | Identify several design processes and evaluate pros/cons of each | Lesson 1 process comparison; Quiz Q1 |
-| 3.1.2 | Explain how a design process is a systematic, iterative problem-solving method that produces solutions to meet human needs and wants | Lesson 1; problem framing; rubric A |
-| 3.1.4 | Specify criteria and identify constraints when defining a problem and determine the most appropriate solution considering time, material, cost and regulations | DC1 Sections A/C; rubric A/C |
-| 3.1.5 | Apply the steps of a design process to solve a variety of design problems | DC1 whole cycle; rubric D/F |
-| 3.1.7 | Utilize conceptual, mathematical and physical models to evaluate design solutions | Concept sketches, decision matrix, prototype, calculations; rubric B/E |
-| 3.1.9 | Document various design process solutions and communicate to the intended audience | Notebook, portfolio, design review; rubric G/H |
-| 3.1.12 | Adapt and change as problems arise in the design process | Iteration log and v2 design changes; rubric F |
-| 3.1.13 | Demonstrate best practices when working through the design process on a team | Team charter, role log, checkpoints, peer/self-assessment; rubric H |
-| 3.2.3 | Present and justify a solution design requirements | Decision matrix, design review, final recommendation; rubric C/H |
-| 3.2.7 | Construct of a testable prototype | Prototype v1 and v2; rubric D |
-| 3.2.8 | Develop a prototype testing and data collection plan | Test plan in DC1 Section E; rubric D |
-| 3.2.9 | Test data collection and analysis | Data tables, calculations, graph, interpretation; rubric E |
-| 3.2.11 | Reflect on the design process | Iteration memo and individual reflection; rubric F |
-| 3.2.13 | Present the project portfolio | Portfolio and design review; rubric H |
-| 3.2.14 | Write like an engineer | Engineering notebook, technical memo, portfolio; rubric G |
+| [3.1.1](../../../standards/standards_reference.md#std-3-1-1) | Identify several design processes and evaluate pros/cons of each | Lesson 1 process comparison; Quiz Q1 |
+| [3.1.2](../../../standards/standards_reference.md#std-3-1-2) | Explain how a design process is a systematic, iterative problem-solving method that produces solutions to meet human needs and wants | Lesson 1; problem framing; rubric A |
+| [3.1.4](../../../standards/standards_reference.md#std-3-1-4) | Specify criteria and identify constraints when defining a problem and determine the most appropriate solution considering time, material, cost and regulations | DC1 Sections A/C; rubric A/C |
+| [3.1.5](../../../standards/standards_reference.md#std-3-1-5) | Apply the steps of a design process to solve a variety of design problems | DC1 whole cycle; rubric D/F |
+| [3.1.7](../../../standards/standards_reference.md#std-3-1-7) | Utilize conceptual, mathematical and physical models to evaluate design solutions | Concept sketches, decision matrix, prototype, calculations; rubric B/E |
+| [3.1.9](../../../standards/standards_reference.md#std-3-1-9) | Document various design process solutions and communicate to the intended audience | Notebook, portfolio, design review; rubric G/H |
+| [3.1.12](../../../standards/standards_reference.md#std-3-1-12) | Adapt and change as problems arise in the design process | Iteration log and v2 design changes; rubric F |
+| [3.1.13](../../../standards/standards_reference.md#std-3-1-13) | Demonstrate best practices when working through the design process on a team | Team charter, role log, checkpoints, peer/self-assessment; rubric H |
+| [3.2.3](../../../standards/standards_reference.md#std-3-2-3) | Present and justify a solution design requirements | Decision matrix, design review, final recommendation; rubric C/H |
+| [3.2.7](../../../standards/standards_reference.md#std-3-2-7) | Construct of a testable prototype | Prototype v1 and v2; rubric D |
+| [3.2.8](../../../standards/standards_reference.md#std-3-2-8) | Develop a prototype testing and data collection plan | Test plan in DC1 Section E; rubric D |
+| [3.2.9](../../../standards/standards_reference.md#std-3-2-9) | Test data collection and analysis | Data tables, calculations, graph, interpretation; rubric E |
+| [3.2.11](../../../standards/standards_reference.md#std-3-2-11) | Reflect on the design process | Iteration memo and individual reflection; rubric F |
+| [3.2.13](../../../standards/standards_reference.md#std-3-2-13) | Present the project portfolio | Portfolio and design review; rubric H |
+| [3.2.14](../../../standards/standards_reference.md#std-3-2-14) | Write like an engineer | Engineering notebook, technical memo, portfolio; rubric G |
 
 ### Supporting indicators addressed
 
-3.1.3 phases of a design process; 3.1.8 computer technology for organizing/analyzing data (optional spreadsheet; paper default); 3.2.1 justify the problem; 3.2.2 analyze prior solutions; 3.2.4 concept generation/analysis/selection; 3.2.5 apply STEM principles; 3.2.6 consider design viability; 3.2.10 document external evaluations (peer design review); 3.2.12 present recommendations.
+[3.1.3](../../../standards/standards_reference.md#std-3-1-3) phases of a design process; [3.1.8](../../../standards/standards_reference.md#std-3-1-8) computer technology for organizing/analyzing data (optional spreadsheet; paper default); [3.2.1](../../../standards/standards_reference.md#std-3-2-1) justify the problem; [3.2.2](../../../standards/standards_reference.md#std-3-2-2) analyze prior solutions; [3.2.4](../../../standards/standards_reference.md#std-3-2-4) concept generation/analysis/selection; [3.2.5](../../../standards/standards_reference.md#std-3-2-5) apply STEM principles; [3.2.6](../../../standards/standards_reference.md#std-3-2-6) consider design viability; [3.2.10](../../../standards/standards_reference.md#std-3-2-10) document external evaluations (peer design review); [3.2.12](../../../standards/standards_reference.md#std-3-2-12) present recommendations.
 
 ### Supporting science and math lenses
 
@@ -238,14 +238,14 @@ Use the same rubric for all tiers; evaluate evidence and improvement relative to
 
 | Criterion (weight) | 4 — Exemplary | 3 — Proficient | 2 — Developing | 1 — Beginning |
 |---|---|---|---|---|
-| **A. Problem framing & criteria/constraints** (15) *(3.1.2, 3.1.4, 3.2.1, 3.2.2)* | Clear user/stakeholder need; criteria and constraints are specific, measurable, and prioritized; research notes cite prior solutions and inform the problem | Clear problem and criteria/constraints; some prioritization; research is adequate | Problem or criteria/constraints are vague or incomplete; research is thin | Problem missing or confused; no usable criteria/constraints |
-| **B. Design process & concept development** (15) *(3.1.1, 3.1.7, 3.2.4)* | Compares design processes; 3+ distinct, labeled concepts; explains predicted load path and trade-offs; uses conceptual/mathematical models | 3 concepts with labels; reasonable load-path and trade-off thinking | Concepts are similar or poorly developed; little explanation of how load travels | No meaningful concept development |
-| **C. Decision matrix & justified selection** (10) *(3.2.3, 3.1.4)* | Criteria and weights are justified; ratings are evidence-based; calculation is correct; selection and next step follow from the result | Matrix completed with weights and calculations; selection explained | Matrix incomplete or calculation weak; selection not linked to scores | No usable matrix or justification |
-| **D. Prototype construction & test plan** (15) *(3.2.7, 3.2.8, 3.1.5)* | Testable prototype matches design intent or changes are documented; test plan defines variables, setup, steps, load increments, hold time, safety, and data table | Prototype built; test plan covers most required elements | Prototype/test plan incomplete; missing controls or safety details | No testable prototype or plan |
-| **E. Data collection & analysis** (15) *(3.2.9, 3.1.7, 3.2.5)* | Data complete and units labeled; repeated deflection trials; correct mean, range, ratio, and percent-change calculations; interprets data and limits | Data mostly complete; calculations mostly correct; basic interpretation | Data missing or calculations incorrect; interpretation thin | No usable data or analysis |
-| **F. Iteration & reflection** (10) *(3.1.12, 3.2.11, 3.1.5)* | v2 changes are explicitly tied to v1 evidence; compares results; explains trade-offs and what to test next | v2 has a relevant change and is compared with v1 | Iteration is superficial or not evidence-based | No evidence-based iteration/reflection |
-| **G. Engineering documentation & technical writing** (10) *(3.1.9, 3.2.14)* | Notebook is complete, dated, honest, and traceable; memo is clear, organized, evidence-based, and uses correct units/terms | Documentation is mostly complete and readable; some gaps | Documentation fragmentary or hard to follow | Little/no usable documentation |
-| **H. Design review, portfolio & collaboration** (10) *(3.2.3, 3.2.13, 3.1.13)* | Clear, accessible presentation; portfolio complete; all members contribute and defend work; strong peer feedback | Presentation and portfolio complete; roles mostly followed; defense adequate | Presentation/portfolio incomplete; uneven contribution | No effective presentation, portfolio, or collaboration evidence |
+| **A. Problem framing & criteria/constraints** (15) *([3.1.2](../../../standards/standards_reference.md#std-3-1-2), [3.1.4](../../../standards/standards_reference.md#std-3-1-4), [3.2.1](../../../standards/standards_reference.md#std-3-2-1), [3.2.2](../../../standards/standards_reference.md#std-3-2-2))* | Clear user/stakeholder need; criteria and constraints are specific, measurable, and prioritized; research notes cite prior solutions and inform the problem | Clear problem and criteria/constraints; some prioritization; research is adequate | Problem or criteria/constraints are vague or incomplete; research is thin | Problem missing or confused; no usable criteria/constraints |
+| **B. Design process & concept development** (15) *([3.1.1](../../../standards/standards_reference.md#std-3-1-1), [3.1.7](../../../standards/standards_reference.md#std-3-1-7), [3.2.4](../../../standards/standards_reference.md#std-3-2-4))* | Compares design processes; 3+ distinct, labeled concepts; explains predicted load path and trade-offs; uses conceptual/mathematical models | 3 concepts with labels; reasonable load-path and trade-off thinking | Concepts are similar or poorly developed; little explanation of how load travels | No meaningful concept development |
+| **C. Decision matrix & justified selection** (10) *([3.2.3](../../../standards/standards_reference.md#std-3-2-3), [3.1.4](../../../standards/standards_reference.md#std-3-1-4))* | Criteria and weights are justified; ratings are evidence-based; calculation is correct; selection and next step follow from the result | Matrix completed with weights and calculations; selection explained | Matrix incomplete or calculation weak; selection not linked to scores | No usable matrix or justification |
+| **D. Prototype construction & test plan** (15) *([3.2.7](../../../standards/standards_reference.md#std-3-2-7), [3.2.8](../../../standards/standards_reference.md#std-3-2-8), [3.1.5](../../../standards/standards_reference.md#std-3-1-5))* | Testable prototype matches design intent or changes are documented; test plan defines variables, setup, steps, load increments, hold time, safety, and data table | Prototype built; test plan covers most required elements | Prototype/test plan incomplete; missing controls or safety details | No testable prototype or plan |
+| **E. Data collection & analysis** (15) *([3.2.9](../../../standards/standards_reference.md#std-3-2-9), [3.1.7](../../../standards/standards_reference.md#std-3-1-7), [3.2.5](../../../standards/standards_reference.md#std-3-2-5))* | Data complete and units labeled; repeated deflection trials; correct mean, range, ratio, and percent-change calculations; interprets data and limits | Data mostly complete; calculations mostly correct; basic interpretation | Data missing or calculations incorrect; interpretation thin | No usable data or analysis |
+| **F. Iteration & reflection** (10) *([3.1.12](../../../standards/standards_reference.md#std-3-1-12), [3.2.11](../../../standards/standards_reference.md#std-3-2-11), [3.1.5](../../../standards/standards_reference.md#std-3-1-5))* | v2 changes are explicitly tied to v1 evidence; compares results; explains trade-offs and what to test next | v2 has a relevant change and is compared with v1 | Iteration is superficial or not evidence-based | No evidence-based iteration/reflection |
+| **G. Engineering documentation & technical writing** (10) *([3.1.9](../../../standards/standards_reference.md#std-3-1-9), [3.2.14](../../../standards/standards_reference.md#std-3-2-14))* | Notebook is complete, dated, honest, and traceable; memo is clear, organized, evidence-based, and uses correct units/terms | Documentation is mostly complete and readable; some gaps | Documentation fragmentary or hard to follow | Little/no usable documentation |
+| **H. Design review, portfolio & collaboration** (10) *([3.2.3](../../../standards/standards_reference.md#std-3-2-3), [3.2.13](../../../standards/standards_reference.md#std-3-2-13), [3.1.13](../../../standards/standards_reference.md#std-3-1-13))* | Clear, accessible presentation; portfolio complete; all members contribute and defend work; strong peer feedback | Presentation and portfolio complete; roles mostly followed; defense adequate | Presentation/portfolio incomplete; uneven contribution | No effective presentation, portfolio, or collaboration evidence |
 
 **Level conversion:** Level 4 = 100% of criterion points; 3 = 80%; 2 = 60%; 1 = 40%. Criterion points: A 15, B 15, C 10, D 15, E 15, F 10, G 10, H 10. Level 4/3/2/1 points are 15/12/9/6 (for 15-pt criteria) and 10/8/6/4 (for 10-pt criteria).
 
@@ -368,7 +368,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. For block s
 
 ### Lesson 2.1 — Launch: the engineering design process
 
-**Objective:** Students compare design processes, explain why design is iterative, and preview DC1. *(3.1.1, 3.1.2, 3.1.3)*  
+**Objective:** Students compare design processes, explain why design is iterative, and preview DC1. *([3.1.1](../../../standards/standards_reference.md#std-3-1-1), [3.1.2](../../../standards/standards_reference.md#std-3-1-2), [3.1.3](../../../standards/standards_reference.md#std-3-1-3))*  
 **Materials:** Student packet Sections 1–2; process comparison chart; DC1 brief; exit ticket.
 
 1. **Opening (5 min):** Show a simple everyday design failure/improvement (e.g., a backpack strap that tears). Ask: “What would you need to know before redesigning it?”
@@ -381,7 +381,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. For block s
 
 ### Lesson 2.2 — Problem definition, users, and stakeholders
 
-**Objective:** Students define the DC1 problem for a specific user and identify stakeholder needs. *(3.1.2, 3.1.4, 3.2.1; HS-ETS1-1)*  
+**Objective:** Students define the DC1 problem for a specific user and identify stakeholder needs. *([3.1.2](../../../standards/standards_reference.md#std-3-1-2), [3.1.4](../../../standards/standards_reference.md#std-3-1-4), [3.2.1](../../../standards/standards_reference.md#std-3-2-1); HS-ETS1-1)*  
 **Materials:** Student packet Section 4; sticky notes/cards; chart paper.
 
 1. **Opening (5 min):** Read the DC1 scenario. Ask: “Who is the bridge for? Who else is affected?”
@@ -394,7 +394,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. For block s
 
 ### Lesson 2.3 — Criteria, constraints, and research
 
-**Objective:** Students specify measurable criteria and constraints and research prior solutions with cited sources. *(3.1.4, 3.2.2, HS-ETS1-1)*  
+**Objective:** Students specify measurable criteria and constraints and research prior solutions with cited sources. *([3.1.4](../../../standards/standards_reference.md#std-3-1-4), [3.2.2](../../../standards/standards_reference.md#std-3-2-2), HS-ETS1-1)*  
 **Materials:** Student packet Sections 4 and 7; printed research cards; ruler; materials price list.
 
 1. **Opening (6 min):** Criterion vs constraint sort using 6 short statements (e.g., “must hold 200 g,” “must fit 25.0 cm,” “should be easy to carry,” “must cost ≤$4”). Clarify that performance targets are criteria; limits are constraints.
@@ -407,7 +407,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. For block s
 
 ### Lesson 2.4 — Concept generation and sketching
 
-**Objective:** Students generate at least three distinct concepts and communicate their load paths with labeled sketches. *(3.1.7, 3.2.4; SEP Developing and Using Models)*  
+**Objective:** Students generate at least three distinct concepts and communicate their load paths with labeled sketches. *([3.1.7](../../../standards/standards_reference.md#std-3-1-7), [3.2.4](../../../standards/standards_reference.md#std-3-2-4); SEP Developing and Using Models)*  
 **Materials:** Student packet Section 5; blank sketch boxes; pencils; optional rulers; no build materials yet.
 
 1. **Opening (5 min):** Quick “bad idea” warm-up: sketch a deliberately silly bridge; then name one useful principle in it. Establish that early ideas can be rough; critique the idea, not the person.
@@ -420,7 +420,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. For block s
 
 ### Lesson 2.5 — Decision matrix and concept selection
 
-**Objective:** Students use a weighted decision matrix to compare concepts and justify a selection based on evidence. *(3.2.3, 3.2.4, 3.1.4)*  
+**Objective:** Students use a weighted decision matrix to compare concepts and justify a selection based on evidence. *([3.2.3](../../../standards/standards_reference.md#std-3-2-3), [3.2.4](../../../standards/standards_reference.md#std-3-2-4), [3.1.4](../../../standards/standards_reference.md#std-3-1-4))*  
 **Materials:** Student packet Sections 2 and 6; calculators optional; decision-matrix example.
 
 1. **Opening (5 min):** Ask: “If two designs are strong in different ways, how do we choose without just voting for our friend’s idea?”
@@ -433,7 +433,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. For block s
 
 ### Lesson 2.6 — Project management: WBS, Gantt, roles, risk
 
-**Objective:** Students plan the DC1 build and test using a WBS, Gantt chart, role assignments, risk register, and materials budget. *(3.1.13, 3.2.6, 3.2.8)*  
+**Objective:** Students plan the DC1 build and test using a WBS, Gantt chart, role assignments, risk register, and materials budget. *([3.1.13](../../../standards/standards_reference.md#std-3-1-13), [3.2.6](../../../standards/standards_reference.md#std-3-2-6), [3.2.8](../../../standards/standards_reference.md#std-3-2-8))*  
 **Materials:** Student packet Sections 3, 7, and 8; team charter from Unit 1; materials price list; chart paper.
 
 1. **Opening (5 min):** Ask: “What causes a team to run out of time?” Record answers; connect to planning.
@@ -446,7 +446,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. For block s
 
 ### Lesson 2.7 — Prototype build, Day 1
 
-**Objective:** Students build prototype v1 using the approved materials and a documented build sequence, while recording decisions in the notebook. *(3.2.7, 3.1.5, 3.1.7)*  
+**Objective:** Students build prototype v1 using the approved materials and a documented build sequence, while recording decisions in the notebook. *([3.2.7](../../../standards/standards_reference.md#std-3-2-7), [3.1.5](../../../standards/standards_reference.md#std-3-1-5), [3.1.7](../../../standards/standards_reference.md#std-3-1-7))*  
 **Materials:** Materials store; approved hand tools after safety gate; team build plans; notebooks; catch trays; cleanup bins.
 
 1. **Opening (5 min):** Safety briefing: gate check, tool rules, material handling, no extra materials outside budget, cleanup. Teacher distributes materials only to teams with an approved materials request.
@@ -459,7 +459,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. For block s
 
 ### Lesson 2.8 — Prototype build, Day 2 / design inspection
 
-**Objective:** Students complete prototype v1, inspect it against criteria/constraints, and finalize the test plan. *(3.2.7, 3.2.8, 3.2.6)*  
+**Objective:** Students complete prototype v1, inspect it against criteria/constraints, and finalize the test plan. *([3.2.7](../../../standards/standards_reference.md#std-3-2-7), [3.2.8](../../../standards/standards_reference.md#std-3-2-8), [3.2.6](../../../standards/standards_reference.md#std-3-2-6))*  
 **Materials:** Models; rulers; test-plan template; scale if available; lab notebook.
 
 1. **Opening (5 min):** “Inspect before you test.” Review the criteria check: span, width, edge rails, stable supports, material budget. Ask teams to predict where failure will occur and why.
@@ -472,7 +472,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. For block s
 
 ### Lesson 2.9 — Test rig calibration and measurement practice
 
-**Objective:** Students set up a consistent test rig and practice measuring deflection and load accurately. *(3.2.8, 3.1.7, KAS Math MP.5/MP.6, KY.HS.N.4/N.6)*  
+**Objective:** Students set up a consistent test rig and practice measuring deflection and load accurately. *([3.2.8](../../../standards/standards_reference.md#std-3-2-8), [3.1.7](../../../standards/standards_reference.md#std-3-1-7), KAS Math MP.5/MP.6, KY.HS.N.4/N.6)*  
 **Materials:** Test rigs; rulers; nominal loads; catch trays; test data sheets; calculator optional.
 
 1. **Opening (5 min):** Demonstrate a wrong setup (supports unequal, gap not measured, load off-center) and ask what could bias the data.
@@ -485,7 +485,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. For block s
 
 ### Lesson 2.10 — Test Round 1
 
-**Objective:** Students execute the Round 1 test, collect complete data, identify failure modes, and document evidence. *(3.2.9, 3.2.7, 3.2.8; SEP Planning and Carrying Out Investigations)*  
+**Objective:** Students execute the Round 1 test, collect complete data, identify failure modes, and document evidence. *([3.2.9](../../../standards/standards_reference.md#std-3-2-9), [3.2.7](../../../standards/standards_reference.md#std-3-2-7), [3.2.8](../../../standards/standards_reference.md#std-3-2-8); SEP Planning and Carrying Out Investigations)*  
 **Materials:** Models; rigs; nominal loads 100–300 g; catch trays; data tables; pencils; camera optional (teacher-approved).
 
 1. **Opening (5 min):** Review test protocol and stop conditions. Remind teams: record what actually happens, not what they hoped. Teacher controls load application or supervises directly.
@@ -498,7 +498,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. For block s
 
 ### Lesson 2.11 — Data analysis: mean, range, ratios, and graphs
 
-**Objective:** Students calculate and interpret summary statistics and load-to-mass ratios, and graph results. *(3.2.9, 3.1.7; KAS Math MP.2/MP.4/MP.6, KY.HS.N.4/N.6)*  
+**Objective:** Students calculate and interpret summary statistics and load-to-mass ratios, and graph results. *([3.2.9](../../../standards/standards_reference.md#std-3-2-9), [3.1.7](../../../standards/standards_reference.md#std-3-1-7); KAS Math MP.2/MP.4/MP.6, KY.HS.N.4/N.6)*  
 **Materials:** Round 1 data; calculators optional; graph paper or spreadsheet (optional); formula sheet.
 
 1. **Opening (5 min):** Show the worked example (Design X/Y) and ask which design is “better.” Surface trade-offs (stronger vs heavier vs costlier).
@@ -511,7 +511,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. For block s
 
 ### Lesson 2.12 — Iteration decision and redesign
 
-**Objective:** Students use Round 1 evidence to choose specific design changes and plan prototype v2. *(3.1.12, 3.2.11, 3.2.4, 3.2.6)*  
+**Objective:** Students use Round 1 evidence to choose specific design changes and plan prototype v2. *([3.1.12](../../../standards/standards_reference.md#std-3-1-12), [3.2.11](../../../standards/standards_reference.md#std-3-2-11), [3.2.4](../../../standards/standards_reference.md#std-3-2-4), [3.2.6](../../../standards/standards_reference.md#std-3-2-6))*  
 **Materials:** Round 1 data; v1 model; redesign sketch template; materials store request form.
 
 1. **Opening (6 min):** “What would you change if you had one more build?” Ask teams to tie each proposed change to a number or failure observation.
@@ -524,7 +524,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. For block s
 
 ### Lesson 2.13 — Build prototype v2
 
-**Objective:** Students construct v2 according to the evidence-based redesign, maintaining documentation and budget. *(3.2.7, 3.1.12, 3.1.13)*  
+**Objective:** Students construct v2 according to the evidence-based redesign, maintaining documentation and budget. *([3.2.7](../../../standards/standards_reference.md#std-3-2-7), [3.1.12](../../../standards/standards_reference.md#std-3-1-12), [3.1.13](../../../standards/standards_reference.md#std-3-1-13))*  
 **Materials:** Materials store; v1 model/notes; approved tools; notebooks.
 
 1. **Opening (5 min):** Safety and materials check; remind teams v2 must stay within budget and time. Distribute approved materials.
@@ -536,7 +536,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. For block s
 
 ### Lesson 2.14 — Test Round 2 and comparison
 
-**Objective:** Students collect Round 2 data using the same protocol and compare v1/v2 results. *(3.2.9, 3.1.12, 3.2.11)*  
+**Objective:** Students collect Round 2 data using the same protocol and compare v1/v2 results. *([3.2.9](../../../standards/standards_reference.md#std-3-2-9), [3.1.12](../../../standards/standards_reference.md#std-3-1-12), [3.2.11](../../../standards/standards_reference.md#std-3-2-11))*  
 **Materials:** Rigs/loads; v2 models; v1 data; catch trays; data tables.
 
 1. **Opening (5 min):** Review why controlled variables matter; confirm rig setup is unchanged.
@@ -548,7 +548,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. For block s
 
 ### Lesson 2.15 — Technical memo and peer review
 
-**Objective:** Students write an evidence-based technical memo and improve it through peer review. *(3.1.9, 3.2.14, 3.2.3, 3.2.12)*  
+**Objective:** Students write an evidence-based technical memo and improve it through peer review. *([3.1.9](../../../standards/standards_reference.md#std-3-1-9), [3.2.14](../../../standards/standards_reference.md#std-3-2-14), [3.2.3](../../../standards/standards_reference.md#std-3-2-3), [3.2.12](../../../standards/standards_reference.md#std-3-2-12))*  
 **Materials:** Student packet memo template; v1/v2 data; graph; peer review checklist.
 
 1. **Opening (5 min):** Analyze a weak vs strong memo excerpt: audience, purpose, claim-evidence-reasoning, units, limitations, recommendation.
@@ -561,7 +561,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. For block s
 
 ### Lesson 2.16 — Design review preparation and portfolio assembly
 
-**Objective:** Students prepare an accessible design-review presentation and assemble the DC1 portfolio. *(3.2.13, 3.2.3, 3.1.9, 3.1.13)*  
+**Objective:** Students prepare an accessible design-review presentation and assemble the DC1 portfolio. *([3.2.13](../../../standards/standards_reference.md#std-3-2-13), [3.2.3](../../../standards/standards_reference.md#std-3-2-3), [3.1.9](../../../standards/standards_reference.md#std-3-1-9), [3.1.13](../../../standards/standards_reference.md#std-3-1-13))*  
 **Materials:** Student packet review outline/portfolio checklist; chart paper; team materials; peer feedback forms.
 
 1. **Opening (5 min):** Show the design-review rubric/agenda; explain audience and time limits. Clarify that strong visuals are labeled, readable, high-contrast, and not color-only.
@@ -574,7 +574,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. For block s
 
 ### Lesson 2.17 — Design reviews, Part 1
 
-**Objective:** Teams present and defend DC1 work; peers give criterion-based feedback. *(3.2.3, 3.2.13, 3.1.9)*  
+**Objective:** Teams present and defend DC1 work; peers give criterion-based feedback. *([3.2.3](../../../standards/standards_reference.md#std-3-2-3), [3.2.13](../../../standards/standards_reference.md#std-3-2-13), [3.1.9](../../../standards/standards_reference.md#std-3-1-9))*  
 **Materials:** Review schedule; posters/slides; peer feedback forms; teacher rubric; timer.
 
 1. **Opening (3 min):** Review audience norms: listen, ask clarifying questions, give specific feedback, no personal criticism.
@@ -586,7 +586,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. For block s
 
 ### Lesson 2.18 — Design reviews, Part 2
 
-**Objective:** Remaining teams present and defend DC1 work; all teams receive feedback for portfolio revision. *(3.2.3, 3.2.13, 3.1.13)*  
+**Objective:** Remaining teams present and defend DC1 work; all teams receive feedback for portfolio revision. *([3.2.3](../../../standards/standards_reference.md#std-3-2-3), [3.2.13](../../../standards/standards_reference.md#std-3-2-13), [3.1.13](../../../standards/standards_reference.md#std-3-1-13))*  
 **Materials:** Same as Lesson 2.17.
 
 1. **Opening (3 min):** Recap feedback norms; remind presenters of time.
@@ -596,7 +596,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. For block s
 
 ### Lesson 2.19 — Unit 2 quiz and portfolio revision
 
-**Objective:** Students demonstrate mastery of design-process and project-management indicators and revise the portfolio. *(3.1.1, 3.1.2, 3.1.4, 3.1.7, 3.1.12, 3.2.9, 3.2.11, etc.)*  
+**Objective:** Students demonstrate mastery of design-process and project-management indicators and revise the portfolio. *([3.1.1](../../../standards/standards_reference.md#std-3-1-1), [3.1.2](../../../standards/standards_reference.md#std-3-1-2), [3.1.4](../../../standards/standards_reference.md#std-3-1-4), [3.1.7](../../../standards/standards_reference.md#std-3-1-7), [3.1.12](../../../standards/standards_reference.md#std-3-1-12), [3.2.9](../../../standards/standards_reference.md#std-3-2-9), [3.2.11](../../../standards/standards_reference.md#std-3-2-11), etc.)*  
 **Materials:** Unit 2 Quiz; portfolio drafts; feedback forms; calculator optional.
 
 1. **Opening (3 min):** Clarify quiz expectations; remind students of the formula/reference sheet if using one.
@@ -606,7 +606,7 @@ Periods assume 45–50 minutes. Standards codes are for teacher use. For block s
 
 ### Lesson 2.20 — Final portfolio, reflection, and unit debrief
 
-**Objective:** Students submit the complete DC1 portfolio, write individual and CST reflections, and reflect on the design process. *(3.2.11, 3.2.13, 3.1.13; CST identity/context)*  
+**Objective:** Students submit the complete DC1 portfolio, write individual and CST reflections, and reflect on the design process. *([3.2.11](../../../standards/standards_reference.md#std-3-2-11), [3.2.13](../../../standards/standards_reference.md#std-3-2-13), [3.1.13](../../../standards/standards_reference.md#std-3-1-13); CST identity/context)*  
 **Materials:** Final portfolio checklist; reflection prompts; submission bin/folder; exit ticket.
 
 1. **Opening (3 min):** Read the final checklist aloud; clarify what is individual vs team evidence.
@@ -733,21 +733,21 @@ DC1’s fictional community-garden context invites students to ask who the bridg
 
 | Code | Exact indicator statement |
 |---|---|
-| 3.1.1 | Identify several design processes and evaluate pros/cons of each |
-| 3.1.2 | Explain how a design process is a systematic, iterative problem-solving method that produces solutions to meet human needs and wants |
-| 3.1.4 | Specify criteria and identify constraints when defining a problem and determine the most appropriate solution considering time, material, cost and regulations |
-| 3.1.5 | Apply the steps of a design process to solve a variety of design problems |
-| 3.1.7 | Utilize conceptual, mathematical and physical models to evaluate design solutions |
-| 3.1.9 | Document various design process solutions and communicate to the intended audience |
-| 3.1.12 | Adapt and change as problems arise in the design process |
-| 3.1.13 | Demonstrate best practices when working through the design process on a team |
-| 3.2.3 | Present and justify a solution design requirements |
-| 3.2.7 | Construct of a testable prototype |
-| 3.2.8 | Develop a prototype testing and data collection plan |
-| 3.2.9 | Test data collection and analysis |
-| 3.2.11 | Reflect on the design process |
-| 3.2.13 | Present the project portfolio |
-| 3.2.14 | Write like an engineer |
+| [3.1.1](../../../standards/standards_reference.md#std-3-1-1) | Identify several design processes and evaluate pros/cons of each |
+| [3.1.2](../../../standards/standards_reference.md#std-3-1-2) | Explain how a design process is a systematic, iterative problem-solving method that produces solutions to meet human needs and wants |
+| [3.1.4](../../../standards/standards_reference.md#std-3-1-4) | Specify criteria and identify constraints when defining a problem and determine the most appropriate solution considering time, material, cost and regulations |
+| [3.1.5](../../../standards/standards_reference.md#std-3-1-5) | Apply the steps of a design process to solve a variety of design problems |
+| [3.1.7](../../../standards/standards_reference.md#std-3-1-7) | Utilize conceptual, mathematical and physical models to evaluate design solutions |
+| [3.1.9](../../../standards/standards_reference.md#std-3-1-9) | Document various design process solutions and communicate to the intended audience |
+| [3.1.12](../../../standards/standards_reference.md#std-3-1-12) | Adapt and change as problems arise in the design process |
+| [3.1.13](../../../standards/standards_reference.md#std-3-1-13) | Demonstrate best practices when working through the design process on a team |
+| [3.2.3](../../../standards/standards_reference.md#std-3-2-3) | Present and justify a solution design requirements |
+| [3.2.7](../../../standards/standards_reference.md#std-3-2-7) | Construct of a testable prototype |
+| [3.2.8](../../../standards/standards_reference.md#std-3-2-8) | Develop a prototype testing and data collection plan |
+| [3.2.9](../../../standards/standards_reference.md#std-3-2-9) | Test data collection and analysis |
+| [3.2.11](../../../standards/standards_reference.md#std-3-2-11) | Reflect on the design process |
+| [3.2.13](../../../standards/standards_reference.md#std-3-2-13) | Present the project portfolio |
+| [3.2.14](../../../standards/standards_reference.md#std-3-2-14) | Write like an engineer |
 
 ## Appendix B — Source notes and licensing
 

@@ -19,7 +19,7 @@
 - **Python files checked:** 50 files, 78 test cases; **78 passed**, **0 failed**.
 - **Intentional error/timeout behavior confirmed:** 1 timeout case and 1 expected syntax-error example, both safely verified.
 - **Traceability rows preserved from v0.1:** 97 rows; immutable columns preserved: **yes**.
-- **U0/U1 mapped rows with proposed evidence:** 19 rows, plus 1 Unit 1 preview note (`HS-PRO-VD-16`).
+- **U0/U1 mapped rows with proposed evidence:** 19 rows, plus 1 Unit 1 preview note ([`HS-PRO-VD-16`](../../../standards/standards_reference.md#std-hs-pro-vd-16)).
 - **Exact standard statement checks:** 13/13 priority statements match `cs_anchor_pack.md`; 6/6 exposure statements match the v0.1 traceability CSV.
 - **Cited standard codes:** 21 distinct codes cited in `units/`; 0 unknown codes.
 - **Lesson plans checked:** 40 periods; required-segment/format errors: 0; periods within 45-50 minutes: 40/40.
@@ -111,27 +111,27 @@ The CS anchor pack contains priority anchor tables; exposure anchor statements w
 
 | Unit | Table | Code | Source checked | Exact match |
 |---|---|---|---|---|
-| U0 | priority | H-AP-02 | `cs_anchor_pack.md` | yes |
-| U0 | priority | H-IC-02 | `cs_anchor_pack.md` | yes |
-| U0 | priority | HS-ALG-IM-09 | `cs_anchor_pack.md` | yes |
-| U0 | priority | HS-SOC-CE-46 | `cs_anchor_pack.md` | yes |
-| U1 | priority | H-AP-05 | `cs_anchor_pack.md` | yes |
-| U1 | priority | H-AP-14 | `cs_anchor_pack.md` | yes |
-| U1 | priority | H-AP-23 | `cs_anchor_pack.md` | yes |
-| U1 | priority | H-CS-03 | `cs_anchor_pack.md` | yes |
-| U1 | priority | HS-ALG-PS-01 | `cs_anchor_pack.md` | yes |
-| U1 | priority | HS-ALG-PS-02 | `cs_anchor_pack.md` | yes |
-| U1 | priority | HS-ALG-PS-03 | `cs_anchor_pack.md` | yes |
-| U1 | priority | HS-PRO-RD-17 | `cs_anchor_pack.md` | yes |
-| U1 | priority | HS-PRO-TR-19 | `cs_anchor_pack.md` | yes |
-| U0 | exposure | H-AP-07 | `v0.1 standards_traceability.csv` | yes |
-| U0 | exposure | H-CS-01 | `v0.1 standards_traceability.csv` | yes |
-| U0 | exposure | H-IC-03 | `v0.1 standards_traceability.csv` | yes |
-| U0 | exposure | HS-SOC-HI-38 | `v0.1 standards_traceability.csv` | yes |
-| U1 | exposure | H-AP-06 | `v0.1 standards_traceability.csv` | yes |
-| U1 | exposure | H-AP-13 | `v0.1 standards_traceability.csv` | yes |
+| U0 | priority | [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02) | `cs_anchor_pack.md` | yes |
+| U0 | priority | [H-IC-02](../../../standards/standards_reference.md#std-h-ic-02) | `cs_anchor_pack.md` | yes |
+| U0 | priority | [HS-ALG-IM-09](../../../standards/standards_reference.md#std-hs-alg-im-09) | `cs_anchor_pack.md` | yes |
+| U0 | priority | [HS-SOC-CE-46](../../../standards/standards_reference.md#std-hs-soc-ce-46) | `cs_anchor_pack.md` | yes |
+| U1 | priority | [H-AP-05](../../../standards/standards_reference.md#std-h-ap-05) | `cs_anchor_pack.md` | yes |
+| U1 | priority | [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14) | `cs_anchor_pack.md` | yes |
+| U1 | priority | [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23) | `cs_anchor_pack.md` | yes |
+| U1 | priority | [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03) | `cs_anchor_pack.md` | yes |
+| U1 | priority | [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01) | `cs_anchor_pack.md` | yes |
+| U1 | priority | [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02) | `cs_anchor_pack.md` | yes |
+| U1 | priority | [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03) | `cs_anchor_pack.md` | yes |
+| U1 | priority | [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17) | `cs_anchor_pack.md` | yes |
+| U1 | priority | [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19) | `cs_anchor_pack.md` | yes |
+| U0 | exposure | [H-AP-07](../../../standards/standards_reference.md#std-h-ap-07) | `v0.1 standards_traceability.csv` | yes |
+| U0 | exposure | [H-CS-01](../../../standards/standards_reference.md#std-h-cs-01) | `v0.1 standards_traceability.csv` | yes |
+| U0 | exposure | [H-IC-03](../../../standards/standards_reference.md#std-h-ic-03) | `v0.1 standards_traceability.csv` | yes |
+| U0 | exposure | [HS-SOC-HI-38](../../../standards/standards_reference.md#std-hs-soc-hi-38) | `v0.1 standards_traceability.csv` | yes |
+| U1 | exposure | [H-AP-06](../../../standards/standards_reference.md#std-h-ap-06) | `v0.1 standards_traceability.csv` | yes |
+| U1 | exposure | [H-AP-13](../../../standards/standards_reference.md#std-h-ap-13) | `v0.1 standards_traceability.csv` | yes |
 
-**Scope flags recorded in proposed traceability:** `HS-ALG-PS-01`, `HS-ALG-PS-02`, and `HS-PRO-RD-17` include a `SCOPE SIGN-OFF NEEDED` note because Unit 1 treats them at an initial foundational level, with deeper coverage in Units 2-3. `HS-PRO-VD-16` is marked `preview_only`; its mastery unit remains U3.
+**Scope flags recorded in proposed traceability:** [`HS-ALG-PS-01`](../../../standards/standards_reference.md#std-hs-alg-ps-01), [`HS-ALG-PS-02`](../../../standards/standards_reference.md#std-hs-alg-ps-02), and [`HS-PRO-RD-17`](../../../standards/standards_reference.md#std-hs-pro-rd-17) include a `SCOPE SIGN-OFF NEEDED` note because Unit 1 treats them at an initial foundational level, with deeper coverage in Units 2-3. [`HS-PRO-VD-16`](../../../standards/standards_reference.md#std-hs-pro-vd-16) is marked `preview_only`; its mastery unit remains U3.
 
 ## 5. Document QA checks
 
@@ -168,7 +168,7 @@ The following items were reviewed directly in the packet text in addition to the
 
 - Credit value/elective category, schedule slot, period length, and school calendar.
 - Device availability, OS, Python installation/editor policy, and whether optional Python previews are offered.
-- The Unit 1 scope interpretation for `HS-ALG-PS-01`, `HS-ALG-PS-02`, and `HS-PRO-RD-17` (initial mastery in U1, deeper mastery in U2-3).
+- The Unit 1 scope interpretation for [`HS-ALG-PS-01`](../../../standards/standards_reference.md#std-hs-alg-ps-01), [`HS-ALG-PS-02`](../../../standards/standards_reference.md#std-hs-alg-ps-02), and [`HS-PRO-RD-17`](../../../standards/standards_reference.md#std-hs-pro-rd-17) (initial mastery in U1, deeper mastery in U2-3).
 - School AUP, AI-use policy, grading weights, retake policy, and confidentiality process for IEP/504 accommodations.
 - Any locally specific examples or statistics added later; KDE's reported December 2026 KAS CS update should be re-checked before printing a final syllabus.
 

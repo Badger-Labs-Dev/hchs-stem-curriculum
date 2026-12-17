@@ -138,7 +138,7 @@ Design for learner variability from the start:
 - Keyboard-only access is possible in the chosen tools; if a tool is not accessible, provide an
   alternative path.
 - Accessible design is also content: students audit an artifact for accessibility in Unit 6
-  (H-IC-01, HS-ALG-IM-09) and practice inclusive design in the capstone.
+  ([H-IC-01](../../standards/standards_reference.md#std-h-ic-01), [HS-ALG-IM-09](../../standards/standards_reference.md#std-hs-alg-im-09)) and practice inclusive design in the capstone.
 
 ## 9. Academic integrity and AI use (draft policy)
 
@@ -147,7 +147,7 @@ Design for learner variability from the start:
   cite any external code, library, or AI assistance in comments; be able to explain every part of
   your submission in a code interview/walkthrough.
 - Students explicitly practice evaluating AI-generated code for correctness, reliability, and
-  alignment with requirements (HS-PRO-RD-18, HS-ALG-PS-05); this is a taught skill, not a loophole.
+  alignment with requirements ([HS-PRO-RD-18](../../standards/standards_reference.md#std-hs-pro-rd-18), [HS-ALG-PS-05](../../standards/standards_reference.md#std-hs-alg-ps-05)); this is a taught skill, not a loophole.
 - Do not use AI-detection tools as proof of misconduct; use process evidence, conversations, and
   version history. Confirm the school's acceptable-use/technology policy and adapt this section.
 
@@ -158,8 +158,8 @@ Design for learner variability from the start:
 - Datasets and examples must not include classmates' personal information or unsupervised real-world
   sensitive data; use synthetic or public/published data appropriately cited.
 - Teach defensive security only (no attack instructions, malware, or unauthorized access activities).
-- Respect copyright and open-source licenses; cite sources and use attribution norms (H-AP-01,
-  H-DA-04, H-IC-04, HS-PRO-PD-14). Teacher materials should use openly licensed or original content.
+- Respect copyright and open-source licenses; cite sources and use attribution norms ([H-AP-01](../../standards/standards_reference.md#std-h-ap-01),
+  [H-DA-04](../../standards/standards_reference.md#std-h-da-04), [H-IC-04](../../standards/standards_reference.md#std-h-ic-04), [HS-PRO-PD-14](../../standards/standards_reference.md#std-hs-pro-pd-14)). Teacher materials should use openly licensed or original content.
 
 ## 11. Catholic identity and service connections
 

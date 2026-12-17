@@ -16,7 +16,7 @@
 - I can describe the input-process-output (IPO) model.
 - I can run a Python program, predict its output, and recognize that errors are normal.
 
-**Standards addressed:** HS-PRO-RD-17 (introduced); H-CS-03 (introduced); H-AP-02 (support from Unit 0); H-AP-23 (clarity).
+**Standards addressed:** [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17) (introduced); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03) (introduced); [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02) (support from Unit 0); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23) (clarity).
 
 **Materials:** `u1_hello.py`; Python 3 / IDLE or approved editor (or printed code + paper trace cards); debugging log template; projector or board for demo.
 
@@ -54,7 +54,7 @@
 - I can identify `int`, `float`, `str`, and `bool` values.
 - I can use `type()` and f-strings to inspect and display data.
 
-**Standards addressed:** HS-ALG-PS-01; HS-PRO-RD-17; H-AP-23 (readable names).
+**Standards addressed:** [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01); [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23) (readable names).
 
 **Materials:** `u1_profile_card.py`; student handout Reading 1 + variable trace table; index cards (for offline variable boxes).
 
@@ -91,7 +91,7 @@
 - I can explain that `input()` returns a string and convert it with `int()` or `float()`.
 - I can write a short interactive program and test it with sample inputs.
 
-**Standards addressed:** HS-PRO-RD-17; HS-ALG-PS-01; H-CS-03; H-AP-23 (clear prompts).
+**Standards addressed:** [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17); [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23) (clear prompts).
 
 **Materials:** `u1_greeting_input.py`; `u1_age_in_ten.py`; `u1_type_conversion_demo.py`; conversion reference card; debugging log.
 
@@ -128,7 +128,7 @@
 - I can translate a formula into Python and test it with normal and boundary values.
 - I can explain why `0.1 + 0.2` is not exactly `0.3` and round for display.
 
-**Standards addressed:** HS-ALG-PS-02; HS-PRO-RD-17; H-AP-14; supporting KAS Mathematics MP.2, MP.6, KY.HS.N.4 (units in context), KY.HS.N.6 (accuracy).
+**Standards addressed:** [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02); [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14); supporting KAS Mathematics MP.2, MP.6, KY.HS.N.4 (units in context), KY.HS.N.6 (accuracy).
 
 **Materials:** `u1_expressions.py`; `u1_float_precision.py`; `u1_temperature_converter.py`; formula cards; calculators optional.
 
@@ -165,7 +165,7 @@
 - I can build a short interactive program that combines variables, input, conversion, arithmetic, and strings.
 - I can check my own work against a test table.
 
-**Standards addressed:** HS-PRO-RD-17; HS-ALG-PS-01; H-AP-23 (readability); H-AP-14 (clarity).
+**Standards addressed:** [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17); [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23) (readability); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14) (clarity).
 
 **Materials:** `u1_string_basics.py`; `u1_initials.py`; `u1_mad_lib.py`; Lab 1 sheet (Support/Core/Extension); letter cards for the offline string activity; Week 1 check.
 
@@ -204,7 +204,7 @@
 - I can complete a truth table and translate an English condition into Python.
 - I can predict whether a Boolean expression is `True` or `False`.
 
-**Standards addressed:** HS-ALG-PS-02; HS-ALG-PS-03; HS-PRO-RD-17.
+**Standards addressed:** [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03); [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17).
 
 **Materials:** `u1_boolean_demo.py`; truth-table worksheet; operator reference card; "Condition Translator" worksheet.
 
@@ -241,7 +241,7 @@
 - I can trace which branch runs for a given input.
 - I can map a flowchart decision to Python code.
 
-**Standards addressed:** HS-ALG-PS-02; HS-PRO-RD-17; H-CS-03; H-AP-23.
+**Standards addressed:** [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02); [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23).
 
 **Materials:** `u1_if_else_demo.py`; flowchart from Unit 0; printed code strips or paper blocks for indentation; debugging log.
 
@@ -278,7 +278,7 @@
 - I can order conditions correctly and explain why order matters.
 - I can identify and test boundary cases.
 
-**Standards addressed:** HS-ALG-PS-02; HS-ALG-PS-03; H-AP-14; H-AP-23.
+**Standards addressed:** [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23).
 
 **Materials:** `u1_grade_classifier.py`; `u1_ticket_price.py`; boundary-case cards; test-table template.
 
@@ -315,7 +315,7 @@
 - I can read a Python traceback to find the line and error type.
 - I can apply a systematic troubleshooting process and record it in a debugging log.
 
-**Standards addressed:** H-CS-03 (priority); H-AP-14; H-AP-23; HS-ALG-PS-03.
+**Standards addressed:** [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03) (priority); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03).
 
 **Materials:** `u1_bug_hunt_buggy.py`; `u1_bug_hunt_fixed.py`; traceback cards; debugging log template; Lab 2 sheet.
 
@@ -352,7 +352,7 @@
 - I can give specific code-review feedback on correctness, clarity, and readability.
 - I can show what I know about booleans, conditionals, and debugging.
 
-**Standards addressed:** H-AP-14 (priority); H-AP-23 (priority); H-CS-03 (priority); HS-ALG-PS-03 (priority); HS-PRO-TR-19 (priority).
+**Standards addressed:** [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14) (priority); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23) (priority); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03) (priority); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03) (priority); [HS-PRO-TR-19](../../../standards/standards_reference.md#std-hs-pro-tr-19) (priority).
 
 **Materials:** Lab 2 sheet and rubric; `u1_shipping_cost.py` sample; code review checklist; Week 2 Check.
 
@@ -391,7 +391,7 @@
 - I can explain that `range(stop)` stops *before* the stop value.
 - I can trace a loop's variable and predict its output.
 
-**Standards addressed:** HS-ALG-PS-02; HS-ALG-PS-03; HS-PRO-RD-17; H-AP-14.
+**Standards addressed:** [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03); [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14).
 
 **Materials:** `u1_for_range_demo.py`; loop trace-table template; number cards for the "human range" activity.
 
@@ -428,7 +428,7 @@
 - I can loop over the characters in a string.
 - I can store multiple related values in a list and iterate over them.
 
-**Standards addressed:** HS-ALG-PS-01; HS-ALG-PS-02; HS-ALG-PS-03; HS-PRO-RD-17; H-AP-14.
+**Standards addressed:** [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01); [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03); [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14).
 
 **Materials:** `u1_count_vowels.py`; `u1_digit_sum.py`; `u1_list_basics.py`; list index cards; trace tables.
 
@@ -465,7 +465,7 @@
 - I can use a sentinel value or validation loop and avoid infinite loops.
 - I can trace a `while` loop and explain when it stops.
 
-**Standards addressed:** HS-ALG-PS-02; HS-ALG-PS-03; H-CS-03; H-AP-14.
+**Standards addressed:** [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14).
 
 **Materials:** `u1_while_sum.py`; `u1_input_validation.py`; `u1_digit_sum.py`; "human while loop" cards; debugging log.
 
@@ -502,14 +502,14 @@
 - I can trace a loop with conditions and accumulators accurately.
 - I can read a nested loop (extension) and predict its output.
 
-**Standards addressed:** H-AP-06 (exposure); H-AP-13 (exposure); HS-ALG-PS-02; HS-ALG-PS-03; H-AP-14; H-AP-23.
+**Standards addressed:** [H-AP-06](../../../standards/standards_reference.md#std-h-ap-06) (exposure); [H-AP-13](../../../standards/standards_reference.md#std-h-ap-13) (exposure); [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23).
 
 **Materials:** `u1_code_reading_sample.py`; `u1_multiplication_table.py`; loop-choice cards; Lab 3 sheet.
 
 | Segment | Time | What the teacher does | What students do |
 |---|---|---|---|
 | Opening | 5 min | Show two ways to print 1-5: a `for` loop over `range(1, 6)` and a `while` loop with a counter. Ask: "Which is clearer? Which is less likely to become infinite? Why?" | Compare; discuss readability and safety. |
-| Direct instruction | 12 min | Teach a decision heuristic: use `for` when iterating a known collection or a fixed number of times (`range`, string, list); use `while` when repetition depends on a condition or sentinel. Discuss tradeoffs (readability, implementation, safety, performance intuition) — note this is exposure to H-AP-06, not a mastery claim. Trace `u1_code_reading_sample.py` (outputs `12`): list `number`, `number % 2 == 0`, and `total` at each iteration. Introduce nested loops briefly with `u1_multiplication_table.py` for n=3; show the formatted output and trace the outer/inner variables. | Trace code; compare loop choices; observe nested-loop trace. |
+| Direct instruction | 12 min | Teach a decision heuristic: use `for` when iterating a known collection or a fixed number of times (`range`, string, list); use `while` when repetition depends on a condition or sentinel. Discuss tradeoffs (readability, implementation, safety, performance intuition) — note this is exposure to [H-AP-06](../../../standards/standards_reference.md#std-h-ap-06), not a mastery claim. Trace `u1_code_reading_sample.py` (outputs `12`): list `number`, `number % 2 == 0`, and `total` at each iteration. Introduce nested loops briefly with `u1_multiplication_table.py` for n=3; show the formatted output and trace the outer/inner variables. | Trace code; compare loop choices; observe nested-loop trace. |
 | Guided practice | 10 min | Classify 6 tasks as best done with `for` or `while` (e.g., print 10 tickets; keep asking until valid; sum a list; process digits until 0; print a 5×5 table; replay a game while the user says yes). Require a one-sentence justification. | Classify and justify; compare with a partner. |
 | Independent / team work | 16 min | Launch **Lab 3: Study Log Summary / Loop Patterns** (see handout). Support: complete a prewritten accumulator with one loop. Core: program that reads a count and that many session minutes, then reports total, average, and longest session with tests (including 0 sessions). Extension: nested order/practice table or a program that finds max/min without relying on built-in functions and compares to `max()`/`min()`. | Choose tier; plan; start building; write initial tests. |
 | Closure | 3 min | Exit ticket: "For each task, `for` or `while`? (a) print the letters in a word; (b) keep asking until the user enters a valid score." | Complete exit ticket. |
@@ -539,7 +539,7 @@
 - I can trace a `for` loop and a `while` loop and fix a loop bug.
 - I can show what I know about loops and accumulators.
 
-**Standards addressed:** HS-ALG-PS-01; HS-ALG-PS-02; HS-ALG-PS-03; H-AP-14; H-AP-23; H-CS-03; HS-PRO-RD-17.
+**Standards addressed:** [HS-ALG-PS-01](../../../standards/standards_reference.md#std-hs-alg-ps-01); [HS-ALG-PS-02](../../../standards/standards_reference.md#std-hs-alg-ps-02); [HS-ALG-PS-03](../../../standards/standards_reference.md#std-hs-alg-ps-03); [H-AP-14](../../../standards/standards_reference.md#std-h-ap-14); [H-AP-23](../../../standards/standards_reference.md#std-h-ap-23); [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03); [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17).
 
 **Materials:** Lab 3 rubric; `u1_study_log_summary.py`; Week 3 Check; debugging log.
 

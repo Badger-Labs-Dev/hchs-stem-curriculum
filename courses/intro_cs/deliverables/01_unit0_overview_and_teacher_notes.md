@@ -40,19 +40,19 @@ Standards are external benchmarks for this private Catholic school; the Diocese 
 
 | Code | Set | Exact standard statement | Evidence in this unit |
 |---|---|---|---|
-| H-AP-02 | KAS CS 2018 | Use a development process in creating a computational artifact that leads to a minimum viable product followed by reflection, analysis, and iteration. | Everyday Algorithm Mini-Design v1 → peer trace → v2 + reflection; Quiz Part C; Day 5 exit ticket |
-| H-IC-02 | KAS CS 2018 | Evaluate and assess how computing impacts personal, ethical, social, economic, and cultural practices. | Day 7-9 impact analysis and case study; Unit 0 Quiz Part D; Day 7/9 exit tickets |
-| HS-ALG-IM-09 | CSTA 2026 | Design a computing technology using human-centered design principles. | Mini-Design user profile, problem statement, constraints, accessibility check; Quiz Part B item 4; peer usability trace |
-| HS-SOC-CE-46 | CSTA 2026 | Connect computing knowledge and skills acquired to students’ personal goals and career aspirations. | Day 1 and Day 10 "My CS Connection" goal card; Unit 0 Quiz Part E; portfolio goal |
+| [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02) | KAS CS 2018 | Use a development process in creating a computational artifact that leads to a minimum viable product followed by reflection, analysis, and iteration. | Everyday Algorithm Mini-Design v1 → peer trace → v2 + reflection; Quiz Part C; Day 5 exit ticket |
+| [H-IC-02](../../../standards/standards_reference.md#std-h-ic-02) | KAS CS 2018 | Evaluate and assess how computing impacts personal, ethical, social, economic, and cultural practices. | Day 7-9 impact analysis and case study; Unit 0 Quiz Part D; Day 7/9 exit tickets |
+| [HS-ALG-IM-09](../../../standards/standards_reference.md#std-hs-alg-im-09) | CSTA 2026 | Design a computing technology using human-centered design principles. | Mini-Design user profile, problem statement, constraints, accessibility check; Quiz Part B item 4; peer usability trace |
+| [HS-SOC-CE-46](../../../standards/standards_reference.md#std-hs-soc-ce-46) | CSTA 2026 | Connect computing knowledge and skills acquired to students’ personal goals and career aspirations. | Day 1 and Day 10 "My CS Connection" goal card; Unit 0 Quiz Part E; portfolio goal |
 
 ### 2.2 Exposure / supporting anchors addressed in Unit 0
 
 | Code | Set | Exact standard statement | How it is addressed |
 |---|---|---|---|
-| H-AP-07 | KAS CS 2018 | Create prototypes that use algorithms to solve computational problems by leveraging prior student knowledge and personal interests. | Classroom Robot v1 (Day 2) and Everyday Algorithm prototype (Days 4-5); students choose tasks connected to their own interests |
-| H-CS-01 | KAS CS 2018 | Explain how abstractions hide the underlying implementation details of computing systems embedded in everyday objects. | Day 6 "Everyday Abstractions" diagram and exit ticket; Quiz Part B item 2 |
-| H-IC-03 | KAS CS 2018 | Research how computational innovations that have revolutionized aspects of our culture might have evolved from a need to solve a problem. | Day 7 problem → innovation timeline card sort; history trajectory response |
-| HS-SOC-HI-38 | CSTA 2026 | Analyze the historical trajectory of a specific computing technology and how its development is linked to societal and environmental factors. | Day 7 "Technology Trajectory" short response (problem, change over time, societal/environmental factors) |
+| [H-AP-07](../../../standards/standards_reference.md#std-h-ap-07) | KAS CS 2018 | Create prototypes that use algorithms to solve computational problems by leveraging prior student knowledge and personal interests. | Classroom Robot v1 (Day 2) and Everyday Algorithm prototype (Days 4-5); students choose tasks connected to their own interests |
+| [H-CS-01](../../../standards/standards_reference.md#std-h-cs-01) | KAS CS 2018 | Explain how abstractions hide the underlying implementation details of computing systems embedded in everyday objects. | Day 6 "Everyday Abstractions" diagram and exit ticket; Quiz Part B item 2 |
+| [H-IC-03](../../../standards/standards_reference.md#std-h-ic-03) | KAS CS 2018 | Research how computational innovations that have revolutionized aspects of our culture might have evolved from a need to solve a problem. | Day 7 problem → innovation timeline card sort; history trajectory response |
+| [HS-SOC-HI-38](../../../standards/standards_reference.md#std-hs-soc-hi-38) | CSTA 2026 | Analyze the historical trajectory of a specific computing technology and how its development is linked to societal and environmental factors. | Day 7 "Technology Trajectory" short response (problem, change over time, societal/environmental factors) |
 
 ### 2.3 Supporting anchors (not primary mastery claims)
 
@@ -61,7 +61,7 @@ Standards are external benchmarks for this private Catholic school; the Diocese 
 - **AI4K12 Five Big Ideas in AI:** Societal Impact (introduced in Day 9); brief preview of Perception/Representation and Reasoning.
 - **Catholic Social Teaching (USCCB):** Life and Dignity of the Human Person; Call to Family, Community, and Participation; Rights and Responsibilities; Option for the Poor and Vulnerable; Care for God's Creation. Used as an ethics lens, not as extra academic standards.
 
-**Scope note for teacher review:** The v0.1 scope and sequence maps HS-ALG-IM-09 to U0, U6, and U7. U0 introduces human-centered design through a low-tech user-centered algorithm design; U6 and U7 deepen and assess it. No course-artifact conflict is created by this unit, but confirm that the U0 treatment is sufficient as the first mastery checkpoint.
+**Scope note for teacher review:** The v0.1 scope and sequence maps [HS-ALG-IM-09](../../../standards/standards_reference.md#std-hs-alg-im-09) to U0, U6, and U7. U0 introduces human-centered design through a low-tech user-centered algorithm design; U6 and U7 deepen and assess it. No course-artifact conflict is created by this unit, but confirm that the U0 treatment is sufficient as the first mastery checkpoint.
 
 ---
 
@@ -85,16 +85,16 @@ By the end of Unit 0, students can:
 
 | Day | Focus | Priority / exposure codes | Main evidence |
 |---|---|---|---|
-| 1 | Welcome to Computer Science; course norms; baseline survey | HS-SOC-CE-46 (priority); H-IC-02 (intro) | Ungraded baseline; exit ticket; CS connection card |
-| 2 | Computational thinking: decomposition, patterns, abstraction, algorithms; Classroom Robot | H-AP-02 (intro); H-CS-01; H-AP-07 | Classroom Robot v1; exit ticket |
-| 3 | Precise algorithms, ambiguity, flowcharts, pseudocode | H-AP-02; H-AP-07 | Flowchart trace; exit ticket |
-| 4 | Human-centered design; Everyday Algorithm Mini-Design launch (v1) | HS-ALG-IM-09; H-AP-02; H-AP-07 | User profile + constraints; v1 draft |
-| 5 | Peer trace, feedback, revision v1 → v2 + reflection | H-AP-02; HS-ALG-IM-09; H-AP-07 | Peer trace record; v2; reflection; Check #1 |
-| 6 | How computing works: input-process-output and abstraction | H-CS-01 | Everyday Abstractions diagram; exit ticket |
-| 7 | History and impacts of computing; digital divide | H-IC-02; H-IC-03; HS-SOC-HI-38 | Timeline card sort; Technology Trajectory response |
-| 8 | Digital citizenship, privacy, passwords, phishing, school AUP | H-IC-02 | Scenario analysis; Digital Citizenship Plan; exit ticket |
-| 9 | Impacts, accessibility, AI basics, Catholic Social Teaching lens | H-IC-02; HS-ALG-IM-09; H-CS-01 | Case study; mini-design responsible-design check; exit ticket |
-| 10 | Unit 0 Quiz; portfolio setup; optional Python preview; Unit 1 bridge | H-AP-02; H-IC-02; HS-ALG-IM-09; HS-SOC-CE-46 | Unit 0 Quiz (30 pts); portfolio goal card; reflection |
+| 1 | Welcome to Computer Science; course norms; baseline survey | [HS-SOC-CE-46](../../../standards/standards_reference.md#std-hs-soc-ce-46) (priority); [H-IC-02](../../../standards/standards_reference.md#std-h-ic-02) (intro) | Ungraded baseline; exit ticket; CS connection card |
+| 2 | Computational thinking: decomposition, patterns, abstraction, algorithms; Classroom Robot | [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02) (intro); [H-CS-01](../../../standards/standards_reference.md#std-h-cs-01); [H-AP-07](../../../standards/standards_reference.md#std-h-ap-07) | Classroom Robot v1; exit ticket |
+| 3 | Precise algorithms, ambiguity, flowcharts, pseudocode | [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02); [H-AP-07](../../../standards/standards_reference.md#std-h-ap-07) | Flowchart trace; exit ticket |
+| 4 | Human-centered design; Everyday Algorithm Mini-Design launch (v1) | [HS-ALG-IM-09](../../../standards/standards_reference.md#std-hs-alg-im-09); [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02); [H-AP-07](../../../standards/standards_reference.md#std-h-ap-07) | User profile + constraints; v1 draft |
+| 5 | Peer trace, feedback, revision v1 → v2 + reflection | [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02); [HS-ALG-IM-09](../../../standards/standards_reference.md#std-hs-alg-im-09); [H-AP-07](../../../standards/standards_reference.md#std-h-ap-07) | Peer trace record; v2; reflection; Check #1 |
+| 6 | How computing works: input-process-output and abstraction | [H-CS-01](../../../standards/standards_reference.md#std-h-cs-01) | Everyday Abstractions diagram; exit ticket |
+| 7 | History and impacts of computing; digital divide | [H-IC-02](../../../standards/standards_reference.md#std-h-ic-02); [H-IC-03](../../../standards/standards_reference.md#std-h-ic-03); [HS-SOC-HI-38](../../../standards/standards_reference.md#std-hs-soc-hi-38) | Timeline card sort; Technology Trajectory response |
+| 8 | Digital citizenship, privacy, passwords, phishing, school AUP | [H-IC-02](../../../standards/standards_reference.md#std-h-ic-02) | Scenario analysis; Digital Citizenship Plan; exit ticket |
+| 9 | Impacts, accessibility, AI basics, Catholic Social Teaching lens | [H-IC-02](../../../standards/standards_reference.md#std-h-ic-02); [HS-ALG-IM-09](../../../standards/standards_reference.md#std-hs-alg-im-09); [H-CS-01](../../../standards/standards_reference.md#std-h-cs-01) | Case study; mini-design responsible-design check; exit ticket |
+| 10 | Unit 0 Quiz; portfolio setup; optional Python preview; Unit 1 bridge | [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02); [H-IC-02](../../../standards/standards_reference.md#std-h-ic-02); [HS-ALG-IM-09](../../../standards/standards_reference.md#std-hs-alg-im-09); [HS-SOC-CE-46](../../../standards/standards_reference.md#std-hs-soc-ce-46) | Unit 0 Quiz (30 pts); portfolio goal card; reflection |
 
 ### Block-schedule adaptation
 
@@ -104,7 +104,7 @@ By the end of Unit 0, students can:
 
 ### Pacing guardrails
 
-- **Protect first:** Day 3-5 algorithm design, peer trace, and revision (the core H-AP-02 / HS-ALG-IM-09 evidence); Day 8 digital citizenship scenarios; Day 10 quiz and portfolio goal.
+- **Protect first:** Day 3-5 algorithm design, peer trace, and revision (the core [H-AP-02](../../../standards/standards_reference.md#std-h-ap-02) / [HS-ALG-IM-09](../../../standards/standards_reference.md#std-hs-alg-im-09) evidence); Day 8 digital citizenship scenarios; Day 10 quiz and portfolio goal.
 - **Can compress:** Day 7 timeline card sort (15-minute version); Day 6 optional device inspection; Day 10 Python preview (optional).
 - **Re-entry after interruptions:** begin the next class with a 5-minute retrieval starter from the exit-ticket bank in `04_unit0_assessments_and_answer_keys.md`. Keep the class debugging/design log and portfolio so students do not rely on memory alone.
 - **If devices are unavailable:** Unit 0 needs no devices. Use `05_unit0_offline_fallback_kit.md`.

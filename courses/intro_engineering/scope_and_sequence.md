@@ -38,7 +38,7 @@ Architectural Drawing course). Evidence is tracked in `standards_traceability.cs
 
 **Project:** Safety & Tool Competency badge (formative gate).
 
-**CTE Engineering I indicators:** 1.1.1,1.1.2,1.1.3,1.1.4,1.1.5,1.1.6,1.1.7,1.1.8,1.1.9,1.1.10,1.1.11,1.1.12,1.1.13,1.1.15,1.1.16,1.1.17,1.1.18,1.1.19,1.2.1,1.2.2,1.2.3,1.2.4,1.3.1,1.3.2,1.3.3,1.3.4
+**CTE Engineering I indicators:** [1.1.1](../../standards/standards_reference.md#std-1-1-1),[1.1.2](../../standards/standards_reference.md#std-1-1-2),[1.1.3](../../standards/standards_reference.md#std-1-1-3),[1.1.4](../../standards/standards_reference.md#std-1-1-4),[1.1.5](../../standards/standards_reference.md#std-1-1-5),[1.1.6](../../standards/standards_reference.md#std-1-1-6),[1.1.7](../../standards/standards_reference.md#std-1-1-7),[1.1.8](../../standards/standards_reference.md#std-1-1-8),[1.1.9](../../standards/standards_reference.md#std-1-1-9),[1.1.10](../../standards/standards_reference.md#std-1-1-10),[1.1.11](../../standards/standards_reference.md#std-1-1-11),[1.1.12](../../standards/standards_reference.md#std-1-1-12),[1.1.13](../../standards/standards_reference.md#std-1-1-13),[1.1.15](../../standards/standards_reference.md#std-1-1-15),[1.1.16](../../standards/standards_reference.md#std-1-1-16),[1.1.17](../../standards/standards_reference.md#std-1-1-17),[1.1.18](../../standards/standards_reference.md#std-1-1-18),[1.1.19](../../standards/standards_reference.md#std-1-1-19),[1.2.1](../../standards/standards_reference.md#std-1-2-1),[1.2.2](../../standards/standards_reference.md#std-1-2-2),[1.2.3](../../standards/standards_reference.md#std-1-2-3),[1.2.4](../../standards/standards_reference.md#std-1-2-4),[1.3.1](../../standards/standards_reference.md#std-1-3-1),[1.3.2](../../standards/standards_reference.md#std-1-3-2),[1.3.3](../../standards/standards_reference.md#std-1-3-3),[1.3.4](../../standards/standards_reference.md#std-1-3-4)
 
 **Notes / contingencies:** Safety is the gating standard set: no equipment or tool use until the safety quiz and tool practical are passed. Power-tool indicators 1.3.x are equipment-dependent and not guaranteed.
 
@@ -54,9 +54,9 @@ Architectural Drawing course). Evidence is tracked in `standards_traceability.cs
 
 **Project:** Engineering & Ethics Mini-Brief: a career profile plus an ethics analysis of one documented engineering case.
 
-**CTE Engineering I indicators:** 2.1.1,2.1.2,2.1.3,2.1.4,2.2.1,2.2.2,2.2.3,2.2.4,2.2.5,2.2.6,2.2.7,2.2.8,2.3.4,8.1.1,10.1.1
+**CTE Engineering I indicators:** [2.1.1](../../standards/standards_reference.md#std-2-1-1),[2.1.2](../../standards/standards_reference.md#std-2-1-2),[2.1.3](../../standards/standards_reference.md#std-2-1-3),[2.1.4](../../standards/standards_reference.md#std-2-1-4),[2.2.1](../../standards/standards_reference.md#std-2-2-1),[2.2.2](../../standards/standards_reference.md#std-2-2-2),[2.2.3](../../standards/standards_reference.md#std-2-2-3),[2.2.4](../../standards/standards_reference.md#std-2-2-4),[2.2.5](../../standards/standards_reference.md#std-2-2-5),[2.2.6](../../standards/standards_reference.md#std-2-2-6),[2.2.7](../../standards/standards_reference.md#std-2-2-7),[2.2.8](../../standards/standards_reference.md#std-2-2-8),[2.3.4](../../standards/standards_reference.md#std-2-3-4),[8.1.1](../../standards/standards_reference.md#std-8-1-1),[10.1.1](../../standards/standards_reference.md#std-10-1-1)
 
-**Notes / contingencies:** Includes CTE 2.0 in full plus 8.1.1 (civil) and 10.1.1 (manufacturing) definitions.
+**Notes / contingencies:** Includes CTE 2.0 in full plus [8.1.1](../../standards/standards_reference.md#std-8-1-1) (civil) and [10.1.1](../../standards/standards_reference.md#std-10-1-1) (manufacturing) definitions.
 
 ### U2 - Engineering Design Process & Project Management (4 weeks)
 
@@ -70,7 +70,7 @@ Architectural Drawing course). Evidence is tracked in `standards_traceability.cs
 
 **Project:** Design Challenge 1 - Team Design Sprint (materials cost under ~$5 per team).
 
-**CTE Engineering I indicators:** 3.1.1,3.1.2,3.1.3,3.1.4,3.1.5,3.1.7,3.1.8,3.1.9,3.1.12,3.1.13,3.2.1,3.2.2,3.2.3,3.2.4,3.2.5,3.2.6,3.2.7,3.2.8,3.2.9,3.2.10,3.2.11,3.2.12,3.2.13,3.2.14
+**CTE Engineering I indicators:** [3.1.1](../../standards/standards_reference.md#std-3-1-1),[3.1.2](../../standards/standards_reference.md#std-3-1-2),[3.1.3](../../standards/standards_reference.md#std-3-1-3),[3.1.4](../../standards/standards_reference.md#std-3-1-4),[3.1.5](../../standards/standards_reference.md#std-3-1-5),[3.1.7](../../standards/standards_reference.md#std-3-1-7),[3.1.8](../../standards/standards_reference.md#std-3-1-8),[3.1.9](../../standards/standards_reference.md#std-3-1-9),[3.1.12](../../standards/standards_reference.md#std-3-1-12),[3.1.13](../../standards/standards_reference.md#std-3-1-13),[3.2.1](../../standards/standards_reference.md#std-3-2-1),[3.2.2](../../standards/standards_reference.md#std-3-2-2),[3.2.3](../../standards/standards_reference.md#std-3-2-3),[3.2.4](../../standards/standards_reference.md#std-3-2-4),[3.2.5](../../standards/standards_reference.md#std-3-2-5),[3.2.6](../../standards/standards_reference.md#std-3-2-6),[3.2.7](../../standards/standards_reference.md#std-3-2-7),[3.2.8](../../standards/standards_reference.md#std-3-2-8),[3.2.9](../../standards/standards_reference.md#std-3-2-9),[3.2.10](../../standards/standards_reference.md#std-3-2-10),[3.2.11](../../standards/standards_reference.md#std-3-2-11),[3.2.12](../../standards/standards_reference.md#std-3-2-12),[3.2.13](../../standards/standards_reference.md#std-3-2-13),[3.2.14](../../standards/standards_reference.md#std-3-2-14)
 
 **Notes / contingencies:** All CTE 3.0 indicators are introduced here; the capstone unit (U8) assesses transfer of the same process on a new problem.
 
@@ -86,7 +86,7 @@ Architectural Drawing course). Evidence is tracked in `standards_traceability.cs
 
 **Project:** Technical Drawing & Measurement Portfolio: a complete hand-drawn drawing set and documentation package for a simple object.
 
-**CTE Engineering I indicators:** 4.1.1,4.1.2,4.1.3,4.1.4,4.1.5,4.1.6,4.1.7,4.2.1,4.2.2,4.2.3,4.2.4,4.2.5,4.2.6,4.2.7,4.2.8,4.3.1,4.3.2,4.3.3,4.3.4,4.3.5,4.3.6,4.3.7,4.3.8,4.3.9,4.3.10,4.3.11,4.3.12,4.3.13
+**CTE Engineering I indicators:** [4.1.1](../../standards/standards_reference.md#std-4-1-1),[4.1.2](../../standards/standards_reference.md#std-4-1-2),[4.1.3](../../standards/standards_reference.md#std-4-1-3),[4.1.4](../../standards/standards_reference.md#std-4-1-4),[4.1.5](../../standards/standards_reference.md#std-4-1-5),[4.1.6](../../standards/standards_reference.md#std-4-1-6),[4.1.7](../../standards/standards_reference.md#std-4-1-7),[4.2.1](../../standards/standards_reference.md#std-4-2-1),[4.2.2](../../standards/standards_reference.md#std-4-2-2),[4.2.3](../../standards/standards_reference.md#std-4-2-3),[4.2.4](../../standards/standards_reference.md#std-4-2-4),[4.2.5](../../standards/standards_reference.md#std-4-2-5),[4.2.6](../../standards/standards_reference.md#std-4-2-6),[4.2.7](../../standards/standards_reference.md#std-4-2-7),[4.2.8](../../standards/standards_reference.md#std-4-2-8),[4.3.1](../../standards/standards_reference.md#std-4-3-1),[4.3.2](../../standards/standards_reference.md#std-4-3-2),[4.3.3](../../standards/standards_reference.md#std-4-3-3),[4.3.4](../../standards/standards_reference.md#std-4-3-4),[4.3.5](../../standards/standards_reference.md#std-4-3-5),[4.3.6](../../standards/standards_reference.md#std-4-3-6),[4.3.7](../../standards/standards_reference.md#std-4-3-7),[4.3.8](../../standards/standards_reference.md#std-4-3-8),[4.3.9](../../standards/standards_reference.md#std-4-3-9),[4.3.10](../../standards/standards_reference.md#std-4-3-10),[4.3.11](../../standards/standards_reference.md#std-4-3-11),[4.3.12](../../standards/standards_reference.md#std-4-3-12),[4.3.13](../../standards/standards_reference.md#std-4-3-13)
 
 **Notes / contingencies:** Math support: KAS Math MP.1-MP.8, KY.HS.N.4-N.6 (units, scale, accuracy). Coordinate with the existing Mechanical Drawing/CAD course so tools/notation are consistent; this unit remains paper-first so it works with no CAD licenses.
 
@@ -102,9 +102,9 @@ Architectural Drawing course). Evidence is tracked in `standards_traceability.cs
 
 **Project:** CAD Design Package: part, assembly, and dimensioned drawing/documentation for a simple product.
 
-**CTE Engineering I indicators:** 4.4.1,4.4.2,4.4.3,4.4.4,4.4.5,4.4.7,5.1.1,5.1.6,5.2.7
+**CTE Engineering I indicators:** [4.4.1](../../standards/standards_reference.md#std-4-4-1),[4.4.2](../../standards/standards_reference.md#std-4-4-2),[4.4.3](../../standards/standards_reference.md#std-4-4-3),[4.4.4](../../standards/standards_reference.md#std-4-4-4),[4.4.5](../../standards/standards_reference.md#std-4-4-5),[4.4.7](../../standards/standards_reference.md#std-4-4-7),[5.1.1](../../standards/standards_reference.md#std-5-1-1),[5.1.6](../../standards/standards_reference.md#std-5-1-6),[5.2.7](../../standards/standards_reference.md#std-5-2-7)
 
-**Notes / contingencies:** Equipment-dependent: 5.2.9 (3D printer) is conditional; use CAD/simulation/mock-up instead if no printer. CTE 7.0 (Architecture and Building Construction) is context-only here because the KDE Engineering I column has no 7.0 indicators; connect to the school's Architectural Drawing course. Confirm CAD software/licensing and device policy before finalizing.
+**Notes / contingencies:** Equipment-dependent: [5.2.9](../../standards/standards_reference.md#std-5-2-9) (3D printer) is conditional; use CAD/simulation/mock-up instead if no printer. CTE 7.0 (Architecture and Building Construction) is context-only here because the KDE Engineering I column has no 7.0 indicators; connect to the school's Architectural Drawing course. Confirm CAD software/licensing and device policy before finalizing.
 
 ### U5 - Prototyping, Materials & Testing (4 weeks)
 
@@ -118,9 +118,9 @@ Architectural Drawing course). Evidence is tracked in `standards_traceability.cs
 
 **Project:** Design Challenge 2 - Prototype & Test (low-cost, repeatable trials; CAD-based where available).
 
-**CTE Engineering I indicators:** 5.1.1,5.1.2,5.1.3,5.1.6,5.2.7,5.2.9
+**CTE Engineering I indicators:** [5.1.1](../../standards/standards_reference.md#std-5-1-1),[5.1.2](../../standards/standards_reference.md#std-5-1-2),[5.1.3](../../standards/standards_reference.md#std-5-1-3),[5.1.6](../../standards/standards_reference.md#std-5-1-6),[5.2.7](../../standards/standards_reference.md#std-5-2-7),[5.2.9](../../standards/standards_reference.md#std-5-2-9)
 
-**Notes / contingencies:** 5.2.9 (3D printer) is conditional on equipment; an equivalent CAD/mock-up prototype satisfies the introduction-level target if no printer is available. KAS Science HS-ETS1-2, HS-ETS1-3 (and HS-ETS1-4 if a simulation is used).
+**Notes / contingencies:** [5.2.9](../../standards/standards_reference.md#std-5-2-9) (3D printer) is conditional on equipment; an equivalent CAD/mock-up prototype satisfies the introduction-level target if no printer is available. KAS Science HS-ETS1-2, HS-ETS1-3 (and HS-ETS1-4 if a simulation is used).
 
 ### U6 - Mechanical Systems, Energy & Aerospace Design Challenge (4 weeks)
 
@@ -134,9 +134,9 @@ Architectural Drawing course). Evidence is tracked in `standards_traceability.cs
 
 **Project:** Mechanical/Aerospace Design Challenge: build-and-test a compound machine or glider, documented with data and iteration.
 
-**CTE Engineering I indicators:** 6.1.1,6.2.1,6.2.2,6.2.3,6.2.4,6.2.12,11.1.1,11.2.1,11.2.2,11.2.3,11.2.4,11.2.5,11.2.6,11.2.7,11.6.1,11.6.2,11.8.1,11.8.2,11.8.3,11.8.4,11.8.5,11.8.6,11.8.7,11.8.8
+**CTE Engineering I indicators:** [6.1.1](../../standards/standards_reference.md#std-6-1-1),[6.2.1](../../standards/standards_reference.md#std-6-2-1),[6.2.2](../../standards/standards_reference.md#std-6-2-2),[6.2.3](../../standards/standards_reference.md#std-6-2-3),[6.2.4](../../standards/standards_reference.md#std-6-2-4),[6.2.12](../../standards/standards_reference.md#std-6-2-12),[11.1.1](../../standards/standards_reference.md#std-11-1-1),[11.2.1](../../standards/standards_reference.md#std-11-2-1),[11.2.2](../../standards/standards_reference.md#std-11-2-2),[11.2.3](../../standards/standards_reference.md#std-11-2-3),[11.2.4](../../standards/standards_reference.md#std-11-2-4),[11.2.5](../../standards/standards_reference.md#std-11-2-5),[11.2.6](../../standards/standards_reference.md#std-11-2-6),[11.2.7](../../standards/standards_reference.md#std-11-2-7),[11.6.1](../../standards/standards_reference.md#std-11-6-1),[11.6.2](../../standards/standards_reference.md#std-11-6-2),[11.8.1](../../standards/standards_reference.md#std-11-8-1),[11.8.2](../../standards/standards_reference.md#std-11-8-2),[11.8.3](../../standards/standards_reference.md#std-11-8-3),[11.8.4](../../standards/standards_reference.md#std-11-8-4),[11.8.5](../../standards/standards_reference.md#std-11-8-5),[11.8.6](../../standards/standards_reference.md#std-11-8-6),[11.8.7](../../standards/standards_reference.md#std-11-8-7),[11.8.8](../../standards/standards_reference.md#std-11-8-8)
 
-**Notes / contingencies:** Covers CTE 6.0 and 11.0 Engineering I indicators; 6.2.12 (instrument flight navigation) is conditional/extension only. KAS Science HS-ETS1-2/3 and SEPs "Planning and Carrying Out Investigations" and "Analyzing and Interpreting Data"; KAS Math MP.4/MP.6.
+**Notes / contingencies:** Covers CTE 6.0 and 11.0 Engineering I indicators; [6.2.12](../../standards/standards_reference.md#std-6-2-12) (instrument flight navigation) is conditional/extension only. KAS Science HS-ETS1-2/3 and SEPs "Planning and Carrying Out Investigations" and "Analyzing and Interpreting Data"; KAS Math MP.4/MP.6.
 
 ### U7 - Electrical/Electronics & Robotics (equipment-dependent module) (3 weeks)
 
@@ -150,9 +150,9 @@ Architectural Drawing course). Evidence is tracked in `standards_traceability.cs
 
 **Project:** Systems & Control Mini-Project: build (if equipment) or simulate/design (if not) a simple input-process-output system.
 
-**CTE Engineering I indicators:** 9.1.1,9.4.2,12.1.1,12.1.6,12.1.7,12.1.9,12.1.10,12.2.1,12.2.2,12.3.1,12.4.1
+**CTE Engineering I indicators:** [9.1.1](../../standards/standards_reference.md#std-9-1-1),[9.4.2](../../standards/standards_reference.md#std-9-4-2),[12.1.1](../../standards/standards_reference.md#std-12-1-1),[12.1.6](../../standards/standards_reference.md#std-12-1-6),[12.1.7](../../standards/standards_reference.md#std-12-1-7),[12.1.9](../../standards/standards_reference.md#std-12-1-9),[12.1.10](../../standards/standards_reference.md#std-12-1-10),[12.2.1](../../standards/standards_reference.md#std-12-2-1),[12.2.2](../../standards/standards_reference.md#std-12-2-2),[12.3.1](../../standards/standards_reference.md#std-12-3-1),[12.4.1](../../standards/standards_reference.md#std-12-4-1)
 
-**Notes / contingencies:** Equipment-dependent: 12.1.6, 12.2.2, 12.4.1 are conditional and not promised unless kits/software and teacher training are confirmed. Even without equipment, 9.1.1, 9.4.2, 12.1.1, 12.1.7, 12.1.10, 12.3.1 can be taught as concepts with low-cost materials/simulations.
+**Notes / contingencies:** Equipment-dependent: [12.1.6](../../standards/standards_reference.md#std-12-1-6), [12.2.2](../../standards/standards_reference.md#std-12-2-2), [12.4.1](../../standards/standards_reference.md#std-12-4-1) are conditional and not promised unless kits/software and teacher training are confirmed. Even without equipment, [9.1.1](../../standards/standards_reference.md#std-9-1-1), [9.4.2](../../standards/standards_reference.md#std-9-4-2), [12.1.1](../../standards/standards_reference.md#std-12-1-1), [12.1.7](../../standards/standards_reference.md#std-12-1-7), [12.1.10](../../standards/standards_reference.md#std-12-1-10), [12.3.1](../../standards/standards_reference.md#std-12-3-1) can be taught as concepts with low-cost materials/simulations.
 
 ### U8 - Capstone Design Project & Portfolio (4 weeks)
 
@@ -166,7 +166,7 @@ Architectural Drawing course). Evidence is tracked in `standards_traceability.cs
 
 **Project:** Capstone Community Design Project (team), with an optional link to the 100-hour service requirement.
 
-**CTE Engineering I indicators:** 2.3.4,3.1.4,3.1.5,3.1.7,3.1.9,3.1.12,3.1.13,3.1.1,3.1.2,3.1.3,3.1.8,3.2.1,3.2.2,3.2.3,3.2.4,3.2.5,3.2.6,3.2.7,3.2.8,3.2.9,3.2.10,3.2.11,3.2.12,3.2.13,3.2.14,4.3.5,4.3.11,4.3.12,4.3.13,5.1.2,5.1.3
+**CTE Engineering I indicators:** [2.3.4](../../standards/standards_reference.md#std-2-3-4),[3.1.4](../../standards/standards_reference.md#std-3-1-4),[3.1.5](../../standards/standards_reference.md#std-3-1-5),[3.1.7](../../standards/standards_reference.md#std-3-1-7),[3.1.9](../../standards/standards_reference.md#std-3-1-9),[3.1.12](../../standards/standards_reference.md#std-3-1-12),[3.1.13](../../standards/standards_reference.md#std-3-1-13),[3.1.1](../../standards/standards_reference.md#std-3-1-1),[3.1.2](../../standards/standards_reference.md#std-3-1-2),[3.1.3](../../standards/standards_reference.md#std-3-1-3),[3.1.8](../../standards/standards_reference.md#std-3-1-8),[3.2.1](../../standards/standards_reference.md#std-3-2-1),[3.2.2](../../standards/standards_reference.md#std-3-2-2),[3.2.3](../../standards/standards_reference.md#std-3-2-3),[3.2.4](../../standards/standards_reference.md#std-3-2-4),[3.2.5](../../standards/standards_reference.md#std-3-2-5),[3.2.6](../../standards/standards_reference.md#std-3-2-6),[3.2.7](../../standards/standards_reference.md#std-3-2-7),[3.2.8](../../standards/standards_reference.md#std-3-2-8),[3.2.9](../../standards/standards_reference.md#std-3-2-9),[3.2.10](../../standards/standards_reference.md#std-3-2-10),[3.2.11](../../standards/standards_reference.md#std-3-2-11),[3.2.12](../../standards/standards_reference.md#std-3-2-12),[3.2.13](../../standards/standards_reference.md#std-3-2-13),[3.2.14](../../standards/standards_reference.md#std-3-2-14),[4.3.5](../../standards/standards_reference.md#std-4-3-5),[4.3.11](../../standards/standards_reference.md#std-4-3-11),[4.3.12](../../standards/standards_reference.md#std-4-3-12),[4.3.13](../../standards/standards_reference.md#std-4-3-13),[5.1.2](../../standards/standards_reference.md#std-5-1-2),[5.1.3](../../standards/standards_reference.md#std-5-1-3)
 
 **Notes / contingencies:** Integrative assessment of the design process, documentation, prototyping, and ethics. KAS Science HS-ETS1-1 through HS-ETS1-4 (ETS1-4 if a simulation is feasible).
 
@@ -192,9 +192,9 @@ Architectural Drawing course). Evidence is tracked in `standards_traceability.cs
 - CAD (Unit 4): requires existing school CAD (TurboCAD in Mechanical Drawing) or school-approved free
   browser CAD; verify licensing, network, and account/privacy policy first.
 - Power tools: only if the school has a certified/supervised shop and a safety certification process.
-- 3D printer (5.2.9): only if equipment, filament, slicer, and print time exist; otherwise CAD plus
+- 3D printer ([5.2.9](../../standards/standards_reference.md#std-5-2-9)): only if equipment, filament, slicer, and print time exist; otherwise CAD plus
   mock-up is an acceptable substitute at the introduction level.
-- Robotics/electronics kits (12.1.6, 12.2.2, 12.4.1): only if kits, software, and teacher training/
+- Robotics/electronics kits ([12.1.6](../../standards/standards_reference.md#std-12-1-6), [12.2.2](../../standards/standards_reference.md#std-12-2-2), [12.4.1](../../standards/standards_reference.md#std-12-4-1)): only if kits, software, and teacher training/
   preparation time are confirmed; otherwise run Unit 7 as a systems & control unit using simulations
   and paper designs, and mark the equipment-dependent indicators as not assessed.
 - If the school has no shop/lab at all, Unit 0 becomes classroom safety and tool safety for the hand
@@ -206,7 +206,7 @@ Architectural Drawing course). Evidence is tracked in `standards_traceability.cs
 - Safety (U0) cannot be shortened below what is needed for every student to pass the safety quiz and
   tool practical. If time is lost, protect U0, U2, U4, U5, U8; use U9 buffer first.
 - The design process is taught in U2 and re-used in U5, U6, U8. Do not skip the design reviews: they
-  are where the priority indicators 3.1.4, 3.1.9, 3.1.12, 3.1.13, 3.2.11, 3.2.13, 3.2.14 are evidenced.
+  are where the priority indicators [3.1.4](../../standards/standards_reference.md#std-3-1-4), [3.1.9](../../standards/standards_reference.md#std-3-1-9), [3.1.12](../../standards/standards_reference.md#std-3-1-12), [3.1.13](../../standards/standards_reference.md#std-3-1-13), [3.2.11](../../standards/standards_reference.md#std-3-2-11), [3.2.13](../../standards/standards_reference.md#std-3-2-13), [3.2.14](../../standards/standards_reference.md#std-3-2-14) are evidenced.
 - Coordinate with the existing Mechanical Drawing/CAD course (same school, same software) to avoid
   duplicating or contradicting conventions taught there; confirm with the teacher/principal.
 - Keep a class materials list (per unit) and check it against the school's actual budget before ordering.

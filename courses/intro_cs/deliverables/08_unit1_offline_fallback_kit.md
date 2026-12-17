@@ -363,6 +363,6 @@ If devices are unavailable for the whole unit:
 3. Labs 1-3 become paper programs + trace tables + test tables using the supplied verified outputs for checking.
 4. The Mid-Unit and Final Practicals remain unchanged (paper-ready).
 5. The Interactive Tool project becomes a complete paper prototype: design spec, pseudocode/flowchart, storyboard, test table, debugging log, user feedback, README, and walkthrough. The same rubric criteria apply.
-6. Keep the debugging log and code-reading stations as the core evidence for H-CS-03 and HS-PRO-RD-17.
+6. Keep the debugging log and code-reading stations as the core evidence for [H-CS-03](../../../standards/standards_reference.md#std-h-cs-03) and [HS-PRO-RD-17](../../../standards/standards_reference.md#std-hs-pro-rd-17).
 
 **Accessibility note:** Offer large-print code cards, read-aloud for prompts, and high-contrast printing. Never rely on color alone to show code blocks or trace steps; use labels, borders, and line numbers.

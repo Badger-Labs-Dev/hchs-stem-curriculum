@@ -19,9 +19,9 @@
 | Unit length | 2 weeks; 10 periods at 45–50 minutes, 5 meetings/week (default) |
 | Essential question | How do engineers work safely and responsibly, and what makes engineering a distinct way of solving problems? |
 | Unit project / gate | **Safety & Tool Competency Badge**—safety contract, 100% safety quiz, hand-tool practical, notebook setup |
-| Priority CTE indicators assessed | 1.1.1, 1.1.2, 1.1.3, 1.1.4, 1.1.5, 1.1.9, 1.1.15, 1.1.17, 1.1.18, 1.2.1, 1.2.2, 1.2.4 |
-| Supporting indicators addressed | 1.1.6, 1.1.7, 1.1.8, 1.1.10, 1.1.11, 1.1.12, 1.1.13, 1.1.16, 1.1.19, 1.2.3, 1.3.1 |
-| Conditional indicators NOT promised | 1.3.2, 1.3.3, 1.3.4 (power tools/machining)—only with confirmed equipment, supervision, and school approval |
+| Priority CTE indicators assessed | [1.1.1](../../../standards/standards_reference.md#std-1-1-1), [1.1.2](../../../standards/standards_reference.md#std-1-1-2), [1.1.3](../../../standards/standards_reference.md#std-1-1-3), [1.1.4](../../../standards/standards_reference.md#std-1-1-4), [1.1.5](../../../standards/standards_reference.md#std-1-1-5), [1.1.9](../../../standards/standards_reference.md#std-1-1-9), [1.1.15](../../../standards/standards_reference.md#std-1-1-15), [1.1.17](../../../standards/standards_reference.md#std-1-1-17), [1.1.18](../../../standards/standards_reference.md#std-1-1-18), [1.2.1](../../../standards/standards_reference.md#std-1-2-1), [1.2.2](../../../standards/standards_reference.md#std-1-2-2), [1.2.4](../../../standards/standards_reference.md#std-1-2-4) |
+| Supporting indicators addressed | [1.1.6](../../../standards/standards_reference.md#std-1-1-6), [1.1.7](../../../standards/standards_reference.md#std-1-1-7), [1.1.8](../../../standards/standards_reference.md#std-1-1-8), [1.1.10](../../../standards/standards_reference.md#std-1-1-10), [1.1.11](../../../standards/standards_reference.md#std-1-1-11), [1.1.12](../../../standards/standards_reference.md#std-1-1-12), [1.1.13](../../../standards/standards_reference.md#std-1-1-13), [1.1.16](../../../standards/standards_reference.md#std-1-1-16), [1.1.19](../../../standards/standards_reference.md#std-1-1-19), [1.2.3](../../../standards/standards_reference.md#std-1-2-3), [1.3.1](../../../standards/standards_reference.md#std-1-3-1) |
+| Conditional indicators NOT promised | [1.3.2](../../../standards/standards_reference.md#std-1-3-2), [1.3.3](../../../standards/standards_reference.md#std-1-3-3), [1.3.4](../../../standards/standards_reference.md#std-1-3-4) (power tools/machining)—only with confirmed equipment, supervision, and school approval |
 | Key assessments | Safety contract; Safety Quiz (100% pass gate); Hand-Tool Practical (safety-critical pass gate); notebook setup check; exit tickets |
 | Required equipment | None beyond ordinary classroom supplies and teacher-approved hand tools (scissors, rulers, glue/tape). No shop, power tools, 3D printer, or kits assumed. |
 
@@ -51,11 +51,11 @@ The unit also launches the engineering notebook, team norms, and a growth-minded
 
 By the end of Unit 0, students can:
 
-1. Explain general lab safety rules, the hierarchy of controls, PPE requirements, and the roles of OSHA and Safety Data Sheets (SDS/MSDS). *(1.1.1, 1.1.2, 1.1.3, 1.1.15)*
-2. Locate and describe the room’s emergency equipment and procedures, and demonstrate the PASS sequence and evacuation response without handling a live extinguisher. *(1.1.9; supporting 1.1.10, 1.1.11)*
-3. Follow written and verbal instructions, inspect tools, use approved hand tools safely, and clean/store/maintain them. *(1.1.4, 1.1.5, 1.1.17, 1.1.18, 1.2.1, 1.2.2, 1.2.4)*
-4. Distinguish engineering from engineering technology, science, and trades at an introductory level, and describe engineering as a problem-solving profession under constraints. *(previews 2.1.1, 2.2.2; course launch)*
-5. Set up and use an engineering notebook that records evidence, decisions, and reflections. *(supports later 4.3.1 and 3.2.14; not the mastery assessment for those indicators)*
+1. Explain general lab safety rules, the hierarchy of controls, PPE requirements, and the roles of OSHA and Safety Data Sheets (SDS/MSDS). *([1.1.1](../../../standards/standards_reference.md#std-1-1-1), [1.1.2](../../../standards/standards_reference.md#std-1-1-2), [1.1.3](../../../standards/standards_reference.md#std-1-1-3), [1.1.15](../../../standards/standards_reference.md#std-1-1-15))*
+2. Locate and describe the room’s emergency equipment and procedures, and demonstrate the PASS sequence and evacuation response without handling a live extinguisher. *([1.1.9](../../../standards/standards_reference.md#std-1-1-9); supporting [1.1.10](../../../standards/standards_reference.md#std-1-1-10), [1.1.11](../../../standards/standards_reference.md#std-1-1-11))*
+3. Follow written and verbal instructions, inspect tools, use approved hand tools safely, and clean/store/maintain them. *([1.1.4](../../../standards/standards_reference.md#std-1-1-4), [1.1.5](../../../standards/standards_reference.md#std-1-1-5), [1.1.17](../../../standards/standards_reference.md#std-1-1-17), [1.1.18](../../../standards/standards_reference.md#std-1-1-18), [1.2.1](../../../standards/standards_reference.md#std-1-2-1), [1.2.2](../../../standards/standards_reference.md#std-1-2-2), [1.2.4](../../../standards/standards_reference.md#std-1-2-4))*
+4. Distinguish engineering from engineering technology, science, and trades at an introductory level, and describe engineering as a problem-solving profession under constraints. *(previews [2.1.1](../../../standards/standards_reference.md#std-2-1-1), [2.2.2](../../../standards/standards_reference.md#std-2-2-2); course launch)*
+5. Set up and use an engineering notebook that records evidence, decisions, and reflections. *(supports later [4.3.1](../../../standards/standards_reference.md#std-4-3-1) and [3.2.14](../../../standards/standards_reference.md#std-3-2-14); not the mastery assessment for those indicators)*
 6. Practice lab culture: ask before acting, use a Safety Stop, communicate respectfully, and share responsibility for a safe workspace.
 
 ## 5. Standards alignment and evidence
@@ -64,26 +64,26 @@ By the end of Unit 0, students can:
 
 | Code | Exact indicator statement (from Engineering anchor pack) | Evidence in this packet |
 |---|---|---|
-| 1.1.1 | Describe general shop safety rules and procedures | Safety reading; Quiz Q1–Q3, Q6, Q20; safety contract |
-| 1.1.2 | Demonstrate knowledge of OSHA and its role in workplace safety | Reading; Quiz Q16 |
-| 1.1.3 | Comply with the required use of personal protection equipment (PPE) (i.e., safety glasses, ear protection, gloves, shoes) during lab/shop activities | Reading; Quiz Q7–Q8; Practical Station 1; contract |
-| 1.1.4 | Utilize safe procedures for handling of tools and equipment | Reading; Quiz Q6, Q10–Q13; Practical Stations 2–4 |
-| 1.1.5 | Operate lab equipment according to safety guidelines | Practical Station 3; teacher permission rule; quiz Q6/Q13 |
-| 1.1.9 | Identify the location and the types of fire extinguishers and other fire safety equipment, as well as, demonstrating the procedures for usage | Safety Tour Ticket; Reading; Quiz Q3–Q5; PASS demonstration |
-| 1.1.15 | Locate and interpret material safety data sheets (MSDS) | Reading; Quiz Q15, Q23; safety tour SDS check |
-| 1.1.17 | Follow verbal instructions to complete work assignments | Practical Stations 1–5; teacher demonstration and check-ins; Quiz Q21 |
-| 1.1.18 | Follow written instructions to complete work assignments | Practical station cards; Quiz Q21; notebook prompts |
-| 1.2.1 | Identify hand tools and their appropriate usage | Reading; Quiz Q10, Q13; Practical Station 2 |
-| 1.2.2 | Demonstrate the proper techniques when using hand tools | Practical Stations 3–4; Quiz Q11–Q13 |
-| 1.2.4 | Demonstrate proper cleaning, storage and maintenance of tools | Reading; Quiz Q19; Practical Station 5 |
+| [1.1.1](../../../standards/standards_reference.md#std-1-1-1) | Describe general shop safety rules and procedures | Safety reading; Quiz Q1–Q3, Q6, Q20; safety contract |
+| [1.1.2](../../../standards/standards_reference.md#std-1-1-2) | Demonstrate knowledge of OSHA and its role in workplace safety | Reading; Quiz Q16 |
+| [1.1.3](../../../standards/standards_reference.md#std-1-1-3) | Comply with the required use of personal protection equipment (PPE) (i.e., safety glasses, ear protection, gloves, shoes) during lab/shop activities | Reading; Quiz Q7–Q8; Practical Station 1; contract |
+| [1.1.4](../../../standards/standards_reference.md#std-1-1-4) | Utilize safe procedures for handling of tools and equipment | Reading; Quiz Q6, Q10–Q13; Practical Stations 2–4 |
+| [1.1.5](../../../standards/standards_reference.md#std-1-1-5) | Operate lab equipment according to safety guidelines | Practical Station 3; teacher permission rule; quiz Q6/Q13 |
+| [1.1.9](../../../standards/standards_reference.md#std-1-1-9) | Identify the location and the types of fire extinguishers and other fire safety equipment, as well as, demonstrating the procedures for usage | Safety Tour Ticket; Reading; Quiz Q3–Q5; PASS demonstration |
+| [1.1.15](../../../standards/standards_reference.md#std-1-1-15) | Locate and interpret material safety data sheets (MSDS) | Reading; Quiz Q15, Q23; safety tour SDS check |
+| [1.1.17](../../../standards/standards_reference.md#std-1-1-17) | Follow verbal instructions to complete work assignments | Practical Stations 1–5; teacher demonstration and check-ins; Quiz Q21 |
+| [1.1.18](../../../standards/standards_reference.md#std-1-1-18) | Follow written instructions to complete work assignments | Practical station cards; Quiz Q21; notebook prompts |
+| [1.2.1](../../../standards/standards_reference.md#std-1-2-1) | Identify hand tools and their appropriate usage | Reading; Quiz Q10, Q13; Practical Station 2 |
+| [1.2.2](../../../standards/standards_reference.md#std-1-2-2) | Demonstrate the proper techniques when using hand tools | Practical Stations 3–4; Quiz Q11–Q13 |
+| [1.2.4](../../../standards/standards_reference.md#std-1-2-4) | Demonstrate proper cleaning, storage and maintenance of tools | Reading; Quiz Q19; Practical Station 5 |
 
 ### Supporting indicators addressed (not claimed as mastered here)
 
-1.1.6 lifting/ergonomics; 1.1.7 ventilation; 1.1.8 marked safety areas/colors; 1.1.10 eyewash location/use; 1.1.11 evacuation routes; 1.1.12 clothing; 1.1.13 hair/jewelry; 1.1.16 housekeeping; 1.1.19 ergonomics; 1.2.3 safe handling; 1.3.1 identify power tools (awareness only—no student operation).
+[1.1.6](../../../standards/standards_reference.md#std-1-1-6) lifting/ergonomics; [1.1.7](../../../standards/standards_reference.md#std-1-1-7) ventilation; [1.1.8](../../../standards/standards_reference.md#std-1-1-8) marked safety areas/colors; [1.1.10](../../../standards/standards_reference.md#std-1-1-10) eyewash location/use; [1.1.11](../../../standards/standards_reference.md#std-1-1-11) evacuation routes; [1.1.12](../../../standards/standards_reference.md#std-1-1-12) clothing; [1.1.13](../../../standards/standards_reference.md#std-1-1-13) hair/jewelry; [1.1.16](../../../standards/standards_reference.md#std-1-1-16) housekeeping; [1.1.19](../../../standards/standards_reference.md#std-1-1-19) ergonomics; [1.2.3](../../../standards/standards_reference.md#std-1-2-3) safe handling; [1.3.1](../../../standards/standards_reference.md#std-1-3-1) identify power tools (awareness only—no student operation).
 
 ### Conditional indicators—NOT promised
 
-1.3.2, 1.3.3, 1.3.4 require supervised power tools/machining. They are **not** part of the guaranteed core and must not be advertised unless the principal/facilities confirm equipment, safety certification, supervision, and budget. The teacher may show age-appropriate examples of power tools without operating them, but must not claim those indicators are assessed.
+[1.3.2](../../../standards/standards_reference.md#std-1-3-2), [1.3.3](../../../standards/standards_reference.md#std-1-3-3), [1.3.4](../../../standards/standards_reference.md#std-1-3-4) require supervised power tools/machining. They are **not** part of the guaranteed core and must not be advertised unless the principal/facilities confirm equipment, safety certification, supervision, and budget. The teacher may show age-appropriate examples of power tools without operating them, but must not claim those indicators are assessed.
 
 ### Supporting anchors used as lenses
 
@@ -153,7 +153,7 @@ The teacher records each student’s status privately. Passing the gate is an el
 | Teacher-approved hand tools (e.g., screwdriver, pliers, C-clamp) | Use only if inventoried, inspected, and approved for student use | Optional; practical can run with scissors/rulers/tape only |
 | De-energized training extinguisher or empty labeled prop | For PASS demonstration | Optional; never discharge a live extinguisher as a student activity |
 | Digital scale/multimeter/other equipment | Not needed for Unit 0 core | Optional and equipment-dependent |
-| Power tools/3D printer/kits | Not promised; indicators 1.3.2–1.3.4 remain conditional | Requires principal/facilities approval |
+| Power tools/3D printer/kits | Not promised; indicators [1.3.2](../../../standards/standards_reference.md#std-1-3-2)–[1.3.4](../../../standards/standards_reference.md#std-1-3-4) remain conditional | Requires principal/facilities approval |
 
 **Budget statement:** The guaranteed core uses low-cost consumables and ordinary classroom tools. No student, family, or teacher should be required to buy specialized equipment. If the school’s actual inventory lacks safe scissors/rulers or required PPE, pause the tool portion and use paper-only safety demonstrations until resolved.
 
@@ -185,7 +185,7 @@ Periods assume 45–50 minutes. Adjust times for block schedules by combining th
 
 ### Lesson 0.1 — Course launch: What is engineering, and why safety first?
 
-**Objective:** Students describe engineering as a problem-solving profession and explain why safety is the first engineering habit. *(Course launch; previews 1.1.1, 2.1.1, 2.2.2)*  
+**Objective:** Students describe engineering as a problem-solving profession and explain why safety is the first engineering habit. *(Course launch; previews [1.1.1](../../../standards/standards_reference.md#std-1-1-1), [2.1.1](../../../standards/standards_reference.md#std-2-1-1), [2.2.2](../../../standards/standards_reference.md#std-2-2-2))*  
 **Materials:** Student packet Sections 1–2; whiteboard/chart paper; exit ticket.
 
 1. **Opening (7 min):** Display a simple everyday problem (e.g., a school hallway that floods when it rains). Ask: “What would a scientist ask? What would an engineer do? What would a builder/trade worker do?” Record ideas without judging.
@@ -200,7 +200,7 @@ Periods assume 45–50 minutes. Adjust times for block schedules by combining th
 
 ### Lesson 0.2 — General lab safety, emergency response, and the safety tour
 
-**Objective:** Students describe general safety rules, identify the room’s emergency equipment and procedures, and demonstrate the PASS sequence. *(1.1.1, 1.1.9, 1.1.10, 1.1.11)*  
+**Objective:** Students describe general safety rules, identify the room’s emergency equipment and procedures, and demonstrate the PASS sequence. *([1.1.1](../../../standards/standards_reference.md#std-1-1-1), [1.1.9](../../../standards/standards_reference.md#std-1-1-9), [1.1.10](../../../standards/standards_reference.md#std-1-1-10), [1.1.11](../../../standards/standards_reference.md#std-1-1-11))*  
 **Materials:** Student packet Sections 3–4; Safety Tour Ticket; room map prepared by teacher; optional de-energized training extinguisher/prop.
 
 1. **Opening (5 min):** “What could go wrong?” Show three teacher-selected scenarios (cluttered aisle, damaged scissors, unidentified liquid). Students call out the first safe action: stop, do not use, tell teacher.
@@ -215,7 +215,7 @@ Periods assume 45–50 minutes. Adjust times for block schedules by combining th
 
 ### Lesson 0.3 — PPE, hazards, controls, and the safety contract
 
-**Objective:** Students select appropriate PPE and controls for low-risk classroom tasks, locate/inter­pret SDS/MSDS information, and commit to the classroom safety contract. *(1.1.2, 1.1.3, 1.1.15; supporting 1.1.6–1.1.8, 1.1.12–1.1.13, 1.3.1)*  
+**Objective:** Students select appropriate PPE and controls for low-risk classroom tasks, locate/inter­pret SDS/MSDS information, and commit to the classroom safety contract. *([1.1.2](../../../standards/standards_reference.md#std-1-1-2), [1.1.3](../../../standards/standards_reference.md#std-1-1-3), [1.1.15](../../../standards/standards_reference.md#std-1-1-15); supporting [1.1.6](../../../standards/standards_reference.md#std-1-1-6)–[1.1.8](../../../standards/standards_reference.md#std-1-1-8), [1.1.12](../../../standards/standards_reference.md#std-1-1-12)–[1.1.13](../../../standards/standards_reference.md#std-1-1-13), [1.3.1](../../../standards/standards_reference.md#std-1-3-1))*  
 **Materials:** Student packet Sections 3 and 5; safety contract; sample SDS (teacher-selected, approved material; no hazardous chemical demonstration); damaged-tool tray.
 
 1. **Opening (5 min):** “Dress for the task” quick sort: images/descriptions of loose sleeves, sandals, safety glasses, tied hair, jewelry. Students identify what to change before tool work.
@@ -229,7 +229,7 @@ Periods assume 45–50 minutes. Adjust times for block schedules by combining th
 
 ### Lesson 0.4 — Safety Quiz (first attempt) and remediation stations
 
-**Objective:** Students demonstrate knowledge of safety rules, PPE, hazards, SDS, emergency response, and hand-tool basics at 100% mastery. *(1.1.1–1.1.5, 1.1.9, 1.1.15, 1.1.17–1.1.18, 1.2.1–1.2.2, 1.2.4)*  
+**Objective:** Students demonstrate knowledge of safety rules, PPE, hazards, SDS, emergency response, and hand-tool basics at 100% mastery. *([1.1.1](../../../standards/standards_reference.md#std-1-1-1)–[1.1.5](../../../standards/standards_reference.md#std-1-1-5), [1.1.9](../../../standards/standards_reference.md#std-1-1-9), [1.1.15](../../../standards/standards_reference.md#std-1-1-15), [1.1.17](../../../standards/standards_reference.md#std-1-1-17)–[1.1.18](../../../standards/standards_reference.md#std-1-1-18), [1.2.1](../../../standards/standards_reference.md#std-1-2-1)–[1.2.2](../../../standards/standards_reference.md#std-1-2-2), [1.2.4](../../../standards/standards_reference.md#std-1-2-4))*  
 **Materials:** Safety Quiz copies; private answer key; remediation cards; notebook paper; no student tools.
 
 1. **Opening (5 min):** Brief review using three teacher-selected questions. Remind students: quiz is a gate; retakes are allowed; no tools are used during or after a failed attempt.
@@ -241,7 +241,7 @@ Periods assume 45–50 minutes. Adjust times for block schedules by combining th
 
 ### Lesson 0.5 — Hand-Tool Practical and notebook setup
 
-**Objective:** Students demonstrate safe identification, inspection, use, measurement, and cleanup of teacher-approved hand tools, and set up their engineering notebook. *(1.1.4, 1.1.5, 1.1.17–1.1.18, 1.2.1–1.2.2, 1.2.4)*  
+**Objective:** Students demonstrate safe identification, inspection, use, measurement, and cleanup of teacher-approved hand tools, and set up their engineering notebook. *([1.1.4](../../../standards/standards_reference.md#std-1-1-4), [1.1.5](../../../standards/standards_reference.md#std-1-1-5), [1.1.17](../../../standards/standards_reference.md#std-1-1-17)–[1.1.18](../../../standards/standards_reference.md#std-1-1-18), [1.2.1](../../../standards/standards_reference.md#std-1-2-1)–[1.2.2](../../../standards/standards_reference.md#std-1-2-2), [1.2.4](../../../standards/standards_reference.md#std-1-2-4))*  
 **Materials:** Approved tools only; damaged-tool tray; practical station cards; notebook materials; Safety Gate Record; no power tools.
 
 1. **Opening (5 min):** Review the practical rubric and stop/ask rule. Demonstrate each station once. Emphasize: no tool use until quiz is passed and teacher gives permission.
@@ -253,7 +253,7 @@ Periods assume 45–50 minutes. Adjust times for block schedules by combining th
 
 ### Lesson 0.6 — Safety remediation/re-check, notebook evidence, and engineering habits
 
-**Objective:** Students who have not yet passed the quiz/practical complete targeted remediation and re-assessment; all students practice notebook evidence and measurement habits. *(1.1.17–1.1.18, 1.2.4; supports later documentation standards)*  
+**Objective:** Students who have not yet passed the quiz/practical complete targeted remediation and re-assessment; all students practice notebook evidence and measurement habits. *([1.1.17](../../../standards/standards_reference.md#std-1-1-17)–[1.1.18](../../../standards/standards_reference.md#std-1-1-18), [1.2.4](../../../standards/standards_reference.md#std-1-2-4); supports later documentation standards)*  
 **Materials:** Alternate quiz form/retake cards; non-hazardous practice props; rulers and paper; notebook; exemplar notebook (teacher-made).
 
 1. **Opening (5 min):** Set two goals: (a) finish the safety gate if not yet passed; (b) build a strong first notebook entry. Emphasize privacy—no public comparison of gate status.
@@ -265,7 +265,7 @@ Periods assume 45–50 minutes. Adjust times for block schedules by combining th
 
 ### Lesson 0.7 — Engineering, engineering technology, science, and trades
 
-**Objective:** Students describe engineering as a distinct problem-solving discipline and distinguish engineering, engineering technology, science, and skilled trades without ranking them. *(Previews 2.1.1 and 2.2.2; course launch)*  
+**Objective:** Students describe engineering as a distinct problem-solving discipline and distinguish engineering, engineering technology, science, and skilled trades without ranking them. *(Previews [2.1.1](../../../standards/standards_reference.md#std-2-1-1) and [2.2.2](../../../standards/standards_reference.md#std-2-2-2); course launch)*  
 **Materials:** Student packet Sections 2 and 10; role cards; chart paper or notebook.
 
 1. **Opening (5 min):** “Who solves this problem?” Present a water-quality problem; ask which roles might contribute (scientist, engineer, engineering technologist/technician, skilled trade worker, community member).
@@ -278,7 +278,7 @@ Periods assume 45–50 minutes. Adjust times for block schedules by combining th
 
 ### Lesson 0.8 — Measurement, precision, and engineering notebook records
 
-**Objective:** Students measure with appropriate units and precision, record evidence in a notebook, and explain why accurate records matter. *(Supports 4.2.1, 4.2.7, 4.3.1; KAS Math MP.5/MP.6, KY.HS.N.4/N.6)*  
+**Objective:** Students measure with appropriate units and precision, record evidence in a notebook, and explain why accurate records matter. *(Supports [4.2.1](../../../standards/standards_reference.md#std-4-2-1), [4.2.7](../../../standards/standards_reference.md#std-4-2-7), [4.3.1](../../../standards/standards_reference.md#std-4-3-1); KAS Math MP.5/MP.6, KY.HS.N.4/N.6)*  
 **Materials:** Rulers, cardstock strips, paper clips or small objects, notebook; measurement reference sheet.
 
 1. **Opening (5 min):** Show two measurements of the same strip: “10 cm” and “10.0 cm.” Ask what the difference is. Introduce **precision** (how finely a tool can be read) and **accuracy** (how close to the true value).
@@ -291,7 +291,7 @@ Periods assume 45–50 minutes. Adjust times for block schedules by combining th
 
 ### Lesson 0.9 — Lab culture, team norms, and tool maintenance
 
-**Objective:** Students apply lab-culture norms, explain tool cleaning/storage/maintenance, and practice giving a Safety Stop and constructive peer feedback. *(1.2.4; 1.1.17–1.1.18; supports 3.1.13)*  
+**Objective:** Students apply lab-culture norms, explain tool cleaning/storage/maintenance, and practice giving a Safety Stop and constructive peer feedback. *([1.2.4](../../../standards/standards_reference.md#std-1-2-4); [1.1.17](../../../standards/standards_reference.md#std-1-1-17)–[1.1.18](../../../standards/standards_reference.md#std-1-1-18); supports [3.1.13](../../../standards/standards_reference.md#std-3-1-13))*  
 **Materials:** Scenario cards; tool storage bins; cleaning cloths; student packet Sections 3 and 7; team norm chart.
 
 1. **Opening (5 min):** “A team is rushing to finish. One member notices a loose clamp. What should happen?” Elicit: Safety Stop, pause, inspect, tell teacher.
@@ -541,18 +541,18 @@ These statements are reproduced to support standards verification. Codes are KDE
 
 | Code | Exact indicator statement |
 |---|---|
-| 1.1.1 | Describe general shop safety rules and procedures |
-| 1.1.2 | Demonstrate knowledge of OSHA and its role in workplace safety |
-| 1.1.3 | Comply with the required use of personal protection equipment (PPE) (i.e., safety glasses, ear protection, gloves, shoes) during lab/shop activities |
-| 1.1.4 | Utilize safe procedures for handling of tools and equipment |
-| 1.1.5 | Operate lab equipment according to safety guidelines |
-| 1.1.9 | Identify the location and the types of fire extinguishers and other fire safety equipment, as well as, demonstrating the procedures for usage |
-| 1.1.15 | Locate and interpret material safety data sheets (MSDS) |
-| 1.1.17 | Follow verbal instructions to complete work assignments |
-| 1.1.18 | Follow written instructions to complete work assignments |
-| 1.2.1 | Identify hand tools and their appropriate usage |
-| 1.2.2 | Demonstrate the proper techniques when using hand tools |
-| 1.2.4 | Demonstrate proper cleaning, storage and maintenance of tools |
+| [1.1.1](../../../standards/standards_reference.md#std-1-1-1) | Describe general shop safety rules and procedures |
+| [1.1.2](../../../standards/standards_reference.md#std-1-1-2) | Demonstrate knowledge of OSHA and its role in workplace safety |
+| [1.1.3](../../../standards/standards_reference.md#std-1-1-3) | Comply with the required use of personal protection equipment (PPE) (i.e., safety glasses, ear protection, gloves, shoes) during lab/shop activities |
+| [1.1.4](../../../standards/standards_reference.md#std-1-1-4) | Utilize safe procedures for handling of tools and equipment |
+| [1.1.5](../../../standards/standards_reference.md#std-1-1-5) | Operate lab equipment according to safety guidelines |
+| [1.1.9](../../../standards/standards_reference.md#std-1-1-9) | Identify the location and the types of fire extinguishers and other fire safety equipment, as well as, demonstrating the procedures for usage |
+| [1.1.15](../../../standards/standards_reference.md#std-1-1-15) | Locate and interpret material safety data sheets (MSDS) |
+| [1.1.17](../../../standards/standards_reference.md#std-1-1-17) | Follow verbal instructions to complete work assignments |
+| [1.1.18](../../../standards/standards_reference.md#std-1-1-18) | Follow written instructions to complete work assignments |
+| [1.2.1](../../../standards/standards_reference.md#std-1-2-1) | Identify hand tools and their appropriate usage |
+| [1.2.2](../../../standards/standards_reference.md#std-1-2-2) | Demonstrate the proper techniques when using hand tools |
+| [1.2.4](../../../standards/standards_reference.md#std-1-2-4) | Demonstrate proper cleaning, storage and maintenance of tools |
 
 ## Appendix B — Source notes and licensing
 

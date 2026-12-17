@@ -41,7 +41,7 @@ from course_common import (
 )
 
 
-def inject_html(html_text: str, banner: str, title: str) -> str:
+def inject_html(html_text: str, banner: str, title: str, base_href: str) -> str:
     escaped_title = html.escape(title)
     if re.search(r"<title>.*?</title>", html_text, flags=re.S | re.I):
         html_text = re.sub(
@@ -59,6 +59,13 @@ def inject_html(html_text: str, banner: str, title: str) -> str:
             count=1,
             flags=re.I,
         )
+    html_text = re.sub(
+        r"(<head[^>]*>)",
+        lambda m: m.group(1) + f'\n<base href="{html.escape(base_href)}" />',
+        html_text,
+        count=1,
+        flags=re.I,
+    )
     html_text = re.sub(
         r"(<body[^>]*>)",
         lambda m: m.group(1) + "\n" + banner,
@@ -125,7 +132,12 @@ def render_one(
             raise RuntimeError(f"pandoc exit {proc.returncode}: {detail}")
 
         html_text = html_path.read_text(encoding="utf-8")
-        html_text = inject_html(html_text, make_banner(meta), pdf_title)
+        html_text = inject_html(
+            html_text,
+            make_banner(meta),
+            pdf_title,
+            md.parent.resolve().as_uri() + "/",
+        )
         html_path.write_text(html_text, encoding="utf-8")
 
         cfg = {

@@ -90,7 +90,7 @@ Your teacher will assign one discipline to your expert group. Use the summary be
 
 | Discipline | What it focuses on | Example question |
 |---|---|---|
-| **Civil** | Plans, designs, and supervises buildings and infrastructure such as roads, bridges, water systems, and facilities. *(CTE 8.1.1: define civil engineering)* | How do we move water safely across a community? |
+| **Civil** | Plans, designs, and supervises buildings and infrastructure such as roads, bridges, water systems, and facilities. *(CTE [8.1.1](../../../standards/standards_reference.md#std-8-1-1): define civil engineering)* | How do we move water safely across a community? |
 | **Mechanical** | Designs, develops, builds, and tests machines, devices, and thermal/mechanical systems. | How can a device move with less energy and less risk? |
 | **Electrical & Electronics** | Designs, develops, and tests electrical and electronic equipment, components, and systems. | How does a device sense, control, and use power? |
 | **Chemical** | Applies chemistry, physics, and engineering to design equipment and processes that make products such as medicines, materials, and fuels. | How do we run a process safely and efficiently? |
@@ -98,7 +98,7 @@ Your teacher will assign one discipline to your expert group. Use the summary be
 | **Industrial** | Designs, develops, and tests integrated systems for managing production processes, people, materials, and information. | How can a process reduce waiting, waste, and error? |
 | **Aerospace** | Designs, develops, and tests aircraft, spacecraft, satellites, and related systems. | What limits a flying vehicle’s performance? |
 | **Environmental** | Uses engineering to address environmental and planetary-health problems such as water, air, waste, and remediation. | How can a project protect both people and ecosystems? |
-| **Manufacturing** | Plans and improves manufacturing processes, equipment, and production systems. *(CTE 10.1.1: define manufacturing engineering)* | How do we make a product reliably at the needed quality? |
+| **Manufacturing** | Plans and improves manufacturing processes, equipment, and production systems. *(CTE [10.1.1](../../../standards/standards_reference.md#std-10-1-1): define manufacturing engineering)* | How do we make a product reliably at the needed quality? |
 | **Computer Hardware** | Researches, designs, develops, and tests computers and related equipment. | What hardware makes a computing system faster or safer? |
 
 *Summaries are paraphrases of BLS Occupational Outlook Handbook descriptions; they are not verbatim quotations. Verify current details at bls.gov/ooh.*

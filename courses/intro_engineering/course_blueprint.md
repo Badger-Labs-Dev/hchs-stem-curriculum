@@ -155,7 +155,7 @@ as an academic grade punishment. Confirm the school grading scale before adoptin
   by the student's own understanding. Students should test/verify generated ideas against criteria
   and safety rules.
 - All external code, images, design ideas, and standards must be cited; use open-licensed or original
-  materials; respect software licensing and copyright (CTE 4.3.2; H-AP-01/H-DA-04/H-IC-04 cross-ref).
+  materials; respect software licensing and copyright (CTE [4.3.2](../../standards/standards_reference.md#std-4-3-2); [H-AP-01](../../standards/standards_reference.md#std-h-ap-01)/[H-DA-04](../../standards/standards_reference.md#std-h-da-04)/[H-IC-04](../../standards/standards_reference.md#std-h-ic-04) cross-ref).
 - Team projects require a role/contribution log and individual defense evidence.
 
 ## 10. Catholic identity and service connections

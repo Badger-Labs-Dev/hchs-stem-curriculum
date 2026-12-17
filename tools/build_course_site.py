@@ -23,6 +23,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import urllib.parse
 from pathlib import Path
 
 from course_common import (
@@ -36,6 +37,8 @@ from course_common import (
     normalize_markdown,
 )
 
+STANDARDS_REFERENCE_REL = Path("standards/standards_reference.md")
+
 
 def esc(value: str) -> str:
     return html.escape(str(value), quote=True)
@@ -44,6 +47,35 @@ def esc(value: str) -> str:
 def rel_url(from_file: Path, target: Path) -> str:
     rel = os.path.relpath(target, start=from_file.parent)
     return Path(rel).as_posix()
+
+
+def rewrite_doc_links(
+    fragment: str,
+    *,
+    source_md: Path,
+    out_html: Path,
+    site_root: Path,
+    repo: Path,
+) -> str:
+    """Map repo-local Markdown links to their generated site pages."""
+    reference_md = (repo / STANDARDS_REFERENCE_REL).resolve()
+    reference_html = site_root / "standards" / "standards_reference.html"
+    href_re = re.compile(r'href="([^"]+)"')
+
+    def repl(match: re.Match[str]) -> str:
+        raw = html.unescape(match.group(1))
+        if raw.startswith(("#", "http://", "https://", "mailto:", "tel:")):
+            return match.group(0)
+        path_part, sep, anchor = raw.partition("#")
+        target = (source_md.parent / urllib.parse.unquote(path_part)).resolve()
+        if target == reference_md:
+            href = rel_url(out_html, reference_html)
+            if sep:
+                href += "#" + anchor
+            return f'href="{esc(href)}"'
+        return match.group(0)
+
+    return href_re.sub(repl, fragment)
 
 
 def wrap_tables(fragment: str) -> str:
@@ -164,7 +196,8 @@ def build_home(site_root: Path, course_infos: list[dict]) -> None:
       <h1>Holy Cross STEM Curriculum</h1>
       <p>Teacher and principal review materials for the proposed Holy Cross District High School
       STEM electives. Choose a course to browse its blueprint, scope and sequence, unit packets,
-      and print-edition PDFs.</p>
+      and print-edition PDFs, or <a href="standards/standards_reference.html">browse the standards reference</a>
+      to look up any code cited in the materials.</p>
     </section>
     <section aria-label="Courses">
       <h2 class="section-heading">Courses</h2>
@@ -284,6 +317,50 @@ def build_course_index(
     )
 
 
+def build_standards_page(
+    site_root: Path,
+    repo: Path,
+    *,
+    pandoc: str,
+) -> None:
+    reference_md = repo / STANDARDS_REFERENCE_REL
+    if not reference_md.is_file():
+        raise RuntimeError(
+            f"standards reference missing: {reference_md}; "
+            "run tools/generate_standards_reference.py"
+        )
+    out = site_root / "standards" / "standards_reference.html"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    fragment = wrap_tables(render_fragment(pandoc, reference_md))
+    home_href = rel_url(out, site_root / "index.html")
+    crumb = breadcrumbs([("Courses", home_href), ("Standards Reference", None)])
+    body = f"""
+  <main id="content" class="page-shell">
+    <div class="doc-layout no-toc">
+      <article class="doc-content">{fragment}</article>
+    </div>
+  </main>
+"""
+    out.write_text(
+        page_shell(
+            title="Standards Reference — Holy Cross STEM Curriculum",
+            body=body,
+            page_path=out,
+            site_root=site_root,
+            breadcrumb_html=crumb,
+        ),
+        encoding="utf-8",
+    )
+
+    sources = repo / "standards" / "sources"
+    if sources.is_dir():
+        shutil.copytree(
+            sources,
+            out.parent / "sources",
+            dirs_exist_ok=True,
+        )
+
+
 def build_doc_page(
     site_root: Path,
     course_dir: Path,
@@ -291,12 +368,20 @@ def build_doc_page(
     *,
     pandoc: str,
     entry: dict,
+    repo: Path,
 ) -> None:
     course_site = site_root / course_dir.name
     out = course_site / entry["rel"].with_suffix(".html")
     out.parent.mkdir(parents=True, exist_ok=True)
     meta = entry["meta"]
     fragment = wrap_tables(render_fragment(pandoc, md))
+    fragment = rewrite_doc_links(
+        fragment,
+        source_md=md,
+        out_html=out,
+        site_root=site_root,
+        repo=repo,
+    )
     toc_html = build_toc(fragment)
 
     home_href = rel_url(out, site_root / "index.html")
@@ -428,6 +513,7 @@ def build_site(
                     course_dir / entry["rel"],
                     pandoc=pandoc,
                     entry=entry,
+                    repo=repo,
                 )
                 page_count += 1
 
@@ -444,6 +530,9 @@ def build_site(
             )
 
         build_home(tmp_root, course_infos)
+        page_count += 1
+
+        build_standards_page(tmp_root, repo, pandoc=pandoc)
         page_count += 1
 
         if out.exists():
