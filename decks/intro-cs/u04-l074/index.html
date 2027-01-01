@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 04 · Lesson 74 — Access check — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Welcome. Lesson 74 — Access check (★ assessment opportunity). H74, R3; the program; a partner; the school Python tool if available." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: '___ could struggle with ___, because ___.' Words: could struggle, because, fix. Toward H-IC-01 and H-AP-09.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45-minute lesson: Core 0–30, Extend 30–45. On a 30-minute day teach Core, including its exit. Read the R3 checklist aloud; insist a finding names a person and a difficulty.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Coach findings: reading, vision, motor, memory, language, getting stuck. Each finding names a group of users and a concrete difficulty — not 'it is fine'.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Time the partner check; ask pairs to write what they had to explain. Check that the fix is in the program, not only on the sheet.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 74. Answer individually. Checks: at least three findings, each naming a group of users and a concrete difficulty; at least one fix made in the program; one limit named; the post-fix check recorded.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Next: Lesson 75 — Credits. Working rules: pairs swap about every 10 minutes; one line in the R4 role log; AI tools are off in this unit; every hand-in carries the author code, never a name.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
