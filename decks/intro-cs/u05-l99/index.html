@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 05 · Lesson 99 — The data policy debate (U05.3) — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Read the motion and the rule (with (1)(b), (1)(c), (1)(f) and the “However” sentence); form pairs (a group of four is two pairs; a group of three is a timed triangle, H99 rule 5); toss the coin for round 1 claim sides. Materials: H99 (the motion, the rule's definitions and duty, and the individual record); the H95 source sheet; a coin; cards for the written exchange." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL: “The rule says ___, so ___. However, ___.” This is U05.3 and assesses H-IC-08 and HS-DAT-IM-28; exposure HS-SOC-HI-39.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45-minute lesson. Run round 1 (9 minutes): a pair takes two 2-minute exchanges (4 minutes) plus 2 minutes to record; a triangle takes three 2-minute exchanges in the H99 order (6 minutes) plus 2 minutes to record. Each exchange is claim (45 s or a 60-word card), strongest point (30 s or a card), answer (45 s or a card); a written card rotation runs on the same clock.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Run round 2 (9 minutes), sides swapped; a triangle turns the other way.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Put the judge's question: does this rule actually achieve responsible use of student data? Where could it fail or be hard to enforce? Answer individually: one strength, one weakness (tied to the words), what they would need to know; distinguish an enforcement question from a scope question.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 99. Check: both rounds recorded, each claim tied to the rule's words, the partner's strongest point answered, a strength and a weakness tied to the words.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Extend: set the written position (14 minutes); read the rubric's first two rows aloud; hand in U05.3.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
