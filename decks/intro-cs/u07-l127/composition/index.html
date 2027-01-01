@@ -163,7 +163,7 @@
       {
         "slides": [
           { "sceneId": "s1", "notes": "Recap the audit: the training rows come from one hillside; three test rows look different. Predict: what will the model do with those three?" },
-          { "sceneId": "s2", "notes": "Walk Listing 7.1: the DATA rows, distance_sq (why no square root), predict (nearest training row wins; ties go to the first row listed), main (test rows are held back). ELL: “The model learned from the ___ rows and was checked on the ___ rows.”", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s2", "notes": "Walk Listing 7.1: the DATA rows, distance_sq (why no square root), predict (nearest training row wins; ties go to the first row listed), main (test rows are held back). ELL: “The model learned from the ___ rows and was checked on the ___ rows.”", "fragments": [12.4, 13.2] },
           { "sceneId": "s3", "notes": "45-minute lesson. The teacher stages nn_lab.py (copy, Classroom, or projection) — typing the full listing is not the lab’s clock.", "fragments": [24.4, 24.8] },
           { "sceneId": "s4", "notes": "Compare predictions with the lesson-126 audit: were the three doubtful rows the ones the model missed? Name the misses.", "fragments": [38.4, 38.8, 39.2] },
           { "sceneId": "s5", "notes": "Circulate: computer route records ten rows plus accuracy of 10; paper route records four rows plus accuracy of 4.", "fragments": [52.4, 52.8, 53.2] },
@@ -196,7 +196,7 @@
         </div>
       </div>
     </div>
-    <!-- Slide 2 — Objectives [12,24) : fragments 12.4 / 12.8 / 13.2 -->
+    <!-- Slide 2 — Objectives [12,24) : fragments 12.4 / 13.2 -->
     <div id="scene-s2" class="scene-frame clip" data-composition-id="s2" data-label="Objectives" data-start="12" data-duration="12" data-width="1920" data-height="1080">
       <div class="slide">
         <div class="brand-rule"></div>
@@ -209,10 +209,6 @@
           <div class="quote-card frag" id="s2-objective">
             run the nearest-neighbor model nn_lab.py on the seedling task, read its test results, and connect the model to the relationships in the data.
           </div>
-          <div class="chip-row frag" id="s2-standards">
-              <span class="chip">first assessed HS-ALG-ML-08</span>
-              <span class="chip">H-DA-07</span>
-          </div>
           <div class="quote-card frag" id="s2-ell" style="border-left-color: var(--hc-ink); font-weight: 400; font-size: 38px;">
             Use <em>training</em> and <em>test</em>: “The model learned from the ___ rows and was checked on the ___ rows.”
             <div class="chip-row" style="margin-top: 22px;">
@@ -222,7 +218,7 @@
           </div>
         </div>
         <div class="meta-row">
-          <span class="meta-left">Objectives · language objective (ELL)</span>
+          <span class="meta-left"></span>
           <span class="meta-page">2 / 7</span>
         </div>
       </div>
@@ -248,7 +244,7 @@
           <p class="foot-note frag" id="s3-note">The teacher pre-stages nn_lab.py — typing the full listing is not the lab’s clock.</p>
         </div>
         <div class="meta-row">
-          <span class="meta-left">Sequence · 45-minute lesson</span>
+          <span class="meta-left"></span>
           <span class="meta-page">3 / 7</span>
         </div>
       </div>
@@ -305,7 +301,7 @@
           <p class="foot-note frag" id="s5-note" style="margin-top: 0;">Tiers are chosen by you with the teacher — they are not labels. · Computer route: pairs may share one keyboard with a driver and navigator (UDL).</p>
         </div>
         <div class="meta-row">
-          <span class="meta-left">Activity · H127 · nn_lab.py · tiered task</span>
+          <span class="meta-left"></span>
           <span class="meta-page">5 / 7</span>
         </div>
       </div>
@@ -329,7 +325,7 @@
           </div>
         </div>
         <div class="meta-row">
-          <span class="meta-left">Checks for understanding · exit ticket 127</span>
+          <span class="meta-left"></span>
           <span class="meta-page">6 / 7</span>
         </div>
       </div>
@@ -377,9 +373,8 @@
             endTime - 0.3);
         };
 
-        // s2 fragments: 12.4 / 12.8 / 13.2
+        // s2 fragments: 12.4 / 13.2
         reveal("#s2-objective", 12.4);
-        reveal("#s2-standards", 12.8);
         reveal("#s2-ell", 13.2);
         // s3 fragments: 24.4 / 24.8
         reveal("#s3-rows", 24.4);

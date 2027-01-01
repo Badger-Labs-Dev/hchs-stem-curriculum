@@ -151,9 +151,7 @@
         courses/intro-cs/units/05/01_lesson_plans.md — "Lesson 88 — Summaries by function"
         (Objectives; Language objective (ELL); Sequence table; Checks for understanding;
          Tiered task; Low-tech fallback; "Using this plan"). No new claims are added.
-      Standards chips on slide 2 carry the packet's own role wording (assesses /
-      taught again / exposure / supporting practice) for the codes named in the lesson.
-      Slide map: s1 title; s2 Objectives + ELL + standards chips; s3 Sequence;
+      Slide map: s1 title; s2 Objectives + ELL; s3 Sequence;
       s4 Objectives/Sequence/Checks; s5 Sequence + Tiered task + Low-tech fallback;
       s6 Checks; s7 next lesson heading. Presenter notes quote the packet's teacher actions.
     -->
@@ -163,7 +161,7 @@
       {
         "slides": [
           { "sceneId": "s1", "notes": "Read Listing 88.1; ask which of the four functions needs a loop. Materials: H88 (Listing 88.1), R4; the 24 usable records printed by Listing 87.2; the school Python tool if available." },
-          { "sceneId": "s2", "notes": "Read the objective aloud. ELL: “There are ___ records. The average is ___.” Assesses H-DA-05 and H-DA-06; supporting MP.4 and KY.HS.N.6.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL: “There are ___ records. The average is ___.” Assesses H-DA-05 and H-DA-06; supporting MP.4 and KY.HS.N.6.", "fragments": [12.4, 13.2] },
           { "sceneId": "s3", "notes": "45-minute lesson. Teach load_records: the text table becomes a list of dictionaries; trace the line.split(\",\") line. With 30 minutes: the Core rows only, including the exit.", "fragments": [24.4, 24.8] },
           { "sceneId": "s4", "notes": "Coach smallest and largest: where does the best value start, and why must it start from a real value?", "fragments": [38.4, 38.8, 39.2] },
           { "sceneId": "s5", "notes": "Circulate: each function takes the list and returns one value; the average is rounded and the reason stated. Low-tech: compute by hand from the H82 table and label them simulated; fill the R4 role log.", "fragments": [52.4, 52.8, 53.2] },
@@ -197,7 +195,7 @@
       </div>
     </div>
 
-    <!-- Slide 2 — Objectives [12,24) : fragments 12.4 / 12.8 / 13.2 -->
+    <!-- Slide 2 — Objectives [12,24) : fragments 12.4 / 13.2 -->
     <div id="scene-s2" class="scene-frame clip" data-composition-id="s2" data-label="Objectives" data-start="12" data-duration="12" data-width="1920" data-height="1080">
       <div class="slide">
         <div class="brand-rule"></div>
@@ -210,12 +208,6 @@
           <div class="quote-card frag" id="s2-objective" style="font-size: 38px;">
             Write functions that count the records, average the seconds, and find the smallest and largest number of seconds, and say why the average is rounded.
           </div>
-          <div class="chip-row frag" id="s2-standards">
-            <span class="chip">assesses <span class="chip-word">H-DA-05</span></span>
-            <span class="chip">assesses <span class="chip-word">H-DA-06</span></span>
-            <span class="chip">supporting practice <span class="chip-word">MP.4</span></span>
-            <span class="chip">supporting practice <span class="chip-word">KY.HS.N.6</span></span>
-          </div>
           <div class="quote-card frag" id="s2-ell" style="border-left-color: var(--hc-ink); font-weight: 400; font-size: 36px; line-height: 1.35;">
             Report a summary: “There are ___ records. The average is ___.”
             <div class="chip-row" style="margin-top: 18px;">
@@ -227,7 +219,7 @@
           </div>
         </div>
         <div class="meta-row">
-          <span class="meta-left">Objectives · language objective (ELL)</span>
+          <span class="meta-left"></span>
           <span class="meta-page">2 / 7</span>
         </div>
       </div>
@@ -253,7 +245,7 @@
           <p class="foot-note frag" id="s3-note">With 30 minutes: the Core rows only, including the exit.</p>
         </div>
         <div class="meta-row">
-          <span class="meta-left">Sequence · 45-minute lesson · computer lesson</span>
+          <span class="meta-left"></span>
           <span class="meta-page">3 / 7</span>
         </div>
       </div>
@@ -312,7 +304,7 @@
           <p class="foot-note frag" id="s5-note" style="margin-top: 0;">Tiers are chosen by you with the teacher — they are not labels. · Low-tech: compute the count, average, smallest and largest by hand from the H82 table and label them simulated. Fill the R4 role log.</p>
         </div>
         <div class="meta-row">
-          <span class="meta-left">Activity · H88 · tiered task</span>
+          <span class="meta-left"></span>
           <span class="meta-page">5 / 7</span>
         </div>
       </div>
@@ -337,7 +329,7 @@
           </div>
         </div>
         <div class="meta-row">
-          <span class="meta-left">Checks for understanding · exit ticket 88</span>
+          <span class="meta-left"></span>
           <span class="meta-page">6 / 7</span>
         </div>
       </div>
@@ -388,9 +380,8 @@
             endTime - 0.3);
         };
 
-        // s2 fragments: 12.4 / 12.8 / 13.2
+        // s2 fragments: 12.4 / 13.2
         reveal("#s2-objective", 12.4);
-        reveal("#s2-standards", 12.8);
         reveal("#s2-ell", 13.2);
         // s3 fragments: 24.4 / 24.8
         reveal("#s3-rows", 24.4);
