@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 07 · Lesson 137 — ★ Seminar: human and artificial intelligence</title>
+    <!-- GSAP from the framework's default CDN tag (HyperFrames scaffold pattern); vendoring locally is a hardening option. -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      /* ============================================================
+         Holy Cross District High School — lesson deck design tokens
+         Source: docs/design/hchs-design-language.md + tokens.json
+         Palette provenance: hchscov.com site CSS (2027-01-01),
+         KHSAA school directory ("Red & Black"), Wikipedia ("Red and Black").
+         Theme: Paper (light). Every text pair below is WCAG AA verified.
+         Slideshow form: audience reading text >= 36-40 px;
+         peripheral meta stays at the 28 px floor.
+         ============================================================ */
+      @font-face { font-family: "Libre Franklin"; src: url("assets/fonts/libre-franklin-400.woff2") format("woff2"); font-weight: 400; font-style: normal; }
+      @font-face { font-family: "Libre Franklin"; src: url("assets/fonts/libre-franklin-600.woff2") format("woff2"); font-weight: 600; font-style: normal; }
+      @font-face { font-family: "Libre Franklin"; src: url("assets/fonts/libre-franklin-800.woff2") format("woff2"); font-weight: 800; font-style: normal; }
+      @font-face { font-family: "JetBrains Mono"; src: url("assets/fonts/jetbrains-mono-400.woff2") format("woff2"); font-weight: 400; font-style: normal; }
+      @font-face { font-family: "JetBrains Mono"; src: url("assets/fonts/jetbrains-mono-700.woff2") format("woff2"); font-weight: 700; font-style: normal; }
+
+      :root {
+        /* Brand */
+        --hc-red: #c20019;          /* school red — 6.35:1 on paper, 2.97:1 on ink (shapes only on ink) */
+        --hc-red-bright: #ff5b41;   /* bright red — 6.14:1 on ink; on paper: large text/graphics only */
+        --hc-ink: #111111;          /* ink — 18.88:1 on paper */
+        --hc-charcoal: #4e4b4a;     /* charcoal — 8.64:1 on paper */
+        --hc-paper: #ffffff;        /* paper */
+        --hc-stone: #e6e9ea;        /* stone panel — ink on stone 15.47:1 */
+        --hc-stone-deep: #d3d8da;   /* derived: hairlines on paper */
+
+        /* Type */
+        --font-display: "Libre Franklin", "Liberation Sans", sans-serif;
+        --font-mono: "JetBrains Mono", "Liberation Mono", monospace;
+
+        /* Layout */
+        --safe: 68px;               /* safe margin, matches u08 visual spec */
+        --radius: 14px;
+      }
+
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        margin: 0; width: 1920px; height: 1080px; overflow: hidden;
+        background: var(--hc-paper);
+      }
+
+      /* ---------- scene frames (slideshow form: top-level scenes, no wrapper root) ---------- */
+      .scene-frame {
+        position: absolute; top: 0; left: 0;
+        width: 1920px; height: 1080px; overflow: hidden;
+        opacity: 0; visibility: hidden; pointer-events: none; /* hidden at rest — the visibility controller shows the active one */
+        background: var(--hc-paper);
+      }
+      .slide {
+        width: 100%; height: 100%;
+        display: flex; flex-direction: column;
+      }
+      .brand-rule { height: 12px; background: var(--hc-red); flex: none; }
+      .brand-row {
+        flex: none; display: flex; justify-content: space-between; align-items: baseline;
+        padding: 26px var(--safe) 0 var(--safe);
+      }
+      .brand-course {
+        font-size: 28px; font-weight: 600; color: var(--hc-charcoal);
+        letter-spacing: 0.08em; text-transform: uppercase;
+      }
+      .brand-school { font-size: 28px; font-weight: 400; color: var(--hc-charcoal); }
+      .body { flex: 1 1 auto; padding: 40px var(--safe) 0 var(--safe); display: flex; flex-direction: column; }
+      .meta-row {
+        flex: none; display: flex; justify-content: space-between; align-items: baseline;
+        padding: 0 var(--safe) 34px var(--safe);
+      }
+      .meta-left { font-size: 28px; color: var(--hc-charcoal); }
+      .meta-page { font-family: var(--font-mono); font-size: 28px; font-weight: 700; color: var(--hc-charcoal); }
+
+      /* ---------- text roles ---------- */
+      .kicker {
+        font-size: 40px; font-weight: 800; color: var(--hc-red);
+        letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 22px;
+      }
+      .title-hero { font-size: 100px; font-weight: 800; color: var(--hc-ink); letter-spacing: -0.02em; line-height: 1.05; }
+      .title-slide-head { font-size: 62px; font-weight: 700; color: var(--hc-ink); letter-spacing: -0.01em; margin-bottom: 34px; }
+      .lede { font-size: 40px; font-weight: 400; color: var(--hc-charcoal); line-height: 1.45; }
+
+      .frag { opacity: 0; } /* fragment groups: hidden at rest, revealed by root-timeline tweens at island fragment times */
+
+      /* ---------- components ---------- */
+      .quote-card {
+        background: var(--hc-stone); border-left: 10px solid var(--hc-red);
+        border-radius: var(--radius); padding: 38px 46px;
+        font-size: 40px; font-weight: 600; color: var(--hc-ink); line-height: 1.4;
+      }
+      .chip-row { display: flex; gap: 22px; flex-wrap: wrap; }
+      .chip {
+        background: var(--hc-stone); color: var(--hc-ink);
+        font-size: 36px; font-weight: 600; border-radius: 999px; padding: 14px 32px;
+      }
+      .chip .chip-word { font-family: var(--font-mono); font-weight: 700; }
+
+      .boxes3 { display: flex; align-items: stretch; gap: 26px; }
+      .io-box {
+        flex: 1 1 0; background: var(--hc-paper);
+        border: 3px solid var(--hc-ink); border-radius: var(--radius);
+        padding: 30px 34px; display: flex; flex-direction: column; gap: 14px;
+      }
+      .io-label { font-size: 40px; font-weight: 800; color: var(--hc-red); letter-spacing: 0.12em; text-transform: uppercase; }
+      .io-q { font-size: 40px; font-weight: 600; color: var(--hc-ink); line-height: 1.3; }
+      .io-arrow { align-self: center; font-size: 56px; font-weight: 700; color: var(--hc-charcoal); flex: none; }
+
+      .plan-rows { display: flex; flex-direction: column; }
+      .plan-row {
+        display: flex; align-items: baseline; gap: 28px;
+        padding: 15px 4px; border-bottom: 2px solid var(--hc-stone-deep);
+      }
+      .plan-row:last-child { border-bottom: none; }
+      .plan-mins { font-family: var(--font-mono); font-weight: 700; font-size: 36px; color: var(--hc-red); width: 160px; flex: none; }
+      .plan-label { font-size: 40px; font-weight: 600; color: var(--hc-ink); flex: 1 1 auto; }
+      .plan-kind {
+        font-size: 30px; font-weight: 600; color: var(--hc-charcoal);
+        letter-spacing: 0.1em; text-transform: uppercase; flex: none;
+      }
+      .foot-note { font-size: 32px; color: var(--hc-charcoal); margin-top: 26px; }
+
+      .tier-row { display: flex; gap: 26px; }
+      .tier-card {
+        flex: 1 1 0; background: var(--hc-stone); border-radius: var(--radius);
+        padding: 28px 32px; display: flex; flex-direction: column; gap: 12px;
+      }
+      .tier-name { font-size: 36px; font-weight: 800; color: var(--hc-red); letter-spacing: 0.1em; text-transform: uppercase; }
+      .tier-text { font-size: 38px; font-weight: 400; color: var(--hc-ink); line-height: 1.35; }
+
+      .steps { display: flex; flex-direction: column; gap: 24px; }
+      .step { display: flex; gap: 26px; align-items: baseline; }
+      .step-num {
+        font-family: var(--font-mono); font-weight: 700; font-size: 36px; color: var(--hc-paper);
+        background: var(--hc-red); border-radius: 999px; width: 64px; height: 64px; flex: none;
+        display: flex; align-items: center; justify-content: center; align-self: center;
+      }
+      .step-text { font-size: 40px; font-weight: 600; color: var(--hc-ink); line-height: 1.35; }
+    </style>
+  </head>
+  <body>
+    <!--
+      Lesson deck — Introduction to Computer Science, Unit 07, Lesson 137 · ★ assessment opportunity.
+      Built to docs/design/hchs-design-language.md (Paper theme), slideshow form
+      (top-level scenes + slideshow island; navigate with `hyperframes present`).
+      All on-screen wording is quoted or summarized from:
+        courses/intro-cs/units/07/01_lesson_plans.md v0.8 — "Lesson 137 — Seminar: human and artificial intelligence"
+        (Objectives; Language objective (ELL); Sequence; Checks for understanding;
+        Tiered task; Low-tech fallback; Homework);
+        the exit-ticket prompt verbatim from courses/intro-cs/units/07/03_assessments.md section 2.1
+      No new claims are added.
+      Slide map: s1 title; s2 Objectives + ELL; s3 Sequence; s4 the seminar norms;
+      s5 Activity + Tiered task; s6 exit ticket 137; s7 lesson 138 — ★ position paper workshop (u07.4 paper due).
+      Presenter notes on each slide quote the packet's teacher actions.
+    -->
+
+    <!-- Slideshow island — read statically by `hyperframes present`. Keep in sync with any scene/fragment changes. -->
+    <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Read the norms: evidence over volume; build on a claim before countering it; the position is never graded — the reasoning and evidence are." },
+          { "sceneId": "s2", "notes": "ELL: “My evidence is ___, so the question of responsibility is ___.” Words: evidence, responsibility.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45-minute lesson. The seminar is paper-and-talk by design.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Run the seminar in a fishbowl or whole-circle format; chart claims and evidence; keep time; draw in quiet students by name with a prepared question.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Chart both questions: the consciousness question (keep lesson 136’s distinction) and the responsibility question.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Individual response round: every student responds to one charted competing claim with a reason and gives the three implications; close, name one claim that changed the room’s thinking, and collect the sheets at minute 42. Then Exit ticket 137.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Remind: the position paper (lesson 138) may take any position the evidence supports; draft the one-pager tonight.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+
+    <!-- Timing anchor: the registered "root" timeline needs a matching data-composition-id element.
+         Empty by design — it wraps nothing; the scenes stay top-level siblings (slideshow form). -->
+    <div id="hf-root" data-composition-id="root" data-start="0" data-duration="86" data-width="1920" data-height="1080" style="position: absolute; inset: 0; pointer-events: none;"></div>
+
+    <!-- Slide 1 — Title [0,12) : rest frame, no fragments -->
+    <div id="scene-s1" class="scene-frame clip" data-composition-id="s1" data-label="Title" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+      <div class="slide">
+        <div class="brand-rule"></div>
+        <div class="brand-row">
+          <span class="brand-course">Introduction to Computer Science · Unit 07</span>
+          <span class="brand-school">Holy Cross District High School</span>
+        </div>
+        <div class="body" style="justify-content: center; gap: 30px; padding-bottom: 60px;">
+          <div class="kicker">Unit 07 · Lesson 137 · ★</div>
+          <h1 class="title-hero">Seminar: human and artificial intelligence</h1>
+          <p class="lede">Week 31 · paper · 45-minute lesson — no experience needed.</p>
+        </div>
+        <div class="meta-row">
+          <span class="meta-left">Intro to CS · Unit 07 · Lesson 137</span>
+          <span class="meta-page">1 / 7</span>
+        </div>
+      </div>
+    </div>
+    <!-- Slide 2 — Objectives [12,24) : fragments 12.4 / 12.8 / 13.2 -->
+    <div id="scene-s2" class="scene-frame clip" data-composition-id="s2" data-label="Objectives" data-start="12" data-duration="12" data-width="1920" data-height="1080">
+      <div class="slide">
+        <div class="brand-rule"></div>
+        <div class="brand-row">
+          <span class="brand-course">Introduction to Computer Science · Unit 07</span>
+          <span class="brand-school">Holy Cross District High School</span>
+        </div>
+        <div class="body" style="gap: 36px; padding-bottom: 40px;">
+          <h2 class="title-slide-head">Today you can…</h2>
+          <div class="quote-card frag" id="s2-objective">
+            participate in a structured discussion of differences between human and artificial intelligence and their implications for consciousness, ethics, and human responsibility — every student engages a competing view and addresses all three, in speaking or writing — with the completed H137 speaker sheet as the collected evidence; reasoning and evidence graded, the position taken never graded.
+          </div>
+          <div class="chip-row frag" id="s2-standards">
+              <span class="chip">HS-SOC-HU-44</span>
+              <span class="chip">the discussion row of the U07.4 rubric</span>
+          </div>
+          <div class="quote-card frag" id="s2-ell" style="border-left-color: var(--hc-ink); font-weight: 400; font-size: 38px;">
+            Use <em>evidence</em> and <em>responsibility</em>: “My evidence is ___, so the question of responsibility is ___.”
+            <div class="chip-row" style="margin-top: 22px;">
+              <span class="chip"><span class="chip-word">evidence</span></span>
+              <span class="chip"><span class="chip-word">responsibility</span></span>
+            </div>
+          </div>
+        </div>
+        <div class="meta-row">
+          <span class="meta-left">Objectives · language objective (ELL)</span>
+          <span class="meta-page">2 / 7</span>
+        </div>
+      </div>
+    </div>
+    <!-- Slide 3 — Today's plan [24,38) : fragments 24.4 / 24.8 -->
+    <div id="scene-s3" class="scene-frame clip" data-composition-id="s3" data-label="Today's plan" data-start="24" data-duration="14" data-width="1920" data-height="1080">
+      <div class="slide">
+        <div class="brand-rule"></div>
+        <div class="brand-row">
+          <span class="brand-course">Introduction to Computer Science · Unit 07</span>
+          <span class="brand-school">Holy Cross District High School</span>
+        </div>
+        <div class="body" style="padding-bottom: 30px;">
+          <h2 class="title-slide-head" style="margin-bottom: 20px;">Today’s plan</h2>
+          <div class="plan-rows frag" id="s3-rows">
+            <div class="plan-row"><span class="plan-mins">0–5</span><span class="plan-label">Read the norms</span><span class="plan-kind">core</span></div>
+            <div class="plan-row"><span class="plan-mins">5–20</span><span class="plan-label">The seminar: one-sentence claims, then evidence and questions</span><span class="plan-kind">core</span></div>
+            <div class="plan-row"><span class="plan-mins">20–28</span><span class="plan-label">Second round: the consciousness question and the responsibility question</span><span class="plan-kind">core</span></div>
+            <div class="plan-row"><span class="plan-mins">28–38</span><span class="plan-label">Individual response round: every student responds to a charted claim</span><span class="plan-kind">core</span></div>
+            <div class="plan-row"><span class="plan-mins">38–42</span><span class="plan-label">Close and collect the speaker sheets</span><span class="plan-kind">core</span></div>
+            <div class="plan-row"><span class="plan-mins">42–45</span><span class="plan-label">Exit ticket 137; preview the position paper frame</span><span class="plan-kind">extend</span></div>
+          </div>
+          <p class="foot-note frag" id="s3-note">The completed speaker sheet is the scored oral evidence — collected from every student at minute 42.</p>
+        </div>
+        <div class="meta-row">
+          <span class="meta-left">Sequence · 45-minute lesson</span>
+          <span class="meta-page">3 / 7</span>
+        </div>
+      </div>
+    </div>
+    <!-- Slide 4 — Concept [38,52) : fragments 38.4 / 38.8 / 39.2 -->
+    <div id="scene-s4" class="scene-frame clip" data-composition-id="s4" data-label="Concept" data-start="38" data-duration="14" data-width="1920" data-height="1080">
+      <div class="slide">
+        <div class="brand-rule"></div>
+        <div class="brand-row">
+          <span class="brand-course">Introduction to Computer Science · Unit 07</span>
+          <span class="brand-school">Holy Cross District High School</span>
+        </div>
+        <div class="body" style="gap: 38px; padding-bottom: 40px; justify-content: center;">
+          <h2 class="title-slide-head" style="margin-bottom: 0;">The seminar norms</h2>
+          <div class="quote-card frag" id="s4-quote" style="font-size: 40px;">
+            Evidence over volume; build on a claim before countering it; the position is never graded — the reasoning and evidence are.
+          </div>
+          <div class="quote-card frag" id="s4-support" style="border-left-color: var(--hc-ink); font-weight: 400; font-size: 38px;">
+            The consciousness question: what would a claim about the system’s consciousness require, beyond what this unit’s evidence shows? The responsibility question: when a system makes a mistake, who answers for it — and why does that question stay human?
+          </div>
+          <div class="chip-row frag" id="s4-examples">
+              <span class="chip">speak from the prepared sheet</span>
+              <span class="chip">cite unit evidence</span>
+              <span class="chip">ask one question</span>
+          </div>
+        </div>
+        <div class="meta-row">
+          <span class="meta-left">Norms · two questions</span>
+          <span class="meta-page">4 / 7</span>
+        </div>
+      </div>
+    </div>
+    <!-- Slide 5 — Activity [52,66) : fragments 52.4 / 52.8 / 53.2 -->
+    <div id="scene-s5" class="scene-frame clip" data-composition-id="s5" data-label="Activity" data-start="52" data-duration="14" data-width="1920" data-height="1080">
+      <div class="slide">
+        <div class="brand-rule"></div>
+        <div class="brand-row">
+          <span class="brand-course">Introduction to Computer Science · Unit 07</span>
+          <span class="brand-school">Holy Cross District High School</span>
+        </div>
+        <div class="body" style="gap: 34px; padding-bottom: 40px; justify-content: center;">
+          <h2 class="title-slide-head" style="margin-bottom: 0;">Run the seminar — H137</h2>
+          <div class="steps frag" id="s5-steps">
+            <div class="step"><span class="step-num">1</span><span class="step-text">Prepared claims in one-sentence openings, then evidence and questions (fishbowl or whole circle)</span></div>
+            <div class="step"><span class="step-num">2</span><span class="step-text">Respond to one specific charted competing claim with a reason</span></div>
+            <div class="step"><span class="step-num">3</span><span class="step-text">Give one implication each for consciousness, ethics, and human responsibility — record it on the speaker sheet</span></div>
+          </div>
+          <div class="tier-row frag" id="s5-tiers">
+            <div class="tier-card"><span class="tier-name">Support</span><span class="tier-text">Speak from the prepared sheet with the one-sentence claim card</span></div>
+            <div class="tier-card"><span class="tier-name">Core</span><span class="tier-text">Full seminar participation with two evidence citations</span></div>
+            <div class="tier-card"><span class="tier-name">Challenge</span><span class="tier-text">Field one question from the class and answer it without notes</span></div>
+          </div>
+          <p class="foot-note frag" id="s5-note" style="margin-top: 0;">Tiers are chosen by you with the teacher — they are not labels. · Speaking, charting, or the written/accessible exchange are all valid participation (UDL).</p>
+        </div>
+        <div class="meta-row">
+          <span class="meta-left">Activity · H137 · tiered task</span>
+          <span class="meta-page">5 / 7</span>
+        </div>
+      </div>
+    </div>
+    <!-- Slide 6 — Exit ticket [66,76) : fragments 66.4 / 66.8 -->
+    <div id="scene-s6" class="scene-frame clip" data-composition-id="s6" data-label="Exit ticket" data-start="66" data-duration="10" data-width="1920" data-height="1080">
+      <div class="slide">
+        <div class="brand-rule"></div>
+        <div class="brand-row">
+          <span class="brand-course">Introduction to Computer Science · Unit 07</span>
+          <span class="brand-school">Holy Cross District High School</span>
+        </div>
+        <div class="body" style="gap: 40px; padding-bottom: 40px; justify-content: center;">
+          <div class="kicker">Last 7 minutes</div>
+          <h2 class="title-slide-head" style="margin-bottom: 0;">Exit ticket 137</h2>
+          <div class="quote-card frag" id="s6-prompt" style="font-size: 44px;">
+            Who did the class say is answerable when a system is wrong? Give one reason.
+          </div>
+          <div class="quote-card frag" id="s6-check" style="border-left-color: var(--hc-ink); font-weight: 400; font-size: 38px;">
+            Does the sheet carry the specific competing claim, the response with a reason, the named unit evidence, and one implication each for consciousness, ethics, and human responsibility?
+          </div>
+        </div>
+        <div class="meta-row">
+          <span class="meta-left">Checks for understanding · exit ticket 137</span>
+          <span class="meta-page">6 / 7</span>
+        </div>
+      </div>
+    </div>
+    <!-- Slide 7 — Closing [76,86) : fragment 76.4 -->
+    <div id="scene-s7" class="scene-frame clip" data-composition-id="s7" data-label="Closing" data-start="76" data-duration="10" data-width="1920" data-height="1080">
+      <div class="slide">
+        <div class="brand-rule"></div>
+        <div class="brand-row">
+          <span class="brand-course">Introduction to Computer Science · Unit 07</span>
+          <span class="brand-school">Holy Cross District High School</span>
+        </div>
+        <div class="body" style="gap: 40px; padding-bottom: 40px; justify-content: center;">
+          <div class="kicker">Next time</div>
+          <h2 class="title-slide-head" style="margin-bottom: 0;">Lesson 138 — ★ Position paper workshop (U07.4 paper due)</h2>
+          <div class="quote-card frag" id="s7-rules" style="font-size: 38px; font-weight: 400;">
+            Homework: draft the position paper one-pager for lesson 138 — claim, two pieces of evidence, one counterargument, one answer. Draft on paper is fine.
+            <div class="chip-row" style="margin-top: 24px;">
+              <span class="chip">The position paper may take any position the evidence supports</span>
+              <span class="chip">Assessment Day: lesson 138</span>
+            </div>
+          </div>
+        </div>
+        <div class="meta-row">
+          <span class="meta-left">Week 31 · paper · preview</span>
+          <span class="meta-page">7 / 7</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Root timeline: one paused, seekable timeline over the whole deck.
+         Every fragment group's tween ENDS exactly at its island fragment time,
+         so a direct seek to that time renders the group fully revealed and
+         nothing later (hold states are seek-safe). -->
+    <script>
+      (function () {
+        window.__timelines = window.__timelines || {};
+        var tl = gsap.timeline({ paused: true });
+        tl.to({}, { duration: 86 }); // establish the seekable range (total seconds)
+
+        var reveal = function (sel, endTime) {
+          tl.fromTo(sel,
+            { opacity: 0, y: 26 },
+            { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", immediateRender: true },
+            endTime - 0.3);
+        };
+
+        // s2 fragments: 12.4 / 12.8 / 13.2
+        reveal("#s2-objective", 12.4);
+        reveal("#s2-standards", 12.8);
+        reveal("#s2-ell", 13.2);
+        // s3 fragments: 24.4 / 24.8
+        reveal("#s3-rows", 24.4);
+        reveal("#s3-note", 24.8);
+        // s4 fragments: 38.4 / 38.8 / 39.2
+        reveal("#s4-quote", 38.4);
+        reveal("#s4-support", 38.8);
+        reveal("#s4-examples", 39.2);
+        // s5 fragments: 52.4 / 52.8 / 53.2
+        reveal("#s5-steps", 52.4);
+        reveal("#s5-tiers", 52.8);
+        reveal("#s5-note", 53.2);
+        // s6 fragments: 66.4 / 66.8
+        reveal("#s6-prompt", 66.4);
+        reveal("#s6-check", 66.8);
+        // s7 fragment: 76.4
+        reveal("#s7-rules", 76.4);
+
+        window.__timelines["root"] = tl;
+        tl.seek(0);
+      })();
+    </script>
+
+    <!-- Visibility controller: shows only the active scene; drives off the root timeline. -->
+    <script>
+      (function () {
+        var scenes = [
+          { id: "scene-s1", start: 0, end: 12 },
+          { id: "scene-s2", start: 12, end: 24 },
+          { id: "scene-s3", start: 24, end: 38 },
+          { id: "scene-s4", start: 38, end: 52 },
+          { id: "scene-s5", start: 52, end: 66 },
+          { id: "scene-s6", start: 66, end: 76 },
+          { id: "scene-s7", start: 76, end: 86 }
+        ];
+        function updateVisibility(t) {
+          for (var i = 0; i < scenes.length; i++) {
+            var s = scenes[i];
+            var el = document.getElementById(s.id);
+            if (!el) continue;
+            var active = t >= s.start && t < s.end;
+            el.style.opacity = active ? "1" : "0";
+            el.style.visibility = active ? "visible" : "hidden";
+            el.style.pointerEvents = active ? "auto" : "none";
+          }
+        }
+        window.__hfSetTime = updateVisibility;
+        updateVisibility(0); // first slide visible immediately — avoids blank on load
+        var root = window.__timelines && window.__timelines["root"];
+        if (root) {
+          root.eventCallback("onUpdate", function () { updateVisibility(root.time()); });
+        }
+      })();
+    </script>
+
+    <!-- Scene manifest for the slideshow component: maps sceneIds to playhead positions. -->
+    <script>
+      (function () {
+        var FPS = 30;
+        var scenes = [
+          { id: "s1", start: 0, duration: 12 },
+          { id: "s2", start: 12, duration: 12 },
+          { id: "s3", start: 24, duration: 14 },
+          { id: "s4", start: 38, duration: 14 },
+          { id: "s5", start: 52, duration: 14 },
+          { id: "s6", start: 66, duration: 10 },
+          { id: "s7", start: 76, duration: 10 }
+        ];
+        function postTimeline() {
+          try {
+            parent.postMessage({
+              source: "hf-preview",
+              type: "timeline",
+              durationInFrames: 86 * FPS,
+              scenes: scenes
+            }, "*");
+          } catch (e) {}
+        }
+        if (document.readyState === "complete") { setTimeout(postTimeline, 300); }
+        else { window.addEventListener("load", function () { setTimeout(postTimeline, 300); }); }
+      })();
+    </script>
+  </body>
+</html>
