@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 09 · Lesson 169 — Intellectual property, attribution, and who made it — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Open with the CST question: who made this, and who may use it? Connect to the unit's compression work — whose idea is being compressed?" },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: 'I can reuse this because the license allows ___, and I must credit ___.' Words: license, attribution. Re-teaches H-AP-01 and HS-PRO-PD-14 as exposure; no grade in this unit rests on either.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45-minute lesson. Paper-only by design; the license cards and paper are the lesson, and no video or article is required.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Sort reuse cases: free to use, use with attribution, use only with permission; model reading a license card.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Teach attribution: name the creator, the work, the license, and changes; write one attribution from the template. Any linked third-party video or article is shown or read unmodified under its publisher's terms, or replaced with a teacher-selected source.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 169. Every reuse case is sorted with a reason tied to the license card, and the written attribution names creator, work, license and any change. A case sorted 'free' with no license reason is re-checked.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Debrief: licenses were assessed in unit 03, attribution in unit 04; here they are practice, not a new grade. Preview the Dilemmas project: a team weighs private ownership against the common good on a hypothetical case. Read the U09.1 prompt on R2; form or confirm teams.", "fragments": [76.4] }
+        ]
+      }
+      </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
