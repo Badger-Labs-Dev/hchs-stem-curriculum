@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 01 · Lesson 14 — ★ One job, three algorithms — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Gives retrieval quiz 3. Question 3 (the kind of error) and question 5 (reading a message) are checked." },
+          { "sceneId": "s2", "notes": "Compare frame: “Algorithm A puts ________ first, while algorithm B puts ________ first.” Words: seniority, draw (a draw is choosing by chance).", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "With 30 minutes: the Core rows; collect U01.1 at the door. Do not take the first ten minutes of lesson 15. If 13.6–13.8 or U01.1 remain unfinished, schedule the additional 30 minutes of school time before lesson 15.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Reads the fan-bus job on H14 aloud. Makes groups of three; each member takes one algorithm and speaks for it. Briefly discusses one design choice and the credited paraphrase on H14.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Reserves at least six minutes for individual work. Circulates; conferences briefly with students choosing the spoken option. Reflection entry 2 is never graded for the position taken or for belief.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Exit ticket 14: finish the sentence about an algorithm they follow at school. Collects the U01.1 pages at 40–43.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "After scoring: the first rubric row is the gate — below level 3, the page goes back marked “not yet” with the rubric, and no percentage is recorded.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
