@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 06 · Lesson 115 — Memo finished and collected; retrieval quiz 3; why the rule? — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Materials: H115, retrieval quiz 3 and the students’ U06.2 memo drafts from 03_assessments.md; exit ticket 115; one school computer-use rule printed or read from the Student Handbook (Computer Usage) — teacher-supplied text." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: “The rule answers the problem ___ by requiring ___.” Exposure HS-SYS-IM-36.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45-minute lesson. The supervised finishing block runs 0–12 with collection at minute 12; retrieval quiz 3 12–17; “why the rule?” 17–35.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "“Why the rule?”: supply one computer-use rule from the Student Handbook; pairs analyze what problem it answers, what would happen without it, whom it protects, and whether its trade-off is fair.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Supervised finishing block: students finish the U06.2 memo in school time; confer with pairs; collect all memos at minute 12 (brief whole-class note on common memo strengths — no grades yet; scoring follows the rubric).", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 115. Check that the analysis names a problem and a mechanism, not “because the school said so”.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Connect: rules exist because systems have failure modes and people have incentives. Preview lesson 116: unequal access, read from the published data table only.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>

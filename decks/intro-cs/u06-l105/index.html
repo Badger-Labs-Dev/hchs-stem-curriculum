@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 06 · Lesson 105 — Retrieval quiz 1; U06.1 part 1 — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Give retrieval quiz 1; students mark their own papers against the key. Materials: H105, U06.1 part 1 task sheet and retrieval quiz 1 from 03_assessments.md; exit ticket 105; pencils; accessible format as approved." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL: the test’s frames — “The ___ layer …” and “The operating system manages ___ because ___.” U06.1 part 1 assesses H-CS-02, H-CS-04, HS-SYS-HW-29 and H-CS-01.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "Test lesson — the 30-minute rule does not apply. On a 37-minute day: parts A–C are worked 8–30; at minute 30 collect and securely store; 30–37 quiet, unrelated work. On a 30-minute day: parts A–B worked 8–20; collect at 20.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Supervise the test, honoring school-approved accommodations; do not discuss content. In the next supervised class period hand the papers back and finish under normal test security.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Collect and securely store the test; give Exit ticket 105; preview week 24 without revealing test items. Support: neutral directions and approved access supports, without supplying answers.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 105. Exit 105 is formative; score the test with the answer key. Part C1’s discriminators are items 2 and 4 (the app’s own task decisions) against the OS-owned roles in items 1, 3, 5 and 6.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Preview week 24: networks. Do not reveal test items. The layer and operating-system work of lessons 101–102 stays protected before U06.1 part 1.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>

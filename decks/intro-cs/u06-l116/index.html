@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 06 · Lesson 116 — Unequal access: reading the data — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Ask: who does a computer belong to? Read the table before anyone answers from opinion. Materials: H116 (the published Census ACS-56 access table with its citation, and the reading grid); R1." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: “The table shows ___ because the number for ___ is ___.” H-IC-06, DOK 3, assessed in U06.1 part E.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45-minute lesson. The table reading runs 5–20; the guided evaluation 20–32; the whole-class discussion 32–40.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Guided evaluation: what could the gap mean for schoolwork, jobs and services? What is “access” beyond owning a device — speed, support, skills, influence? Name the three dimensions: access, education, influence.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Pairs read the published table: name patterns, cite the numbers, and say what each column measures and why the columns might differ.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 116. Check that every claim cites a number; if stereotype talk appears, redirect to the table and the three dimensions.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Sensitive ground: no student is ever asked about their own devices, home internet or home life, and no response about a student’s own access is collected. If a student volunteers such information, do not record it and redirect to the table.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 06 · Lesson 113 — Security measures, trade-offs and the encryption idea — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Ask: a postcard versus a sealed letter — what does encryption do, and who is it for? Materials: H113 (with the demonstration table), R1, R3; optional class-section access." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: “This measure protects ___ but makes ___ harder.” HS-SYS-SE-31 is assessed in U06.2; exposure H-NI-05; H-NI-03 opens U06.2.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45-minute lesson. The demonstration runs 5–15; the public-key idea 15–25; the R3 card 25–40.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Demonstration: the teacher uses the H113 shift-5 table on the board to show how a cipher works; then the authorized-key idea — who needs to read it, and what happens if the key is lost.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "The public-key idea: two keys, one locks and one opens. Then pairs fill the R3 card for the measures — unique passwords, multi-factor authentication, updates, backups, encryption and physical security: what each protects and what each costs.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 113. Watch for “encryption makes data unreadable to everyone”; ask who needs to read it.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Preview lesson 114: the security clinic and the U06.2 memo plan. In the class section, the standalone public-key widget and the encryption video may be used student-led; the in-lesson cipher-widget levels remain not used.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
