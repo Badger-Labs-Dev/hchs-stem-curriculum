@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 08 · Lesson 148 — ★ Sprint 1: access check start — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Show the six access questions and model one on the worked example. Materials: H148 (access-check worksheet); the team's program and test plan. The worksheet talks about the program's design, never about any real student's circumstances." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: 'The access check asks who might struggle with ___; the first fix is ___ because ___.' Words: access check, fix. Builds toward H-IC-01 — the graded access-check row in the portfolio, U08.1 row 6.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "Circulate; push past “it's fine” — every program has a group it leaves out; prompt “who is the last person to figure this out?” Collect the worksheets for the portfolio; note which fixes move to lesson 152.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Show the six access questions and model one on the worked example. A worksheet that says “everyone can use it” is sent back with the six questions again.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Support choosing the first fix — the one that helps the most people for the least work; teams may not fix everything at once. Tiers are chosen by the student with the teacher. Examples are hypothetical users, not classmates.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 148; students respond individually. State the rule: the fix is made and re-checked, not just planned.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Collect the worksheets for the portfolio; note which fixes move to lesson 152; state the rule: the fix is made and re-checked, not just planned. Add the fix to the task board.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
