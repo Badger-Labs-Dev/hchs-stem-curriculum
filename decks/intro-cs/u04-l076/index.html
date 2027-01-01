@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 04 · Lesson 76 — User feedback round — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Computer lesson — pair at a school computer where available. Materials ($0): H76; the program; the primary user (or a classmate as user); one second classmate who is not the user; the H74 access-check findings." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frames: “The user said ___; so we changed ___.” and “The second person said ___; we decided ___ because ___.” Toward H-AP-10 and HS-PRO-TR-20.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "Say “Retrieval quiz 3” and read the five questions; collect and give feedback. On a 30-minute day teach Core, including its exit.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Teach the three feedback rules, and set the second-perspective check: a classmate who is not the user tries one command and says what they expected and what was hard for them. Time both: the primary user's round (three to four minutes each) and the second classmate's one command (one to two minutes); keep the owner silent.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Ask for three to five change-list entries with a decision each, and one design decision for the broader audience — the change made, or kept with the reason. Ask each student for the change that comes first, why, and the evidence behind it. Low-tech fallback: the user reads the printout of the program and its example run and says what they would try; label the result simulated.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 76. Check each change-list entry is tied to what the user or the second person said; the design decision for the broader audience is written; no name appears — roles and author codes only.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Next lesson: Lesson 77 — ★ Revision from the change list. The change list before the 77 revision. Every computer lesson ends with one line in the R4 role log: who typed, who checked, for how long. AI tools are off in this unit.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
