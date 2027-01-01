@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 04 · Lesson 75 — Credits — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Paper lesson — no computer needed. Materials ($0): H75, R4; the program's current header lines. Calendar row: H75, exit 75." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: “It allows ___ only if ___.” Toward HS-PRO-PD-14 and H-AP-01 (taught again from unit 03).", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "Read the four H75 cases; ask for the decision and the term that settles it — permission or license comes first. Show the five parts of a credit line, the two top lines of a file, and where each line goes. On a 30-minute day teach Core, including its exit.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Show the five parts of a credit line (one traceable licensed example and one classmate example), the two top lines of a file, and where each line goes: # Author: line 1, # Help and sources: line 2, each # Credit: line immediately after line 2.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Pair students to check the five parts and the line locations. Tiers are chosen by the student with the teacher. Paper only; no computer needed.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 75. Check: every reused piece has its permission or license decision on the H75 credits page and a five-part # Credit: line immediately after line 2; an original-only help line ends no code reused; the two top lines carry the author code, never a name.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Recite the AI rule: AI tools are off in this unit. The H75 credits come before the U04.1 hand-in in lesson 80. Next lesson: Lesson 76 — ★ User feedback round.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>

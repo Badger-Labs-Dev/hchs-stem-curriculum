@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 05 · Lesson 90 — What does it know? (privacy) — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Say “Retrieval quiz 2” and read the five questions; then collect and give feedback. Materials: H90, R2; the two described versions of the Library Tap app; the school's computer-use rule." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL: “The app collects ___. From that it can work out ___. The risk is ___.” Assesses H-DA-04 at a formative level toward the unit test; exposure HS-SYS-IM-36.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45-minute lesson. Describe both versions of the Library Tap app: version A counts a tap; version B asks for a name and ID and builds a “study profile”. With 30 minutes: the Core rows only, including the exit.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Ask the difference between a fact the app collects and something it works out; ask who could see a profile.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Circulate: what it collects and what it works out are kept apart; a concern names who could see the data; a fix keeps the job. Paper only; the fictional app is described, not installed.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 90. Check: two concerns — one from collecting, one from generating — and one fix that keeps the live count.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Extend: ask which school rule the version B case touches, and why the rule exists.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>

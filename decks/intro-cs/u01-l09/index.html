@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 01 · Lesson 9 — Input — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Writes `name = input(\"What is your name? \")` on the board. Reads it right to left: “Ask the question. Take what the user typed. Store it in `name`.”" },
+          { "sceneId": "s2", "notes": "Use “returns” in a sentence: “`input` returns ________, and it is stored in ________.” Words: return value, store.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "Long-form lesson. With 30 minutes: the Core rows; students write the interview program on paper as the warm-up of lesson 10 and type it at the start of lesson 12.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "After the first run, asks: “What is the argument of `input`? What does it return?” Has one pair delete the space before the closing quotation mark and show the room.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Circulates; checks for the two comment lines. Asks two or three students to explain one line — a practice code walk. Privacy: use fictional test inputs, including fictional first names, grades and amounts.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Shows how to save. Exit ticket 9: the user types `7`; what is stored in `color`, and what type is it? Check: who writes “the number 7”?", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "`input` returns text, even when digits are typed — collect ideas about why plus gives this result for lesson 11.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>

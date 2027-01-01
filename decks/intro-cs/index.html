@@ -1,46 +1,206 @@
 <!doctype html>
 <html lang="en">
 <head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Introduction to Computer Science — Lesson Decks</title>
-<style>body{font-family:"Libre Franklin","Helvetica Neue",Arial,sans-serif;margin:0;color:#111}.rule{height:12px;background:#c20019}main{max-width:860px;margin:0 auto;padding:48px 24px}a{color:#c20019;font-weight:600}li{margin:8px 0}.kicker{color:#c20019;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:15px;margin:0 0 14px}h1{font-size:42px;line-height:1.1;margin:0 0 18px;letter-spacing:-.01em}p.lede{font-size:19px;color:#4e4b4a;line-height:1.5;max-width:62ch}footer{margin-top:56px;padding-top:20px;border-top:2px solid #e6e9ea;color:#4e4b4a;font-size:14px}code{background:#e6e9ea;padding:1px 6px;border-radius:6px;font-size:13px}</style></head>
-<body>
-<div class="rule"></div>
-<main>
+<style>body{font-family:"Libre Franklin","Helvetica Neue",Arial,sans-serif;margin:0;color:#111}.rule{height:12px;background:#c20019}main{max-width:860px;margin:0 auto;padding:48px 24px}a{color:#c20019;font-weight:600}li{margin:8px 0}.note{color:#4e4b4a;font-size:14px}</style></head>
+<body><div class="rule"></div><main>
 <h1>Introduction to Computer Science</h1>
+<h2>Unit 01 — Computing for the Common Good</h2>
 <ul>
-<li><a href="u01-l01/">u01-l01 — Intro to CS · Unit 01 · Lesson 1 — What is computing for?</a></li>
-<li><a href="u02-l21/">u02-l21 — Intro to CS · Unit 02 · Lesson 21 — Comparisons and a human flowchart</a></li>
-<li><a href="u02-l22/">u02-l22 — Intro to CS · Unit 02 · Lesson 22 — if and else</a></li>
-<li><a href="u02-l23/">u02-l23 — Intro to CS · Unit 02 · Lesson 23 — elif and nested choices</a></li>
-<li><a href="u02-l24/">u02-l24 — Intro to CS · Unit 02 · Lesson 24 — Decision tables and boundary tests</a></li>
-<li><a href="u02-l25/">u02-l25 — Intro to CS · Unit 02 · Lesson 25 — Who is at the boundary?</a></li>
-<li><a href="u02-l26/">u02-l26 — Intro to CS · Unit 02 · Lesson 26 — Trace a while loop</a></li>
-<li><a href="u02-l27/">u02-l27 — Intro to CS · Unit 02 · Lesson 27 — Counters with while</a></li>
-<li><a href="u02-l28/">u02-l28 — Intro to CS · Unit 02 · Lesson 28 — Running totals</a></li>
-<li><a href="u02-l29/">u02-l29 — Intro to CS · Unit 02 · Lesson 29 — Verify input</a></li>
-<li><a href="u02-l30/">u02-l30 — Intro to CS · Unit 02 · Lesson 30 — Trace and retrieval</a></li>
-<li><a href="u02-l31/">u02-l31 — Intro to CS · Unit 02 · Lesson 31 — for and range</a></li>
-<li><a href="u02-l32/">u02-l32 — Intro to CS · Unit 02 · Lesson 32 — Choose the loop</a></li>
-<li><a href="u02-l33/">u02-l33 — Intro to CS · Unit 02 · Lesson 33 — Random guessing game</a></li>
-<li><a href="u02-l34/">u02-l34 — Intro to CS · Unit 02 · Lesson 34 — Modify and retest</a></li>
-<li><a href="u02-l35/">u02-l35 — Intro to CS · Unit 02 · Lesson 35 — Bug hunt and field-guide launch</a></li>
-<li><a href="u02-l36/">u02-l36 — Intro to CS · Unit 02 · Lesson 36 — Project plan and start</a></li>
-<li><a href="u02-l37/">u02-l37 — Intro to CS · Unit 02 · Lesson 37 — Project build</a></li>
-<li><a href="u02-l38/">u02-l38 — Intro to CS · Unit 02 · Lesson 38 — Project tests and code walks</a></li>
-<li><a href="u02-l39/">u02-l39 — Intro to CS · Unit 02 · Lesson 39 — Review and field guide due</a></li>
-<li><a href="u02-l40/">u02-l40 — Intro to CS · Unit 02 · Lesson 40 — Paper unit test</a></li>
-<li><a href="u09-l161/">u09-l161 — Intro to CS · Unit 09 · Lesson 161 — Representing information: symbols a machine could store</a></li>
-<li><a href="u09-l162/">u09-l162 — Intro to CS · Unit 09 · Lesson 162 — Circle-square patterns and binary numbers</a></li>
-<li><a href="u09-l163/">u09-l163 — Intro to CS · Unit 09 · Lesson 163 — Overflow and rounding: the odometer model</a></li>
-<li><a href="u09-l164/">u09-l164 — Intro to CS · Unit 09 · Lesson 164 — Representing text: a character set</a></li>
-<li><a href="u09-l165/">u09-l165 — Intro to CS · Unit 09 · Lesson 165 — Retrieval quiz 1; black-and-white images</a></li>
-<li><a href="u09-l166/">u09-l166 — Intro to CS · Unit 09 · Lesson 166 — Color images: mixing RGB values</a></li>
-<li><a href="u09-l167/">u09-l167 — Intro to CS · Unit 09 · Lesson 167 — Lossless compression: a dictionary that undoes exactly</a></li>
-<li><a href="u09-l168/">u09-l168 — Intro to CS · Unit 09 · Lesson 168 — Lossy compression: sampling and what is lost</a></li>
-<li><a href="u09-l169/">u09-l169 — Intro to CS · Unit 09 · Lesson 169 — Intellectual property, attribution, and who made it</a></li>
-<li><a href="u09-l170/">u09-l170 — Intro to CS · Unit 09 · Lesson 170 — ★ U09.1 Digital Information Dilemmas; retrieval quiz 2; unit close</a></li>
+<li><a href="u01-l01/">Lesson 1 — What is computing for?</a></li>
+<li><a href="u01-l02/">Lesson 2 — Exact instructions</a></li>
+<li><a href="u01-l03/">Lesson 3 — Everyday algorithms and what they value</a></li>
+<li><a href="u01-l04/">Lesson 4 — First run: predict, run, change</a></li>
+<li><a href="u01-l05/">Lesson 5 — Why our AI rule exists</a></li>
+<li><a href="u01-l06/">Lesson 6 — Pseudocode and flowcharts</a></li>
+<li><a href="u01-l07/">Lesson 7 — Variables are labeled boxes</a></li>
+<li><a href="u01-l08/">Lesson 8 — Output and variables in Python</a></li>
+<li><a href="u01-l09/">Lesson 9 — Input</a></li>
+<li><a href="u01-l10/">Lesson 10 — ★ Trace practice and draft feedback</a></li>
+<li><a href="u01-l11/">Lesson 11 — Types and expressions</a></li>
+<li><a href="u01-l12/">Lesson 12 — Input, process, output</a></li>
+<li><a href="u01-l13/">Lesson 13 — Error clinic</a></li>
+<li><a href="u01-l14/">Lesson 14 — ★ One job, three algorithms</a></li>
+<li><a href="u01-l15/">Lesson 15 — Test tables</a></li>
+<li><a href="u01-l16/">Lesson 16 — ★ Mini-project: plan and start</a></li>
+<li><a href="u01-l17/">Lesson 17 — ★ Mini-project: build</a></li>
+<li><a href="u01-l18/">Lesson 18 — ★ Mini-project: test, finish, hand in</a></li>
+<li><a href="u01-l19/">Lesson 19 — ★ Review</a></li>
+<li><a href="u01-l20/">Lesson 20 — ★ Unit test</a></li>
 </ul>
-<p>Present with arrow keys; P opens presenter notes.</p>
+<h2>Unit 05 — Data: Questions, Evidence and Privacy</h2>
+<ul>
+<li><a href="u05-l81/">Lesson 81 — ★ From a hunch to a question</a></li>
+<li><a href="u05-l82/">Lesson 82 — ★ Collect the class data set</a></li>
+<li><a href="u05-l83/">Lesson 83 — ★ The data dictionary</a></li>
+<li><a href="u05-l84/">Lesson 84 — One record, one dictionary</a></li>
+<li><a href="u05-l85/">Lesson 85 — List, dictionary or file: where data lives</a></li>
+<li><a href="u05-l86/">Lesson 86 — ★ Messy-data clinic</a></li>
+<li><a href="u05-l87/">Lesson 87 — ★ The cleaning script: before and after</a></li>
+<li><a href="u05-l88/">Lesson 88 — Summaries by function</a></li>
+<li><a href="u05-l89/">Lesson 89 — ★ Counts by group</a></li>
+<li><a href="u05-l90/">Lesson 90 — What does it know? (privacy)</a></li>
+<li><a href="u05-l91/">Lesson 91 — Roll the data</a></li>
+<li><a href="u05-l92/">Lesson 92 — ★ One interactive chart, one claim</a></li>
+<li><a href="u05-l93/">Lesson 93 — Chart court</a></li>
+<li><a href="u05-l94/">Lesson 94 — ★ Chart revision, tools note and code walk</a></li>
+<li><a href="u05-l95/">Lesson 95 — ★ Data laws and policies: a source sheet</a></li>
+<li><a href="u05-l96/">Lesson 96 — Big, open and crowdsourced data</a></li>
+<li><a href="u05-l97/">Lesson 97 — Machine learning: where the labels come from</a></li>
+<li><a href="u05-l98/">Lesson 98 — Algorithmic bias: the cropping case</a></li>
+<li><a href="u05-l99/">Lesson 99 — ★ The data policy debate (U05.3)</a></li>
+<li><a href="u05-l100/">Lesson 100 — ★ Unit test: privacy, charts, laws and scale (U05.2)</a></li>
+</ul>
+<h2>Unit 02 — Decisions and Loops</h2>
+<ul>
+<li><a href="u02-l21/">Lesson 21 — Comparisons and a human flowchart</a></li>
+<li><a href="u02-l22/">Lesson 22 — if and else</a></li>
+<li><a href="u02-l23/">Lesson 23 — elif and nested choices</a></li>
+<li><a href="u02-l24/">★ Decision tables and boundary tests</a></li>
+<li><a href="u02-l25/">Lesson 25 — Who is at the boundary?</a></li>
+<li><a href="u02-l26/">Lesson 26 — Trace a while loop</a></li>
+<li><a href="u02-l27/">Lesson 27 — Counters with while</a></li>
+<li><a href="u02-l28/">★ Running totals</a></li>
+<li><a href="u02-l29/">Lesson 29 — Verify input</a></li>
+<li><a href="u02-l30/">Lesson 30 — Trace and retrieval</a></li>
+<li><a href="u02-l31/">Lesson 31 — for and range</a></li>
+<li><a href="u02-l32/">Lesson 32 — Choose the loop</a></li>
+<li><a href="u02-l33/">Lesson 33 — Random guessing game</a></li>
+<li><a href="u02-l34/">★ Modify and retest</a></li>
+<li><a href="u02-l35/">★ Bug hunt and field-guide launch</a></li>
+<li><a href="u02-l36/">★ Project plan and start</a></li>
+<li><a href="u02-l37/">★ Project build</a></li>
+<li><a href="u02-l38/">★ Project tests and code walks</a></li>
+<li><a href="u02-l39/">★ Review and field guide due</a></li>
+<li><a href="u02-l40/">★ Paper unit test</a></li>
+</ul>
+<h2>Unit 03 — Functions and Lists</h2>
+<ul>
+<li><a href="u03-l41/">Lesson 41 — Function machines</a></li>
+<li><a href="u03-l42/">Lesson 42 — Define and call</a></li>
+<li><a href="u03-l43/">Lesson 43 — Parameters and arguments</a></li>
+<li><a href="u03-l44/">Lesson 44 — Return values</a></li>
+<li><a href="u03-l45/">Lesson 45 — Trace a call and its return</a></li>
+<li><a href="u03-l46/">Lesson 46 — Plan on sticky notes</a></li>
+<li><a href="u03-l47/">Lesson 47 — From plan to code; comments</a></li>
+<li><a href="u03-l48/">Lesson 48 — Repeated code into a function</a></li>
+<li><a href="u03-l49/">Lesson 49 — A function and a loop</a></li>
+<li><a href="u03-l50/">Lesson 50 — Trace and rewrite on paper</a></li>
+<li><a href="u03-l51/">Lesson 51 — Lists with index cards</a></li>
+<li><a href="u03-l52/">Lesson 52 — Create, index, change, add</a></li>
+<li><a href="u03-l53/">Lesson 53 — Loop over a list; variables into a list</a></li>
+<li><a href="u03-l54/">Lesson 54 — Strings as sequences</a></li>
+<li><a href="u03-l55/">Lesson 55 — Off-by-one clinic</a></li>
+<li><a href="u03-l56/">Lesson 56 — List algorithms: total, average, count, largest</a></li>
+<li><a href="u03-l57/">Lesson 57 — Two ways to find it</a></li>
+<li><a href="u03-l58/">Lesson 58 — Modules and documentation</a></li>
+<li><a href="u03-l59/">Lesson 59 — License cards and credit</a></li>
+<li><a href="u03-l60/">Lesson 60 — ★ License decision task</a></li>
+<li><a href="u03-l61/">Lesson 61 — ★ Project plan</a></li>
+<li><a href="u03-l62/">Lesson 62 — ★ Project build</a></li>
+<li><a href="u03-l63/">Lesson 63 — ★ Project tests</a></li>
+<li><a href="u03-l64/">Lesson 64 — ★ Hand-in, code walks and review</a></li>
+<li><a href="u03-l65/">Lesson 65 — ★ Paper unit test</a></li>
+</ul>
+<h2>Unit 04 — Build for a User</h2>
+<ul>
+<li><a href="u04-l066/">Lesson 66 — Meet the user: the interview</a></li>
+<li><a href="u04-l067/">Lesson 67 — ★ Requirements and the design specification</a></li>
+<li><a href="u04-l068/">Lesson 68 — ★ Paper prototype</a></li>
+<li><a href="u04-l069/">Lesson 69 — Command menu with handler functions</a></li>
+<li><a href="u04-l070/">Lesson 70 — ★ Plan the first working version</a></li>
+<li><a href="u04-l071/">Lesson 71 — ★ Build the first working version</a></li>
+<li><a href="u04-l072/">Lesson 72 — ★ Test plan and bug log</a></li>
+<li><a href="u04-l073/">Lesson 73 — ★ Forgiving input and clear prompts</a></li>
+<li><a href="u04-l074/">Lesson 74 — ★ Access check</a></li>
+<li><a href="u04-l075/">Lesson 75 — ★ Credits</a></li>
+<li><a href="u04-l076/">Lesson 76 — ★ User feedback round</a></li>
+<li><a href="u04-l077/">Lesson 77 — ★ Revision from the change list</a></li>
+<li><a href="u04-l078/">Lesson 78 — ★ Reviewing code you did not write</a></li>
+<li><a href="u04-l079/">Lesson 79 — ★ Peer evaluation report</a></li>
+<li><a href="u04-l080/">Lesson 80 — ★ Demo and hand-in</a></li>
+</ul>
+<h2>Unit 09 — Digital Information</h2>
+<ul>
+<li><a href="u09-l161/">Lesson 161 — Representing information: symbols a machine could store</a></li>
+<li><a href="u09-l162/">Lesson 162 — Circle-square patterns and binary numbers</a></li>
+<li><a href="u09-l163/">Lesson 163 — Overflow and rounding: the odometer model</a></li>
+<li><a href="u09-l164/">Lesson 164 — Representing text: a character set</a></li>
+<li><a href="u09-l165/">Lesson 165 — Retrieval quiz 1; black-and-white images</a></li>
+<li><a href="u09-l166/">Lesson 166 — Color images: mixing RGB values</a></li>
+<li><a href="u09-l167/">Lesson 167 — Lossless compression: a dictionary that undoes exactly</a></li>
+<li><a href="u09-l168/">Lesson 168 — Lossy compression: sampling and what is lost</a></li>
+<li><a href="u09-l169/">Lesson 169 — Intellectual property, attribution, and who made it</a></li>
+<li><a href="u09-l170/">Lesson 170 — ★ U09.1 Digital Information Dilemmas; retrieval quiz 2; unit close</a></li>
+</ul>
+<h2>Unit 08 — Capstone: Computing for the Common Good</h2>
+<ul>
+<li><a href="u08-l141/">Lesson 141 — The capstone opens: what does our school need?</a></li>
+<li><a href="u08-l142/">Lesson 142 — ★ Design brief: need, users, three options</a></li>
+<li><a href="u08-l143/">Lesson 143 — ★ Paper prototype: test it on a likely user</a></li>
+<li><a href="u08-l144/">Lesson 144 — ★ Team charter: roles that rotate, a task board, decisions</a></li>
+<li><a href="u08-l145/">Lesson 145 — ★ Scope the first working version</a></li>
+<li><a href="u08-l146/">Lesson 146 — Sprint 1 opens: stand-up and first build</a></li>
+<li><a href="u08-l147/">Lesson 147 — ★ Sprint 1: test plan and bug log</a></li>
+<li><a href="u08-l148/">Lesson 148 — ★ Sprint 1: access check start</a></li>
+<li><a href="u08-l149/">Lesson 149 — Sprint 1: practice code walks</a></li>
+<li><a href="u08-l150/">Lesson 150 — Short form: retrieval quiz 2 and workflow reflection</a></li>
+<li><a href="u08-l151/">Lesson 151 — Sprint 2: refine from test results</a></li>
+<li><a href="u08-l152/">Lesson 152 — ★ Sprint 2: access fixes and post-fix check</a></li>
+<li><a href="u08-l153/">Lesson 153 — ★ Working version demo and user feedback round</a></li>
+<li><a href="u08-l154/">Lesson 154 — ★ Do-now revision, working version due, credits</a></li>
+<li><a href="u08-l155/">Lesson 155 — ★ Short form: retrieval quiz 3, code walks, retest confirmation</a></li>
+<li><a href="u08-l156/">Lesson 156 — Polish and confirm; impact workshop</a></li>
+<li><a href="u08-l157/">Lesson 157 — ★ Impact statement final; showcase proposal review</a></li>
+<li><a href="u08-l158/">Lesson 158 — ★ Showcase: the conference</a></li>
+<li><a href="u08-l159/">Lesson 159 — Reflection letter: start; people in computing</a></li>
+<li><a href="u08-l160/">Lesson 160 — ★ Assessment Day: portfolio, code walks confirmed, contribution log signed and collected, letter due</a></li>
+</ul>
+<h2>Unit 07 — Artificial Intelligence and Machine Learning</h2>
+<ul>
+<li><a href="u07-l121/">Lesson 121 — What is AI? AI around us</a></li>
+<li><a href="u07-l122/">Lesson 122 — Rules written by people, patterns learned from data</a></li>
+<li><a href="u07-l123/">Lesson 123 — A classifier on paper</a></li>
+<li><a href="u07-l124/">Lesson 124 — Kinds of AI tasks; matching an approach</a></li>
+<li><a href="u07-l125/">Lesson 125 — Same input, different output</a></li>
+<li><a href="u07-l126/">Lesson 126 — The data audit</a></li>
+<li><a href="u07-l127/">Lesson 127 — The model lab I: train and test a nearest-neighbor model</a></li>
+<li><a href="u07-l128/">Lesson 128 — The model lab II: change the data, watch the results change</a></li>
+<li><a href="u07-l129/">Lesson 129 — The model lab III: accuracy and kinds of error</a></li>
+<li><a href="u07-l130/">Lesson 130 — ★ The model lab report work session (U07.2 due)</a></li>
+<li><a href="u07-l131/">Lesson 131 — Judging AI-written text</a></li>
+<li><a href="u07-l132/">Lesson 132 — Judging AI-written code</a></li>
+<li><a href="u07-l133/">Lesson 133 — Who chose what? Rule-based and learned systems</a></li>
+<li><a href="u07-l134/">Lesson 134 — ★ Critique stations (U07.3 due)</a></li>
+<li><a href="u07-l135/">Lesson 135 — One change to a rule about AI use</a></li>
+<li><a href="u07-l136/">Lesson 136 — Human and artificial intelligence: seminar preparation</a></li>
+<li><a href="u07-l137/">Lesson 137 — ★ Seminar: human and artificial intelligence</a></li>
+<li><a href="u07-l138/">Lesson 138 — ★ Position paper workshop (U07.4 paper due)</a></li>
+<li><a href="u07-l139/">Lesson 139 — ★ Unit test (U07.1)</a></li>
+<li><a href="u07-l140/">Lesson 140 — Test review and unit wrap-up</a></li>
+</ul>
+<h2>Unit 06 — Computing Systems, Networks and Security</h2>
+<ul>
+<li><a href="u06-l101/">Lesson 101 — Layers: hardware, system software, applications</a></li>
+<li><a href="u06-l102/">Lesson 102 — Be the operating system</a></li>
+<li><a href="u06-l103/">Lesson 103 — Everyday devices hide things</a></li>
+<li><a href="u06-l104/">Lesson 104 — Fetch and execute; fit for the job?</a></li>
+<li><a href="u06-l105/">Lesson 105 — ★ Retrieval quiz 1; U06.1 part 1</a></li>
+<li><a href="u06-l106/">Lesson 106 — Build a network: devices, addresses, layout</a></li>
+<li><a href="u06-l107/">Lesson 107 — Packets and routing role-play</a></li>
+<li><a href="u06-l108/">Lesson 108 — Routers, redundancy, reliability, growth</a></li>
+<li><a href="u06-l109/">Lesson 109 — HTTP, DNS and how the internet came to be</a></li>
+<li><a href="u06-l110/">Lesson 110 — ★ Draw the network; won’t connect</a></li>
+<li><a href="u06-l111/">Lesson 111 — Threats: malware, phishing, social engineering</a></li>
+<li><a href="u06-l112/">Lesson 112 — Privacy and data policies</a></li>
+<li><a href="u06-l113/">Lesson 113 — Security measures, trade-offs and the encryption idea</a></li>
+<li><a href="u06-l114/">Lesson 114 — Security clinic; fix the flaw; U06.2 planned</a></li>
+<li><a href="u06-l115/">Lesson 115 — ★ Memo finished and collected; retrieval quiz 3; why the rule?</a></li>
+<li><a href="u06-l116/">Lesson 116 — Unequal access: reading the data</a></li>
+<li><a href="u06-l117/">Lesson 117 — Energy, water, materials, e-waste: who pays?</a></li>
+<li><a href="u06-l118/">Lesson 118 — Technology brief workshop</a></li>
+<li><a href="u06-l119/">Lesson 119 — ★ Technology brief: writing</a></li>
+<li><a href="u06-l120/">Lesson 120 — Retrieval quiz 4; ★ U06.1 part 2; wrap-up</a></li>
+</ul>
+<p class="note">Remaining units land as their decks are built (workspace issues #268–#274). Present with arrow keys; P opens presenter notes.</p>
 <p><a href="../">back to decks</a></p>
-</main>
-</body>
-</html>
+</main></body></html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 06 · Lesson 110 — Draw the network; won’t connect — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Give retrieval quiz 2; students mark their own papers. Materials: H110 (with its drawing area); grid paper if needed; each student’s or the class’s unit 02 debugging guide; retrieval quiz 2 from 03_assessments.md." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: “First check ___, because if it is yes, ___.” Practice toward U06.1 part A (HS-SYS-NT-34); revisit H-CS-03 (first graded in unit 02); exposure HS-SYS-NT-35.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45-minute lesson. The diagram runs 5–25; the flowchart 25–38; the comparison 38–43.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "“Won’t connect”: extend the unit 02 debugging guide into a flowchart — systematic yes/no steps (is it the device, the cable, the network, or the service?), each step based on an observation, not a guess.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "“Draw the network”: pairs diagram the school network in H110’s drawing area; swap and check the criteria list; the describe-it alternative is scored the same.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 110. Check that the diagram labels software, not only hardware, and that the flowchart branches on observations (“is the light on?”) rather than guesses (“maybe it’s broken”).", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Preview lesson 111: threats. The network work of lessons 106–110 comes before U06.1 part 2 and the diagram item.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 04 · Lesson 72 — Test plan and bug log — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Welcome. Lesson 72 — Test plan and bug log (★ assessment opportunity). H72, R2; the program; the school Python tool if available." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: 'I expected ___, it showed ___, so the test ___.' Words: expected, actual, pass, fail. Toward H-AP-09.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45-minute lesson: Core 0–30, Extend 30–45. On a 30-minute day teach Core, including its exit. Model Req 3 and its three cases (typical, boundary, invalid).", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Check that the Expected column is filled before any run. The printed minimum: a typical case for each must requirement; a boundary or invalid case where the requirement can receive an edge or unexpected input; at least one boundary and one invalid case overall; plus one usability or accessibility test (R3) naming who would struggle and what blocked them.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Circulate; ask 'which wrong program would this test catch?' Coach the bug log: symptom, cause, fix. Log the bugs and fix the first; rerun the failed test and one that passed before; write the post-fix check.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 72. Answer individually. Checks: no expected value is written after its run; the printed test minimum is met; one usability or accessibility test names a barrier; the bug log has a cause, a fix, a rerun and a post-fix check.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Next: Lesson 73 — Forgiving input and clear prompts. Working rules: pairs swap about every 10 minutes; one line in the R4 role log; AI tools are off in this unit; every hand-in carries the author code, never a name.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>

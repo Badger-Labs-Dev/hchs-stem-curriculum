@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 08 · Lesson 150 — Short form: retrieval quiz 2 and workflow reflection — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Give Retrieval quiz 2; collect. Materials: H150; Retrieval quiz 2 (from 03_assessments.md). The quiz and the reflection use the team's own fictional or in-school material; no names in any file." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: 'The workflow worked when ___; it failed when ___; next week we will ___.' Words: workflow, reflect. Formative — nothing here is graded.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "Run the workflow reflection: what did the charter's roles and the stand-up catch? What did they miss? One change per team, written on H150. A team that says “nothing” is asked what the stand-up missed this week.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Review the bug-log line: symptom, cause, fix, retest — read two examples (one good, one vague) and fix the vague one together. Check their own bug-log lines against the pattern.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Support the reflection: one change per team, written on H150; update the charter if the team agrees. Tiers are chosen by the student with the teacher. The quiz can be taken on paper, answered aloud, or typed.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 150; students respond individually. Every team names one workflow change for week 34.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Return the quizzes with the answer key; teams preview the feedback round: who is the user, what will they try. Plan who will run the user visit in lesson 153.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>

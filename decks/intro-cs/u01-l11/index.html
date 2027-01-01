@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 01 · Lesson 11 — Types and expressions — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Starts with the five-minute trace of Listing 10.1 moved from lesson 10. Asks: are the strings in quotation marks in the table?" },
+          { "sceneId": "s2", "notes": "Frame: “The value is ________ and its type is ________.” Words: string, integer, float. Float is a false friend: a number with a decimal point, nothing to do with water.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "With 30 minutes: the Core rows, including the five-minute Listing 10.1 trace moved from lesson 10. With 60: pairs write five expressions of their own for another pair, with a key, including one that gives an error.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Settles it: “`input` always returns a string. `\"16\"` is text. With text, `+` joins.” Runs the function machines: a student holds the `int` sign; the teacher hands over `\"7\"` and gets back `7`. Repeats for `float`, `str`, `round` and `len`.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Circulates; watches items 4, 5, 7 and 8. Item 4: `10 / 5` is `2.0`. Item 8: a string plus a number is an error. Goes over the items most missed.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Exit ticket 11: value and type of three expressions.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Keep the list of ideas about Listing 9.2 — the saved ideas explain `1616`. Arithmetic only; the order of operations is printed on sheet R2.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 05 · Lesson 81 — From a hunch to a question — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Pose the two essential questions; give the hunch “the lift must be fastest” and ask what data would settle it. Materials: H81, R1; pencil; the teacher's list of approved topics." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frames: “How many ___?” and “Which ___ is ___?”; “This method could be wrong because ___.” Assesses H-DA-02; exposure H-IC-07; supporting practice MP.4.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45-minute lesson. Sort three questions on the board: answerable by data, not answerable, and a matter of opinion. With 30 minutes: the Core rows only, including the exit.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Ask what they would count, time or ask. Coach the collection method (count, tally, stopwatch, slip) and ask what each method gets wrong.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Circulate: could the data answer a different question? Tiers are chosen by the student with the teacher. Paper only.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 81. Check: the question, one school method, and one way that method could bias the answer.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Run a partner critique: could the data answer a different question? Ask which question the class will collect; the class votes.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>

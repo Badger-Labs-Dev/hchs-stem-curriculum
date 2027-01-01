@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 08 · Lesson 142 — ★ Design brief: need, users, three options — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Show a one-page brief example (the worked model in 04_answer_keys.md section 2.1): need, users, three options, chosen, access note. Compare with their own problem list." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: 'We chose ___ because ___; the access check asks who might struggle with ___?' Words: option, chosen, access check. The draft is portfolio evidence (U08.1 row 1).", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "Confirm each team's client before brief-writing: name the role or club short-listed in lesson 141 and confirm what they agreed — or assign a staff stand-in client, so no team waits on an agreement.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Teach the three-options rule and prompt “what would the user lose if nothing were built?” for the do-nothing option. A brief with one option, or with “users: everyone”, is sent back.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Circulate; check the access check names at least two groups. Tiers are chosen by the student with the teacher. The brief can be handwritten or dictated; sentence frames are on R2.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 142; students respond individually. Collect the drafts for initialing and state what the initial means: the plan existed before building.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Support teams stuck between two options; preview the paper prototype test. The teacher initials the draft before the prototype is tested.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>

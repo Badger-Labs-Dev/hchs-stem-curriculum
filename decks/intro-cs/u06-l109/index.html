@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 06 · Lesson 109 — HTTP, DNS and how the internet came to be — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Ask: you type a name — how does the computer find the numbers? Collect guesses. Materials: H109; request/response cards (one set per pair); timeline strip." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: “Before the browser can ___, it must ___.” Exposure HS-SYS-NT-35; continued H-NI-01.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45-minute lesson. The card activity runs 5–15; the class-section page and videos 15–25; the timeline 25–38.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "“How the internet came to be”: linked research computers, messages split into packets, one agreed set of rules, growth from many networks into a network of networks; connect each step to addressing, routing and reliability from this week.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Run the card activity: pairs act out DNS then HTTP; ask what breaks if the lookup fails. Then place cards on the timeline; name what each step solved.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 109. Watch for “the internet is one company’s network”; ask whose network it is, really.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Preview lesson 110: draw the network; won’t connect. The two Code.org videos may be shown unmodified (CC BY-NC-ND 4.0); the card activity stays either way.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 04 · Lesson 67 — Requirements and the design specification — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Unit 04, Week 15, paper lesson. ★ assessment opportunity: the H67 design specification is portfolio evidence in the process log's plan step. Materials ($0): H67, R2; the H66 interview notes." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL: write a requirement with “When the user types ___, the program shows ___.” and “The program never ___.” Toward H-AP-10 and practice of HS-ALG-IM-09.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45 minutes: Core 0–30, Extend 30–45. On a 30-minute day teach Core, including its exit.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Walk the worked example (H67): Req 3, and three tests for it. Read the example; find the one sentence that is one test. Coach requirement writing: one sentence, an input, a test.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Show the design-specification form; insist on the privacy rule. Pair specs; ask for a requirement that cannot be tested. Tiers are chosen by the student with the teacher. Paper only; no computer needed.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 67; students answer individually. Checks for understanding: every requirement names an input a test could type; “easy to use” is rewritten as something checkable; the privacy rule is written; each job command names its handler; the plan has at least three job commands besides help and quit.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Next time: Lesson 68 — Paper prototype. Privacy and safety: no personal information goes into a program, a log, a pack or a report; every hand-in carries the teacher-assigned author code, never a name; no one outside the school is contacted. Homework: none.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>

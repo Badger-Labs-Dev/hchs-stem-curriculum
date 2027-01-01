@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 08 · Lesson 151 — Sprint 2: refine from test results — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Run the stand-up; set the rule: no new features until the feedback round (lesson 153) — only fixes from the test plan and the access check; the one post-feedback change is lesson 154's do-now item, made after the feedback round and retested the same lesson. Materials: H151; R3 (bug log); the team's program and test plan." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: 'The symptom was ___; the cause was ___; I fixed it by ___; the retest passed because ___.' Words: symptom, cause, retest. Builds toward HS-PRO-TR-20 and H-AP-09; feeds the process log (H-AP-02, U08.1 row 3).", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "Circulate with the test plan: teams run or trace every case; prompt “write the expectation before you run it” for any new case. Flag anything that needs the client's judgment for lesson 153.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Set the rule: no new features until the feedback round — only fixes from the test plan and the access check. A fix without a retest line is not counted: “fixed” means the test was run again and passed.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Support the fixes: one bug-log line per failure before any fix; retest after each fix; flag anything that needs the client's judgment for lesson 153. Tiers are chosen by the student with the teacher.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 151; students respond individually. Every failure in the test plan has a bug-log line and a retest result.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Finish the block; teams prepare the user visit for lesson 153: who comes, what they will try, who asks the questions. Update the board and the build log.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>

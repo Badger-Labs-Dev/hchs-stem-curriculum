@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 04 · Lesson 70 — Plan the first working version — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Unit 04, Week 15, computer lesson. Materials ($0): H70, R4; the H67 design specification and H68 prototype; the school Python tool if available. ★ assessment opportunity." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: 'The first working version does ___. It does not do ___ yet.' Words: minimum viable product, stub. Toward H-AP-02 and H-AP-05.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45 minutes: Core 0–30, Extend 30–45. On a 30-minute day teach Core, including its exit. Say 'Retrieval quiz 1' and read the five questions; then collect and give feedback.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Explain the minimum viable product with the H70 scope table; read Listing 70.1. Check plans at each desk: at least three job commands besides help and quit, a handler for each, and quit included as the deliberate exit.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Initial the plan before typing begins; note any plan that arrives late. Bring the plan for initials; begin typing after it is signed. Support the skeleton run; announce the role swap. Tiers are chosen with the teacher. Paper route: fill the skeleton on paper and trace each command to its stub; label the screen simulated; fill the R4 role log.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 70. Students answer individually. Checks for understanding: the plan names at least three job commands besides help and quit; each names its handler; quit is included as the required deliberate exit and help is optional; every job command matches a must requirement; the plan is initialled before typing.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Next time: Lesson 71 — Build the first working version. Every computer lesson: one line in the R4 role log; AI tools are off in this unit; every hand-in carries the teacher-assigned author code, never a name. Homework: none.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>

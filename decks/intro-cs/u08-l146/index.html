@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 08 · Lesson 146 — Sprint 1 opens: stand-up and first build — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Run the first stand-up: each student says what they did, will do, and what is blocked; two minutes, then move. Materials: H146 (the build-log sheet); the team's task board and initialed plan." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: 'I did ___; I will do ___; I am blocked on ___.' Words: stand-up, blocked, build log. Puts HS-PRO-PD-15 into daily use; exposure H-AP-17; supporting practice MP.1.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "Set the build-log rule: one line per student per computer lesson — who typed, who checked, for how long, what the team finished. Open H146; write today's first lines with author codes.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "The sprint runs lessons 146–149 with the same routine every day: a two-minute stand-up (what I did, what I will do, what is blocked), work at the board, one line in the build log before the bell. The stand-up is the daily form of the workflow the charter agreed in lesson 144.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Circulate with the initialed plans: each team types its skeleton from the plan (menu loop, one handler per command, the given/returns-or-changes comments), then works its first card; prompt the driver/navigator swap about every 10 minutes. Tiers are chosen by the student with the teacher.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 146; students respond individually. A team that cannot name what is blocked is asked again at the next stand-up.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Finish the block; preview the test plan for lesson 147; note blocked cards for the stand-up.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
