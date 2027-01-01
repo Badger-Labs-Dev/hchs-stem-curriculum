@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 02 · Lesson 25 — Who is at the boundary? — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+            "slides": [
+                  {
+                        "sceneId": "s1",
+                        "notes": "Materials ($0): H25; retrieval quiz 1 and Exit ticket 25; pencil. Paper lesson."
+                  },
+                  {
+                        "sceneId": "s2",
+                        "notes": "Read the objective aloud. ELL frame: 'This rule favors ___, but may miss ___.' Builds toward HS-ALG-IM-10 and HS-ALG-IM-11.",
+                        "fragments": [
+                              12.4,
+                              12.8,
+                              13.2
+                        ]
+                  },
+                  {
+                        "sceneId": "s3",
+                        "notes": "45-minute lesson. With 30 minutes: the Core rows only, including the exit; omitted prerequisite practice goes to protected catch-up.",
+                        "fragments": [
+                              24.4,
+                              24.8
+                        ]
+                  },
+                  {
+                        "sceneId": "s4",
+                        "notes": "Read H25's made-up travel rule; check 4, 5, 6. Avoid personal disclosures.",
+                        "fragments": [
+                              38.4,
+                              38.8
+                        ]
+                  },
+                  {
+                        "sceneId": "s5",
+                        "notes": "Facilitate benefit, missing context and appeal; avoid personal disclosures. Invite evidence-based claims; introduce the H25 reflection. Tiers are chosen by the student with the teacher.",
+                        "fragments": [
+                              52.4,
+                              52.8,
+                              53.2
+                        ]
+                  },
+                  {
+                        "sceneId": "s6",
+                        "notes": "Give Exit ticket 25. Look for correct threshold, a named affected role, and a testable revision rather than claims about a real policy.",
+                        "fragments": [
+                              66.4,
+                              66.8
+                        ]
+                  },
+                  {
+                        "sceneId": "s7",
+                        "notes": "Next: lesson 26, Trace a while loop — a paper lesson. Reflection is completion only, not graded for belief or position.",
+                        "fragments": [
+                              76.4
+                        ]
+                  }
+            ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
