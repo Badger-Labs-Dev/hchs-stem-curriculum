@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 01 · Lesson 13 — Error clinic — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "“Everyone who writes programs sees error messages every day. A message is not a telling-off. It is the computer saying where it got stuck.” Reads the six steps on H13." },
+          { "sceneId": "s2", "notes": "Restate a message: “The message says ________ on line ___. I think the cause is ________.”", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "With 30 minutes: the Core rows; stations 13.6–13.8 move to the school-time catch-up between lessons 14 and 15, not into lesson 15. With 60: each pair plants one bug in a working listing and passes it to another pair to find.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Does station 13.1 on the projector, thinking aloud: last line, line number, look, change one thing, run again, log it. At 13.5: numeric input works, but words expose a limitation.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "For 13.6: “Work out the right answer by hand before you run.” 13.6 and 13.8 show wrong results without a message; 13.7 produces a syntax message. Then draws three columns on the board: syntax, run-time, logic — and asks the room to sort the eight stations.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Exit ticket 13: two things to check first for a `NameError` on line 4. Check: which line do pairs look at first — the last line, or the top?", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Errors are planted on purpose, so nobody’s own work is on show. The lesson opens by saying that messages are normal.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
