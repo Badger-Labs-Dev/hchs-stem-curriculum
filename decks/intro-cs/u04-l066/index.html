@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 04 · Lesson 66 — Meet the user: the interview — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Unit 04, Week 15, paper lesson. Essential questions: How do you find out what someone needs from a program, and how do you know you delivered it? Who gets left out when software is built only for people like its builder?" },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL: ask and answer questions about a task in the present tense, using “When you ___, what do you ___?” and “They need the program to ___.” Begins the human-centered design work toward HS-ALG-IM-09 (assessed in unit 08) and the user feedback row of H-AP-10; supporting practice MP.1.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45 minutes: Core 0–30, Extend 30–45. On a 30-minute day teach Core, including its exit. Materials ($0): H66, R1, R2; pencil; the teacher's user-brief cards for any user who cannot meet today.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Pose the two essential questions; name who the user is (classmate, teacher or staff member who agrees) and the three interview rules. Model a weak question (“Do you want a button?”) and a strong one (“What do you write down?”).", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Pair students with their user, or hand out a brief card; circulate and keep to the rules. Show the R2 needs sort; ask which must surprised the student. Tiers are chosen by the student with the teacher. Paper only; no computer needed.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 66; students answer individually. Checks for understanding: questions ask about the user's work, not the program's look; notes carry no personal information; at least one need is a must and says what the program must do.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Next time: Lesson 67 — Requirements and the design specification. Privacy and safety: no personal information goes into a program, a log, a pack or a report; every hand-in carries the teacher-assigned author code, never a name; no one outside the school is contacted. Homework: none.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
