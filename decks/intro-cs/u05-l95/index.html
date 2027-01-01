@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 05 · Lesson 95 — Data laws and policies: a source sheet — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Read KRS 365.734(2) aloud with the definitions in (1)(b), (1)(c) and (1)(f); ask who it binds and who it does not. Materials: H95 (the source sheet); the H95 table; a copy of the quoted definitions and summaries." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL: “This rule applies to ___, not to ___.” Assesses H-IC-04 at a formative level toward the unit test; exposure HS-SYS-IM-36.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45-minute lesson. Walk the three rows: who it binds, what it says, what it does not say. Note the “However” sentence (educational research as permitted by FERPA), that “student data” is created or provided by the student or the institution's agent, that FERPA's coverage depends on funds under a program administered by the U.S. Secretary of Education (an open question recorded in the compliance matrix, not answered here), and that COPPA reaches an operator directed to children or with actual knowledge (16 C.F.R. 312.3).", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Ask for one beneficial and one harmful effect a data law can have on innovation, using the quote.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Circulate: who it binds is correct (the provider, not the school or the students); the three rules are not mixed up; the applicability limits are stated. Paper only.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 95. Check: who it binds, the three rules kept apart, the applicability limits, one effect of each kind.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Extend: collect the U05.1 portfolios with the story share card on top; hold the remaining code walk conferences.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
