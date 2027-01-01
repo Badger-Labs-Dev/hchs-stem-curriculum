@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 01 · Lesson 19 — ★ Review — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Gives retrieval quiz 4. Question 1 (a trace with a float) and question 3 (why expected comes first) are checked." },
+          { "sceneId": "s2", "notes": "Use the unit’s words in a written explanation: argument, return value, syntax error, run-time error, logic error.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "Short-form lesson. With 30 minutes: the Core rows and hand out the answers to check at home. With 60: run four review stations (trace, fix, write, explain); students start at the one they rated lowest.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "“This sheet has the same shape as the unit test in lesson 20. Twenty minutes, alone, no notes.” Students with an unfinished code walk may annotate three lines in writing after the practice, or meet at a separately scheduled time.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Puts the answers to parts A, B and C on the board. Show of hands on each part; goes over the one most missed. Students correct their own sheet in a different color.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Exit ticket 19: circle a rating for each skill; write the one thing to go over. The self-ratings decide whom to see first in lesson 20.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Lesson 20: the test’s no-notes/no-word-list default, with privately arranged school-approved accommodations. The written-annotation route stays open for unfinished U01.3 code walks.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
