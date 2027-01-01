@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 08 · Lesson 154 — ★ Do-now revision, working version due, credits — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Set the retest route before anything is touched: did an existing planned test fail (re-run that case), or is the do-now item a user-requested improvement (write a new pre-change test first)? Materials: H154 (revision record and credits page); R4 (proposal skeleton); the team's program." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: 'We changed ___ because the user said ___; the design value is ___; the credit reads ___.' Words: justify, attribution. Completes H-AP-02 and HS-PRO-TR-20; HS-PRO-PD-14; revisits H-AP-01.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "State the due rule: the working version is saved now — menu, handlers, help, quit, the # Author: / # Help and sources: / # Credit: header lines, author codes on every file. Run the credits check. Start the showcase proposal (R4 skeleton).", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Support the retest: re-run the pre-change test — the failed case or the new test — and one test that passed before; record both results. The retest note goes into the portfolio.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Circulate with the do-now item: one change, made now; prompt the justification sentence (user's words + test result + design value). Tiers are chosen by the student with the teacher. AI tools are off for all U08.1–U08.3 work; missing credit is resolved before scoring.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Run the credits check: every reused piece named, every source of help credited, the # Help and sources: and # Credit: header lines filled. Missing credit is resolved before scoring, and does not count as the one post-feedback revision.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Collect the revision records; preview the code walks for lesson 155. Finish; build log.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
