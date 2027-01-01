@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 08 · Lesson 143 — ★ Paper prototype: test it on a likely user — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Model a paper prototype: three screens or one flow on cards; model asking one open question and writing the answer in the user's words. Materials: H143; scrap paper, markers, index cards; a likely user arranged through the teacher." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: 'The prototype shows ___; the user said ___; I will change ___.' Words: prototype, feedback. Supporting practice MP.3; completes the first piece of HS-ALG-IM-09 evidence.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "Arrange user visits (in class or a scheduled 10-minute slot); set the rule: show, do not explain away. Keep teams writing, not fixing, during the test.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Prompt “what did you expect to happen here?”; the support practice is to critique the idea against what the user actually does, not what the team imagined. The user is referred to by role or author code in every note; no photos.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Run or observe the user tests; keep teams writing, not fixing, during the test. Tiers are chosen by the student with the teacher. The prototype can be drawn, printed, or a scripted walk-through read aloud.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 143; students respond individually. A note that only says “the user liked it” is sent back.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Collect the prototype notes for the portfolio; state the revision rule: if the test changed the brief, write what changed and why on the brief.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
