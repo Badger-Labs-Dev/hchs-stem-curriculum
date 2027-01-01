@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 04 · Lesson 68 — Paper prototype — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Unit 04, Week 15, paper lesson. ★ assessment opportunity: the H68 paper prototype is portfolio evidence in the process log's plan step. Materials ($0): H68, the H67 design specification, pencil, scrap paper." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL: describe a screen in the present tense — “On this screen the user sees ___ and types ___.” Toward H-AP-10 and HS-ALG-IM-09.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45 minutes: Core 0–30, Extend 30–45. On a 30-minute day teach Core, including its exit.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Explain what a prototype is and show the screen box on H68. Look at the worked example screen. The classmate is a co-tester and not a critic; drawing skill is not graded.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Circulate; ask for the screen after a wrong answer. Time the paper test; make students stay silent while a classmate uses the prototype. Ask which gap was a spec change and which was a drawing fix. Tiers are chosen by the student with the teacher. Paper only; no computer needed.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 68; students answer individually. Checks for understanding: a classmate could point and choose without an explanation; at least one gap is recorded with what the classmate expected; the fix is made on the drawing or the spec.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Next time: Lesson 69 — Command menu with handler functions. Privacy and safety: no personal information goes into a program, a log, a pack or a report; every hand-in carries the teacher-assigned author code, never a name; no one outside the school is contacted. Homework: none.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
