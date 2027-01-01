@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 05 · Lesson 98 — Algorithmic bias: the cropping case — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Say “Retrieval quiz 5” and read the five questions; then collect and give feedback. Materials: H98 (the two printed crop frames with their text descriptions, and the printed case, adapted from Code.org CSP U5L07); pencil." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL: “The system was biased toward ___, so ___ were left out.” Exposure HS-ALG-IM-10; taught again HS-DAT-IM-27.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45-minute lesson. Hand out the two H98 crop frames (or read their text descriptions); ask students to mark a 4-column square crop of each. With 30 minutes: the Core rows only, including the exit.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Present the case (H98): a saliency system cropped images since 2018; the company's May 2021 analysis reported a 4% difference from demographic parity in favour of white individuals; the company later stopped using the algorithm for that job.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Circulate: the three places bias can enter — the data, the choice of what to keep, who uses it. Paper only.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 98. Check: bias from the data and the choices, not a machine's intent; the people affected named; a concrete response.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Extend: present the second, fictional case (a school app that flags “likely to be late” from bus-route data) and ask who is affected; write one ethical question to ask before the school used it.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
