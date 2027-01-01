@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 05 · Lesson 96 — Big, open and crowdsourced data — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Say “Retrieval quiz 4” and read the five questions; then collect and give feedback. Materials: H96 (the printed source packet, adapted from Code.org CSP U5L05), the H96 three-topic sheet; R4 credit line." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL: “___ is ___. An example is ___.” Assesses HS-DAT-IM-27 at a formative level toward the unit test; exposure H-DA-01.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45-minute lesson. Introduce the jigsaw: three topics, one per group; explain the four questions on H96. With 30 minutes: the Core rows only, including the exit.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Circulate and keep groups to the text; ask who benefits and who is affected.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Circulate: the four questions — what it is, the key word, how it changes the data work, one problem it is used for. Paper only.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 96. Check: the three topics in their own words, one implication with a group affected, the attribution line.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Extend: ask for one implication — an ethical, societal or environmental one, with the group it affects; copy the Code.org attribution line onto notes.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
