@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 05 · Lesson 94 — Chart revision, tools note and code walk — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Ask each student for the one change Chart court named; check the before and that a reader control is present. Materials: H94, R4; the H93 findings on the student's own chart; the documentation page for the string and random functions; the school Python tool if available." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL: “I used ___ because ___.” Assesses H-DA-08, HS-DAT-DI-25 and HS-PRO-PD-13.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45-minute lesson. Support the revision; ask for the before and after and one thing the reader can now see that they could not before. With 30 minutes: the Core rows only, including the exit.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Coach the tools note: name the function, what it did, and where you read about it.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Circulate: the revision answers the finding and keeps or repairs the reader control; the tools note names the function, what it did and its source. Low-tech: revise by hand and write the tools note from the handout's function names, labelled simulated; fill the R4 role log.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 94. Check: revised chart with a reader control, tools note with three functions, code walk of one function.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Extend: hold the code walk conferences (1–2 minutes each) — what is one function given, what does it return? Others finish the tools note and write the story share card (part 4 of H94).", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
