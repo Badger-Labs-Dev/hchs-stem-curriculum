@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 02 · Lesson 35 — Bug hunt and field-guide launch — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+            "slides": [
+                  {
+                        "sceneId": "s1",
+                        "notes": "★ U02.2 launches here — the guide draft, its two logged cases and source notes are U02.2's before artifacts. Materials ($0): H35, R3–R4, U02.2 task sheet, retrieval quiz 3 and Exit ticket 35."
+                  },
+                  {
+                        "sceneId": "s2",
+                        "notes": "Read the objective aloud. ELL frame: 'The symptom is ___; a possible cause is ___; to check, ___.' Prepares U02.2 for H-CS-03.",
+                        "fragments": [
+                              12.4,
+                              12.8,
+                              13.2
+                        ]
+                  },
+                  {
+                        "sceneId": "s3",
+                        "notes": "45-minute lesson. With 30 minutes: the Core rows only, including the exit; guide drafting/cases come before due 39 in protected catch-up.",
+                        "fragments": [
+                              24.4,
+                              24.8
+                        ]
+                  },
+                  {
+                        "sceneId": "s4",
+                        "notes": "Introduce the H35 cases and safe tracing; do not run flawed 35.1. Point to R3 and H35 as two sources in addition to the log; explain the attribution gate.",
+                        "fragments": [
+                              38.4,
+                              38.8
+                        ]
+                  },
+                  {
+                        "sceneId": "s5",
+                        "notes": "Guide boundary case 35.2 and error-message case 35.3; introduce U02.2 and due date 39. Confer on guide outlines and own logs. Tiers are chosen by the student with the teacher.",
+                        "fragments": [
+                              52.4,
+                              52.8,
+                              53.2
+                        ]
+                  },
+                  {
+                        "sceneId": "s6",
+                        "notes": "Give Exit ticket 35. Confirm the loop update moves toward termination and the boundary is inclusive.",
+                        "fragments": [
+                              66.4,
+                              66.8
+                        ]
+                  },
+                  {
+                        "sceneId": "s7",
+                        "notes": "U02.2 is assigned today — due lesson 39. Next: lesson 36 — ★ Project plan and start.",
+                        "fragments": [
+                              76.4
+                        ]
+                  }
+            ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>

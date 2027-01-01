@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 02 · Lesson 38 — Project tests and code walks — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+            "slides": [
+                  {
+                        "sceneId": "s1",
+                        "notes": "★ U02.3 test-and-walk evidence — the individual actual runs at and around the cutoff on the final saved submitted version, and the code walk, are scored. Materials ($0): H38, individual code, H36 test table, R4; school Python tool."
+                  },
+                  {
+                        "sceneId": "s2",
+                        "notes": "Remind students expected values precede runs and source credit precedes scoring. Read the objective aloud. ELL frame: 'For input ___ I expected ___; I observed ___; line ___ ___.'",
+                        "fragments": [
+                              12.4,
+                              12.8,
+                              13.2
+                        ]
+                  },
+                  {
+                        "sceneId": "s3",
+                        "notes": "45-minute lesson. With 30 minutes: the Core rows only, including the exit; individual build, actual tests and walks come before U02.3 scoring in protected catch-up.",
+                        "fragments": [
+                              24.4,
+                              24.8
+                        ]
+                  },
+                  {
+                        "sceneId": "s4",
+                        "notes": "Model a boundary retest and code walk with a neutral example. Check evidence completeness; flag an unfinished run/walk pending.",
+                        "fragments": [
+                              38.4,
+                              38.8
+                        ]
+                  },
+                  {
+                        "sceneId": "s5",
+                        "notes": "Schedule individual runs and short walks; circulate. Continue runs/walks and guide work; arrange outstanding access. Tiers are chosen by the student with the teacher.",
+                        "fragments": [
+                              52.4,
+                              52.8,
+                              53.2
+                        ]
+                  },
+                  {
+                        "sceneId": "s6",
+                        "notes": "Give Exit ticket 38. Verify the actual individual run, below/at/above boundary, invalid case, substantive contribution, three-line walk and credited assistance.",
+                        "fragments": [
+                              66.4,
+                              66.8
+                        ]
+                  },
+                  {
+                        "sceneId": "s7",
+                        "notes": "U02.3 test and walk evidence is due in lesson 39 — Assessment Day. Next: lesson 39 — ★ Review and field guide due.",
+                        "fragments": [
+                              76.4
+                        ]
+                  }
+            ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
