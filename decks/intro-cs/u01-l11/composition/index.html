@@ -153,7 +153,6 @@
       All on-screen wording is quoted or summarized from:
         courses/intro-cs/units/01/01_lesson_plans.md — "Lesson 11 — Types and expressions"
         (Objectives; Language objective (ELL); Sequence table; Checks for understanding; Tiered task; “With 30 minutes” note). No new claims are added.
-      Standards chips on slide 2: partial evidence: HS-PRO-RD-17, supporting MP.6 — per the lesson's Objectives.
       Presenter notes on each slide quote the packet's teacher actions.
     -->
 
@@ -162,7 +161,7 @@
       {
         "slides": [
           { "sceneId": "s1", "notes": "Starts with the five-minute trace of Listing 10.1 moved from lesson 10. Asks: are the strings in quotation marks in the table?" },
-          { "sceneId": "s2", "notes": "Frame: “The value is ________ and its type is ________.” Words: string, integer, float. Float is a false friend: a number with a decimal point, nothing to do with water.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s2", "notes": "Frame: “The value is ________ and its type is ________.” Words: string, integer, float. Float is a false friend: a number with a decimal point, nothing to do with water.", "fragments": [12.4, 13.2] },
           { "sceneId": "s3", "notes": "With 30 minutes: the Core rows, including the five-minute Listing 10.1 trace moved from lesson 10. With 60: pairs write five expressions of their own for another pair, with a key, including one that gives an error.", "fragments": [24.4, 24.8] },
           { "sceneId": "s4", "notes": "Settles it: “`input` always returns a string. `\"16\"` is text. With text, `+` joins.” Runs the function machines: a student holds the `int` sign; the teacher hands over `\"7\"` and gets back `7`. Repeats for `float`, `str`, `round` and `len`.", "fragments": [38.4, 38.8, 39.2] },
           { "sceneId": "s5", "notes": "Circulates; watches items 4, 5, 7 and 8. Item 4: `10 / 5` is `2.0`. Item 8: a string plus a number is an error. Goes over the items most missed.", "fragments": [52.4, 52.8, 53.2] },
@@ -196,7 +195,7 @@
       </div>
     </div>
 
-    <!-- Slide 2 — Objectives [12,24) : fragments 12.4 / 12.8 / 13.2 -->
+    <!-- Slide 2 — Objectives [12,24) : fragments 12.4 / 13.2 -->
     <div id="scene-s2" class="scene-frame clip" data-composition-id="s2" data-label="Objectives" data-start="12" data-duration="12" data-width="1920" data-height="1080">
       <div class="slide">
         <div class="brand-rule"></div>
@@ -207,11 +206,10 @@
         <div class="body" style="gap: 36px; padding-bottom: 40px;">
           <h2 class="title-slide-head">Today you can…</h2>
           <div class="frag" id="s2-objective"><div class="quote-card">work out the value and the type of an expression, and say what a conversion function is given and what it returns</div></div>
-          <div class="frag" id="s2-standards"><div class="chip-row"><span class="chip">partial evidence: <span class="chip-word">HS-PRO-RD-17</span></span><span class="chip">supporting <span class="chip-word">MP.6</span></span></div></div>
           <div class="frag" id="s2-ell"><div class="quote-card" style="border-left-color: var(--hc-ink); font-weight: 400; font-size: 38px;">Name a value and its type with the frame “The value is ________ and its type is ________.” (*Float* is a false friend: here it is a number with a decimal point, nothing to do with water.)<div class="chip-row" style="margin-top: 22px;"><span class="chip"><span class="chip-word">string</span></span><span class="chip"><span class="chip-word">integer</span></span><span class="chip"><span class="chip-word">float</span></span></div></div></div>
         </div>
         <div class="meta-row">
-          <span class="meta-left">Objectives · language objective (ELL)</span>
+          <span class="meta-left"></span>
           <span class="meta-page">2 / 7</span>
         </div>
       </div>
@@ -231,7 +229,7 @@
           <div class="frag" id="s3-note"><p class="foot-note">With 30 minutes: the Core rows, including the moved trace; Listing 11.1 is an Extend row.</p></div>
         </div>
         <div class="meta-row">
-          <span class="meta-left">Sequence · 45-minute lesson</span>
+          <span class="meta-left"></span>
           <span class="meta-page">3 / 7</span>
         </div>
       </div>
@@ -273,7 +271,7 @@
           <div class="frag" id="s5-note"><p class="foot-note">Tiers are chosen by you with the teacher — they are not labels.</p></div>
         </div>
         <div class="meta-row">
-          <span class="meta-left">Activity · items 1–14 · Listing 11.1</span>
+          <span class="meta-left"></span>
           <span class="meta-page">5 / 7</span>
         </div>
       </div>
@@ -294,7 +292,7 @@
           <div class="frag" id="s6-check"><div class="quote-card" style="border-left-color: var(--hc-ink); font-weight: 400; font-size: 38px;">What type is <span class="code">10 / 5</span>?</div></div>
         </div>
         <div class="meta-row">
-          <span class="meta-left">Checks for understanding · exit ticket 11</span>
+          <span class="meta-left"></span>
           <span class="meta-page">6 / 7</span>
         </div>
       </div>
@@ -337,9 +335,8 @@
             endTime - 0.3);
         };
 
-        // s2 fragments: 12.4 / 12.8 / 13.2
+        // s2 fragments: 12.4 / 13.2
         reveal("#s2-objective", 12.4);
-        reveal("#s2-standards", 12.8);
         reveal("#s2-ell", 13.2);
         // s3 fragments: 24.4 / 24.8
         reveal("#s3-rows", 24.4);

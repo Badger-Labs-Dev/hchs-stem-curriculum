@@ -153,7 +153,6 @@
       All on-screen wording is quoted or summarized from:
         courses/intro-cs/units/01/01_lesson_plans.md — "Lesson 15 — Test tables"
         (Objectives; Language objective (ELL); Sequence table; Checks for understanding; Tiered task; “With 30 minutes” note; Low-tech fallback; Homework). No new claims are added.
-      Standards chips on slide 2: builds toward H-AP-07, supporting MP.6 — per the lesson's Objectives.
       Presenter notes on each slide quote the packet's teacher actions.
     -->
 
@@ -162,7 +161,7 @@
       {
         "slides": [
           { "sceneId": "s1", "notes": "On the board: “The program ran with no error. Is it right?” Recalls station 13.6. “The expected result is worked out by hand, before you run. If you run first, you believe the screen.”" },
-          { "sceneId": "s2", "notes": "Report frame: “I expected ________. The actual result was ________. The test passed / failed.” Words: expected, actual, specification.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s2", "notes": "Report frame: “I expected ________. The actual result was ________. The test passed / failed.” Words: expected, actual, specification.", "fragments": [12.4, 13.2] },
           { "sceneId": "s3", "notes": "Long-form lesson. With 30 minutes: all Core rows, including the introduction and both Expected columns. The five runs and fix for Listing 15.2 do NOT move into lesson 16’s already-full Core — a 30-minute school-time catch-up is reserved before lesson 16.", "fragments": [24.4, 24.8] },
           { "sceneId": "s4", "notes": "Names the four kinds of case: easy, decimal, zero, different size. For case 6: “What should a program do when there are zero people?” Names it: a known limit.", "fragments": [38.4, 38.8, 39.2] },
           { "sceneId": "s5", "notes": "Insists that all five cases are run before the code is changed. “Expected comes from the specification, not from the code.” Checks: do pairs record a failed test honestly, or change the Expected value to match?", "fragments": [52.4, 52.8, 53.2] },
@@ -196,7 +195,7 @@
       </div>
     </div>
 
-    <!-- Slide 2 — Objectives [12,24) : fragments 12.4 / 12.8 / 13.2 -->
+    <!-- Slide 2 — Objectives [12,24) : fragments 12.4 / 13.2 -->
     <div id="scene-s2" class="scene-frame clip" data-composition-id="s2" data-label="Objectives" data-start="12" data-duration="12" data-width="1920" data-height="1080">
       <div class="slide">
         <div class="brand-rule"></div>
@@ -207,11 +206,10 @@
         <div class="body" style="gap: 36px; padding-bottom: 40px;">
           <h2 class="title-slide-head">Today you can…</h2>
           <div class="frag" id="s2-objective"><div class="quote-card">plan test cases with expected results before running a program, run them, and record honestly what passed</div></div>
-          <div class="frag" id="s2-standards"><div class="chip-row"><span class="chip">builds toward <span class="chip-word">H-AP-07</span></span><span class="chip">supporting <span class="chip-word">MP.6</span></span></div></div>
           <div class="frag" id="s2-ell"><div class="quote-card" style="border-left-color: var(--hc-ink); font-weight: 400; font-size: 38px;">Report a test with the frame “I expected ________. The actual result was ________. The test passed / failed.”<div class="chip-row" style="margin-top: 22px;"><span class="chip"><span class="chip-word">expected</span></span><span class="chip"><span class="chip-word">actual</span></span><span class="chip"><span class="chip-word">specification</span></span></div></div></div>
         </div>
         <div class="meta-row">
-          <span class="meta-left">Objectives · language objective (ELL)</span>
+          <span class="meta-left"></span>
           <span class="meta-page">2 / 7</span>
         </div>
       </div>
@@ -231,7 +229,7 @@
           <div class="frag" id="s3-note"><p class="foot-note">With 30 minutes: all Core rows; the five runs and fix for 15.2 do not move into lesson 16 — a 30-minute school-time catch-up is reserved before lesson 16.</p></div>
         </div>
         <div class="meta-row">
-          <span class="meta-left">Sequence · 45-minute lesson</span>
+          <span class="meta-left"></span>
           <span class="meta-page">3 / 7</span>
         </div>
       </div>
@@ -273,7 +271,7 @@
           <div class="frag" id="s5-note"><p class="foot-note">Tiers are chosen by you with the teacher — they are not labels. Homework (paper, no device): circle one calculation on your interest card for the project.</p></div>
         </div>
         <div class="meta-row">
-          <span class="meta-left">Activity · Listings 15.1, 15.2 · test table (R5)</span>
+          <span class="meta-left"></span>
           <span class="meta-page">5 / 7</span>
         </div>
       </div>
@@ -294,7 +292,7 @@
           <div class="frag" id="s6-check"><div class="quote-card" style="border-left-color: var(--hc-ink); font-weight: 400; font-size: 38px;">Was your Expected column filled in before the first run?</div></div>
         </div>
         <div class="meta-row">
-          <span class="meta-left">Checks for understanding · exit ticket 15</span>
+          <span class="meta-left"></span>
           <span class="meta-page">6 / 7</span>
         </div>
       </div>
@@ -337,9 +335,8 @@
             endTime - 0.3);
         };
 
-        // s2 fragments: 12.4 / 12.8 / 13.2
+        // s2 fragments: 12.4 / 13.2
         reveal("#s2-objective", 12.4);
-        reveal("#s2-standards", 12.8);
         reveal("#s2-ell", 13.2);
         // s3 fragments: 24.4 / 24.8
         reveal("#s3-rows", 24.4);
