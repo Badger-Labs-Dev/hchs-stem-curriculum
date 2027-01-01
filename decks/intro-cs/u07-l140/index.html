@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 07 · Lesson 140 — Test review and unit wrap-up — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Return the tests face-down; students match parts to the part-by-part feedback chart on the board before any score is discussed." },
+          { "sceneId": "s2", "notes": "ELL: “The model serves ___ best; instead of ___, it ___.” Words: serves, instead of.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45-minute lesson. The reflection earns completion credit — never a grade for belief or position.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Review the two weakest parts (chosen from the chart): re-teach with one worked example each — a deterministic-versus-chance trace and a case-study choice map.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Wrap-up on H140: revisit the two essential questions; the solidarity connection; the reflection asks what should stay a human decision and why.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Share-out: three volunteers read one reflection sentence; the class notes patterns (no evaluation of positions). Collect the reflections.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Close: name what carries into unit 08 (the capstone): every system carries choices, and every choice has a person behind it.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
