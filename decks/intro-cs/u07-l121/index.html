@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 07 · Lesson 121 — What is AI? AI around us — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Put two systems on the board: a toaster timer and a photo app that finds faces. Ask which is “AI” and why the question is hard." },
+          { "sceneId": "s2", "notes": "Define AI with examples and name the four verbs; add one example of each to the chart. ELL: “This system uses AI because ___.” Words: uses AI, because.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45-minute lesson. Circulate during the sort; ask “which step shows that?”", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Debrief the hard cards: the calculator (fixed steps, no learning), the rule-based chatbot (a person wrote every reply), the recommendation feed (learned from what people chose).", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Run the sort with the twelve cards and the word-bank strip. Accept a placed card, a marked phrase, or an oral defense as the answer.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 121. Check: is the calculator placed outside AI for the right reason?", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Preview: next lesson sorts tasks into rules written by people and patterns learned from data. Remind: find one system at school; do not ask about home devices or home life.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
