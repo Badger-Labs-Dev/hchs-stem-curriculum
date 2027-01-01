@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 09 · Lesson 170 — ★ U09.1 Digital Information Dilemmas; retrieval quiz 2; unit close — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Assessment Day. Give Retrieval quiz 2 (five short questions; ungraded)." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: 'Our recommendation is ___ because ___.' Words: tradeoff, recommendation. U09.1 is completion-graded: Complete or not Complete, with no percentage and no benchmark gate.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45-minute lesson. The written route is always available and equals the oral; no computer, recording or outside account is required.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Read the dilemma case aloud; state the completion rule (Complete or not Complete, no percentage) and the privacy rule; confirm teams. The dilemma is hypothetical or teacher-supplied.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Circulate as teams draft the recommendation on R2; prompt 'what is the tradeoff, and who is affected?' A position, a tradeoff, and a reason.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 170; collect the R2 self-check. U09.1 is recorded Complete when the recommendation is handed in on time, states a position on the case, names at least one tradeoff, and gives a reason. An incomplete or late recommendation follows the school's missing-work policy, not a percentage.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Close the unit: connect representation, compression and IP back to the essential questions; state how U09.1 is recorded. Teams finish or schedule the oral defense. Reflect on the two essential questions; hand in R2 or schedule the oral.", "fragments": [76.4] }
+        ]
+      }
+      </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
