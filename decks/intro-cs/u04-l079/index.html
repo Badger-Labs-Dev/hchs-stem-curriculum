@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 04 · Lesson 79 — Peer evaluation report — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Welcome. This is U04.2 — the peer evaluation report, written in lesson 79. Materials: H79; the U04.2 report sheet; the H78 test notes; the partner's exchange pack. Paper lesson — no computer needed." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: 'I think ___ because my test showed ___.' U04.2 assesses HS-PRO-TR-19; supporting practice MP.3.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "0–5: confirm each student's own lesson-78 test table is complete (four cases, one boundary or invalid, actual results from a run or a labelled trace); say what an evaluation is — against the other student's specification, not taste and not the person. If a table is incomplete, mark that reviewer's report pending and arrange catch-up or reassign the pack for that direction; do not hold a completed reviewer for the reverse direction and do not let a test be written from notes.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "5–17: circulate; check that every judgement cites a test or an observation.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "17–27: coach the user-experience and responsible-design-value parts and the one change. 30–45: read the rubric's first row aloud; remind that the benchmark row must reach level 3 and that a checked failure is evidence while an unchecked claim keeps the row pending.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 79.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Remind students to self-check against the rubric and hand in U04.2. Next lesson is 80 — Demo and hand-in, Assessment Day; U04.1 is due.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
