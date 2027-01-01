@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 03 · Lesson 56 — List algorithms: total, average, count, largest</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      /* ============================================================
+         Holy Cross District High School — lesson deck design tokens
+         Source: docs/design/hchs-design-language.md + tokens.json
+         Palette provenance: hchscov.com site CSS (2027-01-01),
+         KHSAA school directory ("Red & Black"), Wikipedia ("Red and Black").
+         Theme: Paper (light). Every text pair below is WCAG AA verified.
+         Slideshow form: audience reading text >= 36-40 px;
+         peripheral meta stays at the 28 px floor.
+         ============================================================ */
+      @font-face { font-family: "Libre Franklin"; src: url("assets/fonts/libre-franklin-400.woff2") format("woff2"); font-weight: 400; font-style: normal; }
+      @font-face { font-family: "Libre Franklin"; src: url("assets/fonts/libre-franklin-600.woff2") format("woff2"); font-weight: 600; font-style: normal; }
+      @font-face { font-family: "Libre Franklin"; src: url("assets/fonts/libre-franklin-800.woff2") format("woff2"); font-weight: 800; font-style: normal; }
+      @font-face { font-family: "JetBrains Mono"; src: url("assets/fonts/jetbrains-mono-400.woff2") format("woff2"); font-weight: 400; font-style: normal; }
+      @font-face { font-family: "JetBrains Mono"; src: url("assets/fonts/jetbrains-mono-700.woff2") format("woff2"); font-weight: 700; font-style: normal; }
+
+      :root {
+        /* Brand */
+        --hc-red: #c20019;          /* school red — 6.35:1 on paper, 2.97:1 on ink (shapes only on ink) */
+        --hc-red-bright: #ff5b41;   /* bright red — 6.14:1 on ink; on paper: large text/graphics only */
+        --hc-ink: #111111;          /* ink — 18.88:1 on paper */
+        --hc-charcoal: #4e4b4a;     /* charcoal — 8.64:1 on paper */
+        --hc-paper: #ffffff;        /* paper */
+        --hc-stone: #e6e9ea;        /* stone panel — ink on stone 15.47:1 */
+        --hc-stone-deep: #d3d8da;   /* derived: hairlines on paper */
+
+        /* Type */
+        --font-display: "Libre Franklin", "Liberation Sans", sans-serif;
+        --font-mono: "JetBrains Mono", "Liberation Mono", monospace;
+
+        /* Layout */
+        --safe: 68px;               /* safe margin, matches u08 visual spec */
+        --radius: 14px;
+      }
+
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        margin: 0; width: 1920px; height: 1080px; overflow: hidden;
+        background: var(--hc-paper);
+      }
+
+      /* ---------- scene frames (slideshow form: top-level scenes, no wrapper root) ---------- */
+      .scene-frame {
+        position: absolute; top: 0; left: 0;
+        width: 1920px; height: 1080px; overflow: hidden;
+        opacity: 0; visibility: hidden; pointer-events: none; /* hidden at rest — the visibility controller shows the active one */
+        background: var(--hc-paper);
+      }
+      .slide {
+        width: 100%; height: 100%;
+        display: flex; flex-direction: column;
+      }
+      .brand-rule { height: 12px; background: var(--hc-red); flex: none; }
+      .brand-row {
+        flex: none; display: flex; justify-content: space-between; align-items: baseline;
+        padding: 26px var(--safe) 0 var(--safe);
+      }
+      .brand-course {
+        font-size: 28px; font-weight: 600; color: var(--hc-charcoal);
+        letter-spacing: 0.08em; text-transform: uppercase;
+      }
+      .brand-school { font-size: 28px; font-weight: 400; color: var(--hc-charcoal); }
+      .body { flex: 1 1 auto; padding: 40px var(--safe) 0 var(--safe); display: flex; flex-direction: column; }
+      .meta-row {
+        flex: none; display: flex; justify-content: space-between; align-items: baseline;
+        padding: 0 var(--safe) 34px var(--safe);
+      }
+      .meta-left { font-size: 28px; color: var(--hc-charcoal); }
+      .meta-page { font-family: var(--font-mono); font-size: 28px; font-weight: 700; color: var(--hc-charcoal); }
+
+      /* ---------- text roles ---------- */
+      .kicker {
+        font-size: 40px; font-weight: 800; color: var(--hc-red);
+        letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 22px;
+      }
+      .title-hero { font-size: 100px; font-weight: 800; color: var(--hc-ink); letter-spacing: -0.02em; line-height: 1.05; }
+      .title-slide-head { font-size: 62px; font-weight: 700; color: var(--hc-ink); letter-spacing: -0.01em; margin-bottom: 34px; }
+      .lede { font-size: 40px; font-weight: 400; color: var(--hc-charcoal); line-height: 1.45; }
+
+      .frag { opacity: 0; } /* fragment groups: hidden at rest, revealed by root-timeline tweens at island fragment times */
+
+      /* ---------- components ---------- */
+      .quote-card {
+        background: var(--hc-stone); border-left: 10px solid var(--hc-red);
+        border-radius: var(--radius); padding: 38px 46px;
+        font-size: 40px; font-weight: 600; color: var(--hc-ink); line-height: 1.4;
+      }
+      .chip-row { display: flex; gap: 22px; flex-wrap: wrap; }
+      .chip {
+        background: var(--hc-stone); color: var(--hc-ink);
+        font-size: 36px; font-weight: 600; border-radius: 999px; padding: 14px 32px;
+      }
+      .chip .chip-word { font-family: var(--font-mono); font-weight: 700; }
+
+      .boxes3 { display: flex; align-items: stretch; gap: 26px; }
+      .io-box {
+        flex: 1 1 0; background: var(--hc-paper);
+        border: 3px solid var(--hc-ink); border-radius: var(--radius);
+        padding: 30px 34px; display: flex; flex-direction: column; gap: 14px;
+      }
+      .io-label { font-size: 40px; font-weight: 800; color: var(--hc-red); letter-spacing: 0.12em; text-transform: uppercase; }
+      .io-q { font-size: 40px; font-weight: 600; color: var(--hc-ink); line-height: 1.3; }
+      .io-arrow { align-self: center; font-size: 56px; font-weight: 700; color: var(--hc-charcoal); flex: none; }
+
+      .plan-rows { display: flex; flex-direction: column; }
+      .plan-row {
+        display: flex; align-items: baseline; gap: 28px;
+        padding: 15px 4px; border-bottom: 2px solid var(--hc-stone-deep);
+      }
+      .plan-row:last-child { border-bottom: none; }
+      .plan-mins { font-family: var(--font-mono); font-weight: 700; font-size: 36px; color: var(--hc-red); width: 160px; flex: none; }
+      .plan-label { font-size: 40px; font-weight: 600; color: var(--hc-ink); flex: 1 1 auto; }
+      .plan-kind {
+        font-size: 30px; font-weight: 600; color: var(--hc-charcoal);
+        letter-spacing: 0.1em; text-transform: uppercase; flex: none;
+      }
+      .foot-note { font-size: 32px; color: var(--hc-charcoal); margin-top: 26px; }
+
+      .tier-row { display: flex; gap: 26px; }
+      .tier-card {
+        flex: 1 1 0; background: var(--hc-stone); border-radius: var(--radius);
+        padding: 28px 32px; display: flex; flex-direction: column; gap: 12px;
+      }
+      .tier-name { font-size: 36px; font-weight: 800; color: var(--hc-red); letter-spacing: 0.1em; text-transform: uppercase; }
+      .tier-text { font-size: 38px; font-weight: 400; color: var(--hc-ink); line-height: 1.35; }
+
+      .steps { display: flex; flex-direction: column; gap: 24px; }
+      .step { display: flex; gap: 26px; align-items: baseline; }
+      .step-num {
+        font-family: var(--font-mono); font-weight: 700; font-size: 36px; color: var(--hc-paper);
+        background: var(--hc-red); border-radius: 999px; width: 64px; height: 64px; flex: none;
+        display: flex; align-items: center; justify-content: center; align-self: center;
+      }
+      .step-text { font-size: 40px; font-weight: 600; color: var(--hc-ink); line-height: 1.35; }
+      .code-note { font-size: 36px; color: var(--hc-charcoal); line-height: 1.35; }
+    </style>
+  </head>
+  <body>
+    <!--
+      Unit 03 Lesson 56 — List algorithms: total, average, count, largest.
+      Sources (packet only; no new claims):
+        courses/intro-cs/units/03/01_lesson_plans.md — Lesson 56: Objectives;
+          Language objective (ELL); Sequence; Checks for understanding; UDL options;
+          Tiered task; Low-tech fallback; Homework; Calendar at a glance.
+        courses/intro-cs/units/03/03_assessments.md — §2.1 Exit tickets, row 56.
+      Slide map: 1 Title (heading + calendar mode); 2 Objectives + ELL + named standards;
+        3 Sequence table; 4 Checks + UDL options; 5 Sequence student actions + Tiered task
+        + Low-tech fallback; 6 Exit ticket (03_assessments.md §2.1) + Checks self-check;
+        7 next lesson title (Calendar at a glance) + fallback/homework/role-log rules.
+      Presenter notes quote the packet's teacher actions. Timing and island match the
+      tools/lesson-decks reference structure.
+    -->
+
+    <!-- Slideshow island — read statically by `hyperframes present`. Keep in sync with any scene/fragment changes. -->
+    <script type="application/hyperframes-slideshow+json">
+{
+  "slides": [
+    {
+      "sceneId": "s1",
+      "notes": "Hand a pair five score cards face down; “find the largest, one card at a time”."
+    },
+    {
+      "sceneId": "s2",
+      "notes": "Put the four design questions on the board; answer them for `total_of` in Listing 56.1.",
+      "fragments": [
+        12.4,
+        12.8,
+        13.2
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "notes": "On a 30-minute day teach Core, including its exit, then give the omitted prerequisite practice in the protected catch-up below; never move a prerequisite after the assessment that depends on it.",
+      "fragments": [
+        24.4,
+        24.8
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "notes": "Guide run and swap; hand out the ordered-lines puzzle for `largest`.",
+      "fragments": [
+        38.4,
+        38.8,
+        39.2
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "notes": "Coach `average_of`; ask what an empty list does; collect the role-log line.",
+      "fragments": [
+        52.4,
+        52.8,
+        53.2
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "notes": "Give Exit ticket 56. Respond individually.",
+      "fragments": [
+        66.4,
+        66.8
+      ]
+    },
+    {
+      "sceneId": "s7",
+      "notes": "Coach `average_of`; ask what an empty list does; collect the role-log line.",
+      "fragments": [
+        76.4
+      ]
+    }
+  ]
+}
+    </script>
+
+    <!-- Timing anchor: the registered "root" timeline needs a matching data-composition-id element. -->
+    <div id="hf-root" data-composition-id="root" data-start="0" data-duration="86" data-width="1920" data-height="1080" style="position: absolute; inset: 0; pointer-events: none;"></div>
+
+    <div id="scene-s1" class="scene-frame clip" data-composition-id="s1" data-label="Title" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+      <div class="slide">
+        <div class="brand-rule"></div>
+        <div class="brand-row">
+          <span class="brand-course">Introduction to Computer Science · Unit 03</span>
+          <span class="brand-school">Holy Cross District High School</span>
+        </div>
+        <div class="body" style="justify-content: center; gap: 30px; padding-bottom: 60px;">
+          <div class="kicker">Unit 03 · Lesson 56</div>
+          <h1 class="title-hero">List algorithms: total, average, count, largest</h1>
+          <p class="lede">Week 13 · computer · 45-minute lesson.</p>
+        </div>
+        <div class="meta-row">
+          <span class="meta-left">Intro to CS · Unit 03 · Lesson 56</span>
+          <span class="meta-page">1 / 7</span>
+        </div>
+      </div>
+    </div>
+    <div id="scene-s2" class="scene-frame clip" data-composition-id="s2" data-label="Objectives" data-start="12" data-duration="12" data-width="1920" data-height="1080">
+      <div class="slide">
+        <div class="brand-rule"></div>
+        <div class="brand-row">
+          <span class="brand-course">Introduction to Computer Science · Unit 03</span>
+          <span class="brand-school">Holy Cross District High School</span>
+        </div>
+        <div class="body" style="gap: 30px; padding-bottom: 30px;">
+          <h2 class="title-slide-head">Today you can…</h2>
+          <div class="quote-card frag" id="s2-objective" style="font-size: 36px; font-weight: 400;">
+            Design and write functions that walk a list and return a total, an average, a count or the largest item, using the four design questions; builds toward <span class="chip-word">HS-ALG-PS-01</span>; formative exposure to <span class="chip-word">H-AP-13</span>.
+          </div>
+          <div class="chip-row frag" id="s2-standards"><span class="chip">builds toward <span class="chip-word">HS-ALG-PS-01</span></span></div>
+          <div class="quote-card frag" id="s2-ell" style="border-left-color: var(--hc-ink); font-weight: 400; font-size: 36px;">
+            Describe a walk through a list: “I remember ___; for each item I ___; at the end I return ___.”
+            
+          </div>
+        </div>
+        <div class="meta-row">
+          <span class="meta-left">Objectives · language objective (ELL)</span>
+          <span class="meta-page">2 / 7</span>
+        </div>
+      </div>
+    </div>
+    <div id="scene-s3" class="scene-frame clip" data-composition-id="s3" data-label="Today&#x27;s plan" data-start="24" data-duration="14" data-width="1920" data-height="1080">
+      <div class="slide">
+        <div class="brand-rule"></div>
+        <div class="brand-row">
+          <span class="brand-course">Introduction to Computer Science · Unit 03</span>
+          <span class="brand-school">Holy Cross District High School</span>
+        </div>
+        <div class="body" style="padding-bottom: 30px;">
+          <h2 class="title-slide-head" style="margin-bottom: 20px;">Today’s plan</h2>
+          <div class="plan-rows frag" id="s3-rows"><div class="plan-row"><span class="plan-mins">0–4</span><span class="plan-label">Notice they keep a best-so-far.</span><span class="plan-kind">core</span></div><div class="plan-row"><span class="plan-mins">4–10</span><span class="plan-label">Predict the three output lines.</span><span class="plan-kind">core</span></div><div class="plan-row"><span class="plan-mins">10–21</span><span class="plan-label">Run Listing 56.1</span><span class="plan-kind">core</span></div><div class="plan-row"><span class="plan-mins">21–25</span><span class="plan-label">Choose a test list that shows it</span><span class="plan-kind">core</span></div><div class="plan-row"><span class="plan-mins">25–30</span><span class="plan-label">Give Exit ticket 56</span><span class="plan-kind">core</span></div><div class="plan-row"><span class="plan-mins">30–45</span><span class="plan-label">Coach <span class="chip-word">average_of</span></span><span class="plan-kind">extend</span></div></div>
+          <p class="foot-note frag" id="s3-note" style="font-size: 36px;">On a 30-minute day teach Core, including its exit.</p>
+        </div>
+        <div class="meta-row">
+          <span class="meta-left">Sequence · 45-minute lesson</span>
+          <span class="meta-page">3 / 7</span>
+        </div>
+      </div>
+    </div>
+    <div id="scene-s4" class="scene-frame clip" data-composition-id="s4" data-label="Concept" data-start="38" data-duration="14" data-width="1920" data-height="1080">
+      <div class="slide">
+        <div class="brand-rule"></div>
+        <div class="brand-row">
+          <span class="brand-course">Introduction to Computer Science · Unit 03</span>
+          <span class="brand-school">Holy Cross District High School</span>
+        </div>
+        <div class="body" style="gap: 32px; padding-bottom: 30px; justify-content: center;">
+          <h2 class="title-slide-head" style="margin-bottom: 0;">List algorithms: total, average, count, largest</h2>
+          <div class="quote-card frag" id="s4-quote" style="font-size: 38px; font-weight: 400;">
+            Each design answers the four questions; <span class="chip-word">largest</span> starts from the first item; tests include a one-item list and a list a common mistake would get wrong.
+          </div>
+          <div class="chip-row frag" id="s4-examples"><span class="chip">largest</span></div>
+          <p class="code-note frag" id="s4-udl">Face-down cards, paper strips and code; answer the design questions aloud, in a table or as code.</p>
+        </div>
+        <div class="meta-row">
+          <span class="meta-left">Checks for understanding · UDL options</span>
+          <span class="meta-page">4 / 7</span>
+        </div>
+      </div>
+    </div>
+    <div id="scene-s5" class="scene-frame clip" data-composition-id="s5" data-label="Activity" data-start="52" data-duration="14" data-width="1920" data-height="1080">
+      <div class="slide">
+        <div class="brand-rule"></div>
+        <div class="brand-row">
+          <span class="brand-course">Introduction to Computer Science · Unit 03</span>
+          <span class="brand-school">Holy Cross District High School</span>
+        </div>
+        <div class="body" style="gap: 30px; padding-bottom: 30px; justify-content: center;">
+          <h2 class="title-slide-head" style="margin-bottom: 0;">Activity — sheet H56</h2>
+          <div class="steps frag" id="s5-steps"><div class="step"><span class="step-num">1</span><span class="step-text">Notice they keep a best-so-far.</span></div><div class="step"><span class="step-num">2</span><span class="step-text">Predict the three output lines.</span></div><div class="step"><span class="step-num">3</span><span class="step-text">Run Listing 56.1</span></div></div>
+          <div class="tier-row frag" id="s5-tiers">
+            <div class="tier-card"><span class="tier-name">Support</span><span class="tier-text">order the strips, then type</span></div>
+            <div class="tier-card"><span class="tier-name">Core</span><span class="tier-text"><span class="chip-word">largest</span> and <span class="chip-word">average_of</span> with tests</span></div>
+            <div class="tier-card"><span class="tier-name">Challenge</span><span class="tier-text"><span class="chip-word">smallest</span>, and the position of the largest.</span></div>
+          </div>
+          <p class="foot-note frag" id="s5-note" style="font-size: 36px; margin-top: 0;">Tiers are chosen by you with the teacher — they are not labels. Order the strips, write the functions on paper and trace each test list on R2; label simulated.</p>
+        </div>
+        <div class="meta-row">
+          <span class="meta-left">Activity · H56 · Tiered task</span>
+          <span class="meta-page">5 / 7</span>
+        </div>
+      </div>
+    </div>
+    <div id="scene-s6" class="scene-frame clip" data-composition-id="s6" data-label="Exit ticket" data-start="66" data-duration="10" data-width="1920" data-height="1080">
+      <div class="slide">
+        <div class="brand-rule"></div>
+        <div class="brand-row">
+          <span class="brand-course">Introduction to Computer Science · Unit 03</span>
+          <span class="brand-school">Holy Cross District High School</span>
+        </div>
+        <div class="body" style="gap: 36px; padding-bottom: 30px; justify-content: center;">
+          <div class="kicker">Last minutes</div>
+          <h2 class="title-slide-head" style="margin-bottom: 0;">Exit ticket 56</h2>
+          <div class="quote-card frag" id="s6-prompt" style="font-size: 40px; font-weight: 400;">
+            To find the largest number in a list, what do you remember as you walk through it, and what should it start as?
+          </div>
+          <div class="quote-card frag" id="s6-check" style="border-left-color: var(--hc-ink); font-weight: 400; font-size: 36px;">
+            Self-check: Do the tests include a one-item list and a list a common mistake would get wrong?
+          </div>
+        </div>
+        <div class="meta-row">
+          <span class="meta-left">Checks for understanding · exit ticket 56</span>
+          <span class="meta-page">6 / 7</span>
+        </div>
+      </div>
+    </div>
+    <div id="scene-s7" class="scene-frame clip" data-composition-id="s7" data-label="Closing" data-start="76" data-duration="10" data-width="1920" data-height="1080">
+      <div class="slide">
+        <div class="brand-rule"></div>
+        <div class="brand-row">
+          <span class="brand-course">Introduction to Computer Science · Unit 03</span>
+          <span class="brand-school">Holy Cross District High School</span>
+        </div>
+        <div class="body" style="gap: 36px; padding-bottom: 30px; justify-content: center;">
+          <div class="kicker">Next time</div>
+          <h2 class="title-slide-head" style="margin-bottom: 0;">Two ways to find it</h2>
+          <div class="quote-card frag" id="s7-rules" style="font-size: 38px; font-weight: 400;">
+            Order the strips, write the functions on paper and trace each test list on R2; label simulated.
+            <div class="chip-row"><span class="chip">Homework: None.</span><span class="chip">R4 role log: who typed, who checked, for how long</span></div>
+          </div>
+        </div>
+        <div class="meta-row">
+          <span class="meta-left">Week 13 · computer · 45-minute lesson</span>
+          <span class="meta-page">7 / 7</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Root timeline: one paused, seekable timeline over the whole deck. -->
+    <script>
+      (function () {
+        window.__timelines = window.__timelines || {};
+        var tl = gsap.timeline({ paused: true });
+        tl.to({}, { duration: 86 });
+        var reveal = function (sel, endTime) {
+          tl.fromTo(sel,
+            { opacity: 0, y: 26 },
+            { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", immediateRender: true },
+            endTime - 0.3);
+        };
+        reveal("#s2-objective", 12.4);
+        reveal("#s2-standards", 12.8);
+        reveal("#s2-ell", 13.2);
+        reveal("#s3-rows", 24.4);
+        reveal("#s3-note", 24.8);
+        reveal("#s4-quote", 38.4);
+        reveal("#s4-examples", 38.8);
+        reveal("#s4-udl", 39.2);
+        reveal("#s5-steps", 52.4);
+        reveal("#s5-tiers", 52.8);
+        reveal("#s5-note", 53.2);
+        reveal("#s6-prompt", 66.4);
+        reveal("#s6-check", 66.8);
+        reveal("#s7-rules", 76.4);
+        window.__timelines["root"] = tl;
+        tl.seek(0);
+      })();
+    </script>
+
+    <!-- Visibility controller: shows only the active scene; drives off the root timeline. -->
+    <script>
+      (function () {
+        var scenes = [
+          { id: "scene-s1", start: 0, end: 12 },
+          { id: "scene-s2", start: 12, end: 24 },
+          { id: "scene-s3", start: 24, end: 38 },
+          { id: "scene-s4", start: 38, end: 52 },
+          { id: "scene-s5", start: 52, end: 66 },
+          { id: "scene-s6", start: 66, end: 76 },
+          { id: "scene-s7", start: 76, end: 86 },
+        ];
+        function updateVisibility(t) {
+          for (var i = 0; i < scenes.length; i++) {
+            var s = scenes[i];
+            var el = document.getElementById(s.id);
+            if (!el) continue;
+            var active = t >= s.start && t < s.end;
+            el.style.opacity = active ? "1" : "0";
+            el.style.visibility = active ? "visible" : "hidden";
+            el.style.pointerEvents = active ? "auto" : "none";
+          }
+        }
+        window.__hfSetTime = updateVisibility;
+        updateVisibility(0);
+        var root = window.__timelines && window.__timelines["root"];
+        if (root) {
+          root.eventCallback("onUpdate", function () { updateVisibility(root.time()); });
+        }
+      })();
+    </script>
+
+    <!-- Scene manifest for the slideshow component: maps sceneIds to playhead positions. -->
+    <script>
+      (function () {
+        var FPS = 30;
+        var scenes = [
+          { id: "s1", start: 0, duration: 12 },
+          { id: "s2", start: 12, duration: 12 },
+          { id: "s3", start: 24, duration: 14 },
+          { id: "s4", start: 38, duration: 14 },
+          { id: "s5", start: 52, duration: 14 },
+          { id: "s6", start: 66, duration: 10 },
+          { id: "s7", start: 76, duration: 10 },
+        ];
+        function postTimeline() {
+          try {
+            parent.postMessage({
+              source: "hf-preview",
+              type: "timeline",
+              durationInFrames: 86 * FPS,
+              scenes: scenes
+            }, "*");
+          } catch (e) {}
+        }
+        if (document.readyState === "complete") { setTimeout(postTimeline, 300); }
+        else { window.addEventListener("load", function () { setTimeout(postTimeline, 300); }); }
+      })();
+    </script>
+  </body>
+</html>
