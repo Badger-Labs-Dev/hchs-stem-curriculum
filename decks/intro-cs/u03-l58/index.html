@@ -16,10 +16,18 @@
     <style>
       *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
       html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
-    
-    @media (max-width: 768px) {
-      [data-hf-nav-cluster] { bottom: 96px !important; }
-    }
+      /* Mobile: the slideshow component pins its nav cluster with an INLINE bottom
+         offset, so a plain rule cannot move it — !important is required. Lift it well
+         clear of the Android system navigation bar (measured ~64px on a Pixel-class
+         device; the prev/next pill was almost fully occluded at bottom:28px). */
+      @media (max-width: 768px) {
+        [data-hf-nav-cluster] { bottom: 96px !important; }
+      }
+      /* Letterbox: the player host paints black bands around the scaled 16:9
+         composition, which reads as heavy bars on a portrait phone. Match the
+         slide's white background so the margins look intentional. !important is
+         required to beat the component's shadow-DOM :host background. */
+      hyperframes-player { background: #ffffff !important; }
     </style>
   </head>
   <body>
@@ -89,5 +97,36 @@
 }
     </script>
     </hyperframes-slideshow>
+
+    <script>
+    (function () {
+      function nav(type) { try { window.postMessage({ type: type }, "*"); } catch (e) {} }
+      function attempt() {
+        var p = document.querySelector("hyperframes-player");
+        var sr = p && p.shadowRoot;
+        var ifr = sr && sr.querySelector("iframe");
+        var doc = null;
+        if (ifr) { try { doc = ifr.contentDocument; } catch (e) { doc = null; } }
+        if (!doc) { setTimeout(attempt, 250); return; }
+        if (doc.__hfSwipe) return;
+        doc.__hfSwipe = true;
+        var sx = 0, sy = 0;
+        doc.addEventListener("touchstart", function (e) {
+          var t = e.touches[0];
+          if (t) { sx = t.clientX; sy = t.clientY; }
+        }, { passive: true });
+        doc.addEventListener("touchend", function (e) {
+          var t = e.changedTouches[0];
+          if (!t) return;
+          var dx = t.clientX - sx, dy = t.clientY - sy;
+          if (Math.abs(dx) <= 40 || Math.abs(dx) <= Math.abs(dy)) return;
+          nav(dx < 0 ? "next" : "prev");
+        }, { passive: true });
+      }
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", function () { setTimeout(attempt, 0); });
+      } else { setTimeout(attempt, 0); }
+    })();
+    </script>
   </body>
 </html>
