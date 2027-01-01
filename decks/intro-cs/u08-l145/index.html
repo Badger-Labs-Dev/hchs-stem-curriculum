@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 08 · Lesson 145 — ★ Scope the first working version — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Define the minimum viable product with Listing 145.1: the smallest program that does the client's must-do job, plus help and quit; show what the example does not do yet. Materials: H145, R3; the paper route is the decomposition table on paper." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: 'The minimum viable product does ___ and does not do ___ yet; I decomposed it into ___.' Words: minimum viable product, decompose. Builds toward H-AP-05 and H-AP-02; revisits H-AP-04; supporting practice MP.1.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "State the rule: the plan is dated before typing begins — the program skeleton is typed in lesson 146, from the initialed plan. Run Retrieval quiz 1, then Exit ticket 145. Run the initialing queue: teams bring the completed, dated plan to the desk in order of completion.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Define the minimum viable product: the smallest program that does the client's must-do job, plus help and quit; show what the example does not do yet. A plan with no handlers, or with six commands, is sent back: too big or not decomposed.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Teach the decomposition table: for each command — what it is given, what it returns or changes, which function does it; the menu calls one handler per command. Support completing the plan document (H145). Tiers are chosen by the student with the teacher.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 145; students take the quiz and the ticket individually. Documented exception: a team not reached this lesson keeps the plan on paper and types nothing until it is initialed.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Support teams whose scope is too big: cut one command and say what is cut; preview the stand-up and lesson 146 (the first code is typed there).", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
