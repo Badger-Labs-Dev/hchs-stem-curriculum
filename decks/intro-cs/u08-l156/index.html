@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 08 · Lesson 156 — Polish and confirm; impact workshop — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Run the stand-up; state the week's shape: confirm, close, impact. Materials: H156; the team's program, design brief and change list." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: 'The brief asked for ___; the program does ___; the impact is on ___ because ___.' Words: specification, impact. Revisits HS-PRO-TR-19; starts the impact statement that feeds H-IC-05 (exposure).", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "Support the confirmation: the retest note from lesson 155 is signed; anything unresolved goes on the board as blocked. Teach the specification check: read the brief's must-haves against the program, line by line. Open the impact workshop.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Teach the specification check: read the brief's must-haves against the program, line by line; mark met / partly / not met, with evidence. Open the impact workshop: who benefits, who could be harmed or left out, what the team chose not to build and why; the team's Catholic social teaching theme and the dignity test.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Fill the H156 specification table; note one gap to fix or a reason not to. Draft the impact statement on H156: benefit, harm, the not-built list, the theme. Tiers are chosen by the student with the teacher.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 156; students respond individually. A draft that says “nobody could be harmed” is sent back with the second essential question.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Collect drafts; preview the showcase and the written alternative. Finish; build log.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
