@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 01 · Lesson 8 — Output and variables in Python — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "“Hands off the keyboard.” Hands out H8. Predict what each line of Listing 8.1 shows." },
+          { "sceneId": "s2", "notes": "Use “argument” in a sentence: “`print` is given ___ arguments: ________ and ________.” Words: function, argument, comment.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "With 30 minutes: the Core rows; the puzzle becomes lesson 9’s warm-up. With 60: pairs write a five-line “receipt” program of their own with three variables and swap with another pair to trace it.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "After the run, names the parts on the projector: “`print` is a function. What is inside the parentheses are its arguments. Commas separate them.” Asks how many arguments each line has.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Expect most of the room to say 12 on line 8. Does not give the answer; sends pairs who predicted 12 back to the trace table before they run. A wrong prediction becomes an error-log row. Checks that each student has at least one error-log row so far.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Shows how to save. Exit ticket 8: what does `print(\"Total:\", 4 * 2)` show, and how many arguments?", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Every program from now on starts with the two comment lines. The help-and-sources line is used in every program.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
