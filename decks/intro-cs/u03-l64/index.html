@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 03 · Lesson 64 — Hand-in, code walks and review — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+{
+  "slides": [
+    {
+      "sceneId": "s1",
+      "notes": "Give ungraded retrieval quiz 5."
+    },
+    {
+      "sceneId": "s2",
+      "notes": "Collect plans, test tables and credits; check author and source lines before scoring.",
+      "fragments": [
+        12.4,
+        12.8,
+        13.2
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "notes": "On a 30-minute day teach Core, including its exit, then give the omitted prerequisite practice in the protected catch-up below; never move a prerequisite after the assessment that depends on it.",
+      "fragments": [
+        24.4,
+        24.8
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "notes": "Hold individual code walks at one station, about two minutes each; others work on H64.",
+      "fragments": [
+        38.4,
+        38.8,
+        39.2
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "notes": "Continue code walks and any teacher-named runs; answer review questions.",
+      "fragments": [
+        52.4,
+        52.8,
+        53.2
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "notes": "Give Exit ticket 64. Respond individually.",
+      "fragments": [
+        66.4,
+        66.8
+      ]
+    },
+    {
+      "sceneId": "s7",
+      "notes": "Continue code walks and any teacher-named runs; answer review questions.",
+      "fragments": [
+        76.4
+      ]
+    }
+  ]
+}
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
