@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 04 · Lesson 77 — Revision from the change list — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Computer lesson — pair at a school computer where available. Materials ($0): H77 (Listing 77.1); the change list; the test table; the school Python tool if available." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: “Before the revision ___; after it ___.” Toward HS-PRO-TR-20 and H-AP-09.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "Compare Listing 73.1 with Listing 77.1: ask what changed and which feedback line each answers. Keep students to the one change the change list marks do now, not a rewrite. On a 30-minute day teach Core, including its exit.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Ask for the before and after, which tests were rerun, what improved, and why this change first. Rerun the affected test, one that passed before, and a boundary; record the post-fix check and the justification (user's words, test, design value).", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Support the change; keep students to the one the change list marks do now, not a rewrite. Check that the change list marks the change done and the bug log is updated. Low-tech fallback: write the revised lines on paper, trace the before and after runs, and label them simulated. Fill the R4 role log.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 77. Check: the change is the one the feedback asked for and is justified by the user's words, a test result and a named design value; before and after are recorded; the failed test and one that passed before are both rerun; what improved is written.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Next lesson: Lesson 78 — ★ Reviewing code you did not write. Mark the change done on the change list; update the bug log; ask for help if a test failed. Every computer lesson ends with one line in the R4 role log. AI tools are off in this unit.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
