@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 01 · Lesson 15 — Test tables — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "On the board: “The program ran with no error. Is it right?” Recalls station 13.6. “The expected result is worked out by hand, before you run. If you run first, you believe the screen.”" },
+          { "sceneId": "s2", "notes": "Report frame: “I expected ________. The actual result was ________. The test passed / failed.” Words: expected, actual, specification.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "Long-form lesson. With 30 minutes: all Core rows, including the introduction and both Expected columns. The five runs and fix for Listing 15.2 do NOT move into lesson 16’s already-full Core — a 30-minute school-time catch-up is reserved before lesson 16.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Names the four kinds of case: easy, decimal, zero, different size. For case 6: “What should a program do when there are zero people?” Names it: a known limit.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Insists that all five cases are run before the code is changed. “Expected comes from the specification, not from the code.” Checks: do pairs record a failed test honestly, or change the Expected value to match?", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Exit ticket 15: one decimal test case for a program that doubles a number. Asks students to circle a project idea on their interest card before lesson 16.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Homework, on paper, no device: circle one calculation on the interest card for the project.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
