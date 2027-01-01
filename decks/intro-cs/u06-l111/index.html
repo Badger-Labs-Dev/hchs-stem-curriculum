@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 06 · Lesson 111 — Threats: malware, phishing, social engineering — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Ask: which is more often the weak link — the lock or the person? Collect predictions without judging. Materials: H111 (six fictional messages and the three breach cards); R1, R3." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: “The attack works by ___ and puts ___ at risk.” H-NI-02 is assessed in U06.1 part C; HS-SYS-SE-32 in U06.1 part D.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45-minute lesson. The line-up runs 5–20; the breach cards 20–30; the class section 30–38.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Breach cards: classify the three described (fictional) breaches — the cause (malware, phishing, insider, stolen device) and the impact on individuals, the organization, the community, and one way a government could be affected.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Run the phishing line-up: pairs classify the six printed messages and name the cue that decided each. Close with the safe-response routine from H111.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 111. Watch for “phishing is only email”; ask about the same trick by phone or text, and connect to the breach cards’ phone call.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Preview lesson 112: privacy and data policies. The third-party podcasts are skipped or replaced with a teacher-selected source (Code.org’s own teaching tip flags profanity in one).", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>

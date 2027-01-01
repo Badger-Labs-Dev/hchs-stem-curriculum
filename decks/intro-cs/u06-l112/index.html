@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 06 · Lesson 112 — Privacy and data policies — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Ask: every app you use has a policy — how long was the last one you read? Why do policies exist? Materials: H112 (the fictional StudyBuddy description, the policy excerpt, the three case cards); R1." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: “The app collects ___ in order to ___.” This lesson revisits the unit 05 privacy and data-law content as context; no new benchmark claim is made.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45-minute lesson. The audit runs 5–20; the excerpt analysis 20–30; the case cards 30–38.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Policy excerpt analysis: find the clauses that matter (what is shared, with whom, for how long) and restate them in plain words.", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "Pairs read the fictional app description and audit it; then the value-of-privacy case cards — what is worth keeping private, and why, even for someone with nothing to hide.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 112. Watch for “privacy is for people with something to hide”; connect to the food bank’s client notes (lesson 114).", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Preview lesson 113: security measures, trade-offs and the encryption idea. The cipher-breaking activity is removed (issue #113 review); the block stays conceptual.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>

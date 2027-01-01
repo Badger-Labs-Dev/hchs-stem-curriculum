@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to CS · Unit 06 · Lesson 118 — Technology brief workshop — Holy Cross lesson deck</title>
+    <!--
+      Static deck wrapper (slideshow skill standalone-harness pattern): hosts the two
+      version-pinned component bundles, wraps the player, and duplicates the island
+      (the slideshow component reads it from its own innerHTML). Built output — the
+      source deck lives in the private curriculum workspace (tools/lesson-decks/
+      pattern); edit the source and re-export, do not hand-edit this file.
+    -->
+    <script src="../../../assets/hf/hyperframes-player-0.10.85.js"></script>
+    <script src="../../../assets/hf/hyperframes-slideshow-0.10.85.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <!-- tabindex="0" is critical — the slideshow component binds keydown
+         (ArrowLeft/Right, Space, Backspace) to itself. -->
+    <hyperframes-slideshow tabindex="0" style="display: block; position: relative; width: 100vw; height: 100vh">
+      <hyperframes-player interactive style="position: absolute; inset: 0" src="composition/index.html"></hyperframes-player>
+      <!-- DUPLICATED ISLAND — keep in sync with the island inside composition/index.html -->
+      <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "s1", "notes": "Present the brief: two pages — the need, the story, who pays. Show the three rubric benchmark rows in student language. Materials: H118 (source-packet use guide and outline grid), R4, the source packet printed in the 02_student_handouts.md appendix." },
+          { "sceneId": "s2", "notes": "Read the objective aloud. ELL frame: “According to excerpt ___, the technology began as an answer to ___.” H-IC-03 and HS-SOC-HI-38, practice toward U06.3.", "fragments": [12.4, 12.8, 13.2] },
+          { "sceneId": "s3", "notes": "45-minute lesson. The source-packet contract runs 5–10; choosing and outlining 10–25; guided drafting 25–38; self-check 38–43.", "fragments": [24.4, 24.8] },
+          { "sceneId": "s4", "notes": "Guided drafting of part (a), the need; confer with pairs: does the outline separate the need from the trajectory?", "fragments": [38.4, 38.8, 39.2] },
+          { "sceneId": "s5", "notes": "The source-packet contract: what each excerpt contains; how to take notes (R4): quote, paraphrase, name the excerpt. Then choose a technology and outline the three moves on H118.", "fragments": [52.4, 52.8, 53.2] },
+          { "sceneId": "s6", "notes": "Give Exit ticket 118. Check that the outline separates the need (part a) from the trajectory (part b) — the two rows are different work even though both are about history.", "fragments": [66.4, 66.8] },
+          { "sceneId": "s7", "notes": "Preview lesson 119: Assessment Day — Technology brief: writing. U06.3 is collected at the end of lesson 119; the source-packet work of this lesson comes before it.", "fragments": [76.4] }
+        ]
+      }
+    </script>
+    </hyperframes-slideshow>
+  </body>
+</html>
